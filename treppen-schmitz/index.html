@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Treppen Schmitz · Schreinermeister Klaus-Ulrich Schmitz, Bocholt-Barlo</title>
+<meta name="description" content="Treppen Schmitz in Bocholt-Barlo: Holztreppen, individuell nach Ihren Wünschen gefertigt. Schreinermeister Klaus-Ulrich Schmitz, Barloer Ringstr. 78, Telefon 02871 37721.">
+<meta name="robots" content="noindex, nofollow">
+<style>
+@font-face{font-family:"Source Serif 4";src:url(fonts/source-serif-4.woff2) format("woff2");font-weight:300 900;font-display:swap}
+@font-face{font-family:"Work Sans";src:url(fonts/work-sans.woff2) format("woff2");font-weight:300 700;font-display:swap}
+:root{--paper:#f5f1e9;--paper2:#ebe4d7;--ink:#221e19;--mute:#6b6359;--line:#d6ccbb;--oak:#a4652f;--oak2:#7c4a20;--dark:#2a241e;--w:1180px}
+*{box-sizing:border-box}
+html{scroll-behavior:auto}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 "Work Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;font-weight:600;line-height:1.12;margin:0 0 .5em;letter-spacing:-.01em}
+h1{font-size:clamp(38px,5.4vw,68px)}
+h2{font-size:clamp(28px,3.4vw,44px)}
+h3{font-size:22px}
+p{margin:0 0 1em}
+.wrap{max-width:var(--w);margin:0 auto;padding:0 24px}
+.eyebrow{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--oak2);font-weight:600;margin:0 0 14px}
+.lead{font-size:clamp(18px,1.6vw,21px);color:#3b352e;max-width:36em}
+.btn{display:inline-block;padding:14px 22px;border-radius:2px;text-decoration:none;font-weight:600;font-size:16px;border:1.5px solid var(--ink);transition:background .15s,color .15s}
+.btn.solid{background:var(--ink);color:var(--paper)}
+.btn.solid:hover{background:var(--oak2);border-color:var(--oak2)}
+.btn.line:hover{background:var(--ink);color:var(--paper)}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+
+/* Kopf */
+.top{background:var(--dark);color:#d9cfbf;font-size:14px}
+.top .wrap{display:flex;justify-content:space-between;gap:16px;padding-top:8px;padding-bottom:8px}
+.top a{color:#fff;text-decoration:none;font-weight:500}
+header{position:sticky;top:0;z-index:20;background:rgba(245,241,233,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
+.logo{text-decoration:none;display:flex;flex-direction:column;line-height:1}
+.logo b{font-family:"Source Serif 4",Georgia,serif;font-size:27px;font-weight:600;letter-spacing:-.01em}
+.logo span{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);margin-top:5px}
+nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0;align-items:center}
+nav a{text-decoration:none;font-size:15.5px;font-weight:500;padding:6px 0;border-bottom:2px solid transparent}
+nav a:hover,nav a[aria-current="page"]{border-bottom-color:var(--oak)}
+nav .btn{padding:10px 16px;border-bottom-width:1.5px;font-size:15px}
+nav .btn[aria-current="page"]{border-color:var(--oak2);background:var(--oak2);color:#fff}
+#burger{display:none;background:none;border:1.5px solid var(--ink);padding:9px 12px;font:600 15px "Work Sans",sans-serif;border-radius:2px;cursor:pointer;color:var(--ink)}
+
+/* Startseite */
+.hero{display:grid;grid-template-columns:1fr 1.08fr;min-height:clamp(600px,calc(100vh - 118px),800px)}
+.hero .txt{padding:clamp(40px,6vw,96px) clamp(24px,5vw,72px) 48px max(24px,calc((100vw - var(--w))/2 + 24px));display:flex;flex-direction:column;justify-content:center}
+.hero .pic{position:relative;overflow:hidden}
+.hero .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero .pic figcaption{position:absolute;right:14px;bottom:12px}
+.facts{border-top:1px solid var(--line);margin-top:44px;padding-top:22px;display:grid;grid-template-columns:repeat(3,1fr);gap:20px;font-size:15px;color:var(--mute)}
+.facts b{display:block;color:var(--ink);font-size:16px;margin-bottom:2px}
+figcaption.tag,.tag{font-size:11.5px;letter-spacing:.04em;color:rgba(255,255,255,.85);background:rgba(20,16,12,.45);padding:3px 8px;border-radius:2px}
+.sec{padding:clamp(64px,8vw,112px) 0}
+.sec.alt{background:var(--paper2)}
+.head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:36px;flex-wrap:wrap}
+.head p{max-width:30em;color:var(--mute);margin:0}
+.more{font-weight:600;text-decoration:none;border-bottom:1.5px solid var(--oak);padding-bottom:2px;white-space:nowrap}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.card{text-decoration:none;display:block}
+.card .im{position:relative;aspect-ratio:3/4;overflow:hidden;background:#cfc4b2}
+.card .im img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .im img{transform:scale(1.03)}
+.card .im .tag{position:absolute;left:10px;bottom:10px}
+.card h3{margin:16px 0 4px;font-size:21px}
+.card p{color:var(--mute);font-size:15px;margin:0}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,88px);align-items:center}
+.split .im{position:relative}
+.split .im img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.split .im .tag{position:absolute;left:12px;bottom:12px}
+.quote{position:relative;min-height:520px;display:flex;align-items:flex-end;color:#fff;overflow:hidden}
+.quote img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.quote::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,15,10,0) 30%,rgba(20,15,10,.72))}
+.quote .wrap{position:relative;z-index:1;padding-bottom:64px;width:100%}
+.quote blockquote{margin:0;font-family:"Source Serif 4",Georgia,serif;font-size:clamp(28px,3.8vw,50px);line-height:1.15;max-width:18em}
+.quote cite{display:block;margin-top:16px;font:500 15px "Work Sans",sans-serif;font-style:normal;opacity:.85}
+.quote .tag{position:absolute;right:24px;bottom:20px}
+.cta{background:var(--dark);color:#efe7da}
+.cta .wrap{display:grid;grid-template-columns:1.3fr 1fr;gap:48px;align-items:center}
+.cta h2{color:#fff}
+.cta .btn{border-color:#efe7da;color:#efe7da}
+.cta .btn.solid{background:#efe7da;color:var(--dark)}
+.cta .btn.solid:hover{background:var(--oak);border-color:var(--oak);color:#fff}
+.cta dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:8px 20px;font-size:16px}
+.cta dt{color:#a99d8b}.cta dd{margin:0}
+.cta a{color:#fff}
+
+/* Unterseiten */
+.phead{padding:clamp(48px,6vw,84px) 0 clamp(28px,4vw,44px);border-bottom:1px solid var(--line)}
+.phead .lead{margin-top:10px}
+.crumb{font-size:14px;color:var(--mute);margin-bottom:18px}
+.crumb a{text-decoration:none;border-bottom:1px solid var(--line)}
+.wide{position:relative;height:clamp(280px,42vw,520px);overflow:hidden}
+.wide img{width:100%;height:100%;object-fit:cover}
+.wide .tag{position:absolute;right:16px;bottom:14px}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(24px,4vw,56px)}
+.list{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.list li{padding:14px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:16px}
+.list li span{color:var(--mute);text-align:right;font-size:15px}
+table.models{width:100%;border-collapse:collapse;font-size:16px}
+table.models th{text-align:left;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);font-weight:600;padding:10px 12px 10px 0;border-bottom:1.5px solid var(--ink)}
+table.models td{padding:14px 12px 14px 0;border-bottom:1px solid var(--line);vertical-align:top}
+table.models td:first-child{font-family:"Source Serif 4",Georgia,serif;font-size:19px;color:var(--oak2);width:56px}
+.gallery{display:grid;grid-template-columns:repeat(12,1fr);gap:14px}
+.gallery figure{margin:0;position:relative;overflow:hidden;background:#cfc4b2}
+.gallery img{width:100%;height:100%;object-fit:cover}
+.gallery figure .tag{position:absolute;left:10px;bottom:10px}
+.g1{grid-column:span 7;aspect-ratio:7/5}.g2{grid-column:span 5;aspect-ratio:1/1}.g3{grid-column:span 4;aspect-ratio:4/5}.g4{grid-column:span 4;aspect-ratio:4/5}.g5{grid-column:span 4;aspect-ratio:4/5}
+.note{border-left:3px solid var(--oak);padding:4px 0 4px 18px;color:#3b352e;max-width:44em}
+.big{font-family:"Source Serif 4",Georgia,serif;font-size:clamp(22px,2.4vw,30px);line-height:1.3;max-width:28em}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:10px 28px;margin:0}
+.kv dt{color:var(--mute)}.kv dd{margin:0;font-weight:500}
+.kv a{text-decoration:none;border-bottom:1.5px solid var(--oak)}
+form{display:grid;grid-template-columns:1fr 1fr;gap:16px 18px}
+form .full{grid-column:1/-1}
+label{display:block;font-size:14px;font-weight:600;margin-bottom:6px}
+input,textarea{width:100%;font:16px "Work Sans",sans-serif;padding:12px 13px;border:1.5px solid #c2b6a2;background:#fffdf9;border-radius:2px;color:var(--ink)}
+input:focus,textarea:focus{outline:none;border-color:var(--oak2)}
+textarea{min-height:130px;resize:vertical}
+.choice{display:flex;gap:10px;flex-wrap:wrap}
+.choice label{display:flex;align-items:center;gap:8px;border:1.5px solid #c2b6a2;padding:10px 16px;cursor:pointer;font-weight:500;margin:0;background:#fffdf9}
+.choice input{width:auto;margin:0;accent-color:var(--oak2)}
+.choice label:has(input:checked){border-color:var(--ink)}
+.small{font-size:14px;color:var(--mute)}
+.legal h2{font-size:24px;margin-top:36px}
+.legal p,.legal li{max-width:46em}
+.todo{background:#fbe9c8;padding:1px 6px;border-radius:2px}
+.nextrow{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.nextrow .card .im{aspect-ratio:16/10}
+
+footer{background:#1c1814;color:#b9ad9a;font-size:15px;padding:56px 0 36px}
+footer .wrap{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px}
+footer b{color:#fff;font-family:"Source Serif 4",Georgia,serif;font-size:21px;font-weight:600}
+footer a{color:#e6dccb;text-decoration:none}
+footer ul{list-style:none;margin:0;padding:0;line-height:2}
+footer .base{grid-column:1/-1;border-top:1px solid #3a332b;padding-top:20px;margin-top:8px;font-size:13px;color:#8d826f;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+
+@media (max-width:980px){
+  nav ul{display:none;position:absolute;left:0;right:0;top:76px;background:var(--paper);flex-direction:column;align-items:stretch;gap:0;padding:8px 24px 20px;border-bottom:1px solid var(--line)}
+  nav ul.open{display:flex}
+  nav ul li a{display:block;padding:14px 0;border-bottom:1px solid var(--line)}
+  nav ul li a.btn{margin-top:14px;text-align:center;border:1.5px solid var(--ink)}
+  #burger{display:block}
+  .hero{grid-template-columns:1fr;height:auto}
+  .hero .pic{height:min(56vh,440px);order:-1}
+  .hero .txt{padding:36px 24px 44px}
+  .cards{grid-template-columns:1fr 1fr}
+  .split,.cta .wrap{grid-template-columns:1fr}
+  .cols{grid-template-columns:1fr}
+  .nextrow{grid-template-columns:1fr}
+  footer .wrap{grid-template-columns:1fr}
+}
+@media (max-width:620px){
+  body{font-size:16px}
+  .top .addr{display:none}
+  .facts{grid-template-columns:1fr;gap:12px}
+  .cards{gap:14px}
+  .card h3{font-size:18px}
+  .gallery{grid-template-columns:1fr}
+  .gallery figure{grid-column:auto!important;aspect-ratio:4/3!important}
+  form{grid-template-columns:1fr}
+  .quote{min-height:440px}
+}
+</style>
+</head>
+<body>
+
+<div class="top"><div class="wrap">
+  <span class="addr">Schreinermeister Klaus-Ulrich Schmitz · Barloer Ringstr. 78 · 46397 Bocholt</span>
+  <span>Telefon <a href="tel:+49287137721">02871 37721</a></span>
+</div></div>
+
+<header><div class="wrap">
+  <a class="logo" href="#start"><b>Treppen Schmitz</b><span>Bautischlerei · Bocholt-Barlo</span></a>
+  <nav>
+    <button id="burger" aria-expanded="false" aria-controls="menu">Menü</button>
+    <ul id="menu">
+      <li><a href="#treppen">Treppen</a></li>
+      <li><a href="#beispiele">Beispiele</a></li>
+      <li><a href="#oberflaeche">Oberfläche</a></li>
+      <li><a href="#ueber-uns">Über uns</a></li>
+      <li><a href="#kontakt">Kontakt</a></li>
+      <li><a class="btn line" href="#prospekt">Prospekt &amp; Rückruf</a></li>
+    </ul>
+  </nav>
+</div></header>
+
+<main>
+
+<!-- ============ START ============ -->
+<div class="page" data-page="start">
+  <section class="hero">
+    <div class="txt">
+      <p class="eyebrow">Ihr Fachbetrieb für Treppen in Bocholt</p>
+      <h1>Holztreppen, individuell nach Ihren Wünschen gefertigt.</h1>
+      <p class="lead">Als Schreinermeister kann ich Ihnen eine professionelle Beratung anbieten. Gerne beraten wir Sie ganz unverbindlich und individuell.</p>
+      <div class="btns">
+        <a class="btn solid" href="#prospekt">Prospekt oder Rückruf anfordern</a>
+        <a class="btn line" href="tel:+49287137721">02871 37721</a>
+      </div>
+      <div class="facts">
+        <div><b>Individuell gefertigt</b>Jede Treppe nach Ihren Wünschen</div>
+        <div><b>Buche, Ahorn, Esche, Kirschbaum</b>Natur, gebeizt, pigmentiert oder lackiert</div>
+        <div><b>UV-gehärteter Acryllack</b>Lösungsmittelfrei beschichtet</div>
+      </div>
+    </div>
+    <figure class="pic" style="margin:0">
+      <img src="img/photo-1613798399339-a8d57a2e0a95.jpg" alt="Holztreppe mit Stahlgeländer in einem hellen Wohnhaus">
+      <figcaption class="tag">Beispielfoto</figcaption>
+    </figure>
+  </section>
+
+  <section class="sec">
+    <div class="wrap">
+      <div class="head">
+        <div><p class="eyebrow">Treppen</p><h2>Form, Holz und Geländer.<br>Sie entscheiden.</h2></div>
+        <p>Von der viertelgewendelten Holztreppe bis zur Spindeltreppe mit Edelstahlrohr: Alle unsere Treppen werden individuell nach Ihren Wünschen gefertigt.</p>
+      </div>
+      <div class="cards" id="homecards"></div>
+    </div>
+  </section>
+
+  <section class="quote">
+    <img src="img/photo-1591638212063-c2f69701a931.jpg" alt="Holzstufen an einer weißen Wand" loading="lazy">
+    <div class="wrap">
+      <blockquote>„Genießen Sie die natürliche Eleganz des Holzes in Ihrem Haus.“</blockquote>
+      <cite>Holztreppen schaffen ein Ambiente mit Stil und unverkennbarem Charakter.</cite>
+    </div>
+    <span class="tag">Beispielfoto</span>
+  </section>
+
+  <section class="sec alt">
+    <div class="wrap split">
+      <div class="im"><img src="img/photo-1644931551533-02906718127f.jpg" alt="Holzoberfläche mit Maserung" loading="lazy"><span class="tag">Beispielfoto</span></div>
+      <div>
+        <p class="eyebrow">Oberfläche</p>
+        <h2>Lack, der doppelt so viel aushält.</h2>
+        <p class="lead">Alle Holzteile werden mit lösungsmittelfreiem Acryllack beschichtet und UV-gehärtet. Die Abriebfestigkeit ist doppelt so hoch wie bei einem DD-Lack.</p>
+        <p><a class="more" href="#oberflaeche">Mehr zur Oberfläche</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="wrap split">
+      <div>
+        <p class="eyebrow">Über uns</p>
+        <h2>Schreinermeister aus Barlo.</h2>
+        <p class="lead">Klaus-Ulrich Schmitz führt die Bautischlerei an der Barloer Ringstraße in Bocholt. Von A wie Ausstellung bis Z wie Zubehör: Bei uns sind Sie immer richtig.</p>
+        <p><a class="more" href="#ueber-uns">Über uns</a></p>
+      </div>
+      <div class="im"><img src="img/photo-1779031242515-205111711b23.jpg" alt="Schreiner bei der Arbeit an einem Werkstück" loading="lazy"><span class="tag">Beispielfoto</span></div>
+    </div>
+  </section>
+</div>
+
+<!-- ============ TREPPEN ============ -->
+<div class="page" data-page="treppen" hidden>
+  <section class="phead"><div class="wrap">
+    <div class="crumb"><a href="#start">Start</a> / Treppen</div>
+    <p class="eyebrow">Treppen</p>
+    <h1>Ihre Treppe, so wie Sie sie wollen.</h1>
+    <p class="lead">Alle unsere Treppen werden individuell nach Ihren Wünschen gefertigt. Diese Möglichkeiten zeigen wir Ihnen gerne in der Beratung.</p>
+  </div></section>
+
+  <div class="wide"><img src="img/photo-1580911498851-4999ad5327b6.jpg" alt="Holztreppe mit schlankem Metallgeländer"><span class="tag">Beispielfoto</span></div>
+
+  <section class="sec"><div class="wrap cols">
+    <div>
+      <h3>Treppenform</h3>
+      <ul class="list">
+        <li>Viertelgewendelt <span>¼ gewendelt</span></li>
+        <li>Spindeltreppe <span>mit Edelstahlrohr</span></li>
+        <li>Edelstahl-Lochblech <span>zwischen den Stufen</span></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Holzart</h3>
+      <ul class="list">
+        <li>Buche <span>hell</span></li>
+        <li>Ahorn <span>natur oder schwarz lackiert mit Flitterlack</span></li>
+        <li>Esche <span>weiß pigmentiert</span></li>
+        <li>Kirschbaum <span>hell gebeizt</span></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Geländer &amp; Handlauf</h3>
+      <ul class="list">
+        <li>Edelstahlstaketen <span>poliert</span></li>
+        <li>Sicherheitsglas <span>mit Haltern</span></li>
+        <li>Edelstahl <span>mit rundem Holzhandlauf</span></li>
+        <li>Runder Handlauf <span>z. B. Esche oder Buche hell</span></li>
+      </ul>
+    </div>
+  </div></section>
+
+  <section class="sec alt"><div class="wrap">
+    <div class="head"><div><p class="eyebrow">Aus unserer Ausstellung</p><h2>Acht Treppen, acht Kombinationen.</h2></div>
+    <p>Die Treppen aus unserer bisherigen Online-Ausstellung, kurz zusammengefasst.</p></div>
+    <table class="models">
+      <thead><tr><th>Nr.</th><th>Holzart</th><th>Ausführung</th></tr></thead>
+      <tbody id="models"></tbody>
+    </table>
+  </div></section>
+
+  <section class="sec"><div class="wrap split">
+    <div class="im"><img src="img/photo-1668911492597-aa358934d750.jpg" alt="Treppe mit Holzstufen und Glasgeländer" loading="lazy"><span class="tag">Beispielfoto</span></div>
+    <div>
+      <h2>Nicht sicher, was passt?</h2>
+      <p class="lead">Fordern Sie unseren Prospekt an oder lassen Sie sich zurückrufen. Wir beraten Sie unverbindlich.</p>
+      <div class="btns"><a class="btn solid" href="#prospekt">Prospekt &amp; Rückruf</a><a class="btn line" href="#beispiele">Beispiele ansehen</a></div>
+    </div>
+  </div></section>
+</div>
+
+<!-- ============ BEISPIELE ============ -->
+<div class="page" data-page="beispiele" hidden>
+  <section class="phead"><div class="wrap">
+    <div class="crumb"><a href="#start">Start</a> / Beispiele</div>
+    <p class="eyebrow">Beispiele</p>
+    <h1>Treppen mit Stil und unverkennbarem Charakter.</h1>
+    <p class="lead">Gewendelt oder als Spindel, mit Glas, Edelstahl oder Holz. Ein paar Eindrücke, was mit Holz möglich ist.</p>
+  </div></section>
+  <section class="sec"><div class="wrap">
+    <div class="gallery">
+      <figure class="g1"><img src="img/photo-1645567454913-56c730ee1bb5.jpg" alt="Gewendelte Holztreppe von oben" loading="lazy"><figcaption class="tag">Beispielfoto · gewendelt</figcaption></figure>
+      <figure class="g2"><img src="img/photo-1595327775729-266512319652.jpg" alt="Holztreppe im Treppenhaus" loading="lazy"><figcaption class="tag">Beispielfoto</figcaption></figure>
+      <figure class="g3"><img src="img/photo-1676349648431-df8ff526d436.jpg" alt="Spindeltreppe mit Holzstufen unter einem Dachfenster" loading="lazy"><figcaption class="tag">Beispielfoto · Spindeltreppe</figcaption></figure>
+      <figure class="g4"><img src="img/photo-1547967339-46387816445f.jpg" alt="Gebogener Handlauf aus Edelstahl" loading="lazy"><figcaption class="tag">Beispielfoto · Edelstahl</figcaption></figure>
+      <figure class="g5"><img src="img/photo-1502005229762-cf1b2da7c5d6.jpg" alt="Holztreppe mit schwarzem Metallgeländer" loading="lazy"><figcaption class="tag">Beispielfoto</figcaption></figure>
+      <figure class="g2"><img src="img/photo-1662624915212-28c69aff68f3.jpg" alt="Gerade Treppe mit Holzstufen und Glas" loading="lazy"><figcaption class="tag">Beispielfoto</figcaption></figure>
+      <figure class="g1"><img src="img/photo-1589772424745-2c50f74e113b.jpg" alt="Wendeltreppe aus Holz von oben" loading="lazy"><figcaption class="tag">Beispielfoto · Spindel</figcaption></figure>
+    </div>
+    <p class="note small" style="margin-top:28px">Platzhalter: Hier gehören Fotos Ihrer eigenen Treppen hin. Wir setzen sie ein, sobald Sie uns Bilder schicken.</p>
+  </div></section>
+</div>
+
+<!-- ============ OBERFLÄCHE ============ -->
+<div class="page" data-page="oberflaeche" hidden>
+  <section class="phead"><div class="wrap">
+    <div class="crumb"><a href="#start">Start</a> / Oberfläche</div>
+    <p class="eyebrow">Oberfläche</p>
+    <h1>Lösungsmittelfrei lackiert, UV-gehärtet.</h1>
+    <p class="lead">Eine Treppe wird jeden Tag begangen. Deshalb bekommt sie bei uns eine Oberfläche, die das aushält.</p>
+  </div></section>
+  <div class="wide"><img src="img/photo-1611072337226-1140ab367200.jpg" alt="Helles Holz mit natürlicher Maserung"><span class="tag">Beispielfoto</span></div>
+  <section class="sec"><div class="wrap split" style="align-items:start">
+    <p class="big">Alle Holzteile werden mit lösungsmittelfreiem Acryllack beschichtet und UV-gehärtet.</p>
+    <ul class="list">
+      <li>Lösungsmittelfrei <span>Acryllack</span></li>
+      <li>UV-gehärtet <span>Härtung mit UV-Licht</span></li>
+      <li>100 % Festkörperanteil <span></span></li>
+      <li>Nicht klassifizierungspflichtig <span>nach EG-Recht</span></li>
+      <li>Abriebfestigkeit <span>doppelt so hoch wie bei DD-Lack</span></li>
+    </ul>
+  </div></section>
+</div>
+
+<!-- ============ ÜBER UNS ============ -->
+<div class="page" data-page="ueber-uns" hidden>
+  <section class="phead"><div class="wrap">
+    <div class="crumb"><a href="#start">Start</a> / Über uns</div>
+    <p class="eyebrow">Über uns</p>
+    <h1>Bautischlerei Klaus-Ulrich Schmitz.</h1>
+    <p class="lead">Von A wie Ausstellung bis Z wie Zubehör. Bei uns sind Sie immer richtig.</p>
+  </div></section>
+  <section class="sec"><div class="wrap split">
+    <div>
+      <p class="big">„Als Schreinermeister kann ich Ihnen eine professionelle Beratung anbieten.“</p>
+      <p style="margin-top:18px"><b>Klaus-Ulrich Schmitz</b><br><span class="small">Schreinermeister, Inhaber</span></p>
+      <p style="margin-top:28px">Unser Betrieb sitzt an der Barloer Ringstraße in Bocholt-Barlo. Schwerpunkt sind Treppen aus Holz. Außerdem sind wir Ihr Ansprechpartner für Türen und Fenster.</p>
+      <p>Gerne würden wir Sie ganz unverbindlich und individuell beraten.</p>
+      <div class="btns"><a class="btn solid" href="#kontakt">Kontakt</a></div>
+    </div>
+    <div class="im"><img src="img/photo-1659930087003-2d64e33181f7.jpg" alt="Schreiner zeichnet mit Bleistift auf einem Holzbrett an" loading="lazy"><span class="tag">Beispielfoto</span></div>
+  </div></section>
+  <section class="sec alt"><div class="wrap">
+    <div class="gallery">
+      <figure class="g3"><img src="img/photo-1626081063434-79a2169791b1.jpg" alt="Holzbrett wird ausgemessen" loading="lazy"><figcaption class="tag">Beispielfoto</figcaption></figure>
+      <figure class="g4"><img src="img/photo-1497219055242-93359eeed651.jpg" alt="Arbeit mit dem Stechbeitel" loading="lazy"><figcaption class="tag">Beispielfoto</figcaption></figure>
+      <figure class="g5"><img src="img/photo-1788296817269-8df0458ab799.jpg" alt="Hobelbank in einer Werkstatt" loading="lazy"><figcaption class="tag">Beispielfoto</figcaption></figure>
+    </div>
+  </div></section>
+</div>
+
+<!-- ============ PROSPEKT & RÜCKRUF ============ -->
+<div class="page" data-page="prospekt" hidden>
+  <section class="phead"><div class="wrap">
+    <div class="crumb"><a href="#start">Start</a> / Prospekt &amp; Rückruf</div>
+    <p class="eyebrow">Prospekt &amp; Rückruf</p>
+    <h1>Gerne senden wir Ihnen einen Prospekt zu oder rufen Sie zurück.</h1>
+  </div></section>
+  <section class="sec"><div class="wrap split" style="align-items:start">
+    <form id="form" novalidate>
+      <div class="full"><label>Ich möchte</label>
+        <div class="choice">
+          <label><input type="radio" name="art" value="Prospekt" checked> einen Prospekt</label>
+          <label><input type="radio" name="art" value="Rückruf"> einen Rückruf</label>
+        </div></div>
+      <div class="full"><label for="f-name">Name</label><input id="f-name" name="Name" autocomplete="name" required></div>
+      <div class="full"><label for="f-adr">Adresse</label><input id="f-adr" name="Adresse" autocomplete="street-address"></div>
+      <div><label for="f-plz">Postleitzahl</label><input id="f-plz" name="PLZ" inputmode="numeric" autocomplete="postal-code"></div>
+      <div><label for="f-ort">Ort</label><input id="f-ort" name="Ort" autocomplete="address-level2"></div>
+      <div><label for="f-tel">Telefon</label><input id="f-tel" name="Telefon" type="tel" autocomplete="tel"></div>
+      <div><label for="f-mail">E-Mail</label><input id="f-mail" name="E-Mail" type="email" autocomplete="email"></div>
+      <div class="full"><label for="f-txt">Ihr Text</label><textarea id="f-txt" name="Text" placeholder="Zum Beispiel: Treppe ins Obergeschoss, Holzart, ungefähre Maße …"></textarea></div>
+      <div class="full"><button class="btn solid" type="submit" style="cursor:pointer">Anfrage per E-Mail senden</button>
+      <p class="small" style="margin-top:12px">Ihr E-Mail-Programm öffnet sich mit der fertigen Nachricht an Schmitz@TreppenProfi.de. Es wird nichts auf dieser Website gespeichert.</p>
+      <p class="small" id="f-msg" role="status"></p></div>
+    </form>
+    <div>
+      <div class="im" style="position:relative"><img src="img/photo-1634212926670-026e0b5df7bc.jpg" alt="Holztreppe in einem warmen Treppenhaus" style="aspect-ratio:4/3;object-fit:cover;width:100%"><span class="tag" style="position:absolute;left:12px;bottom:12px">Beispielfoto</span></div>
+      <h3 style="margin-top:28px">Lieber direkt anrufen?</h3>
+      <dl class="kv"><dt>Telefon</dt><dd><a href="tel:+49287137721">02871 / 37721</a></dd><dt>Telefax</dt><dd>02871 / 30909</dd></dl>
+    </div>
+  </div></section>
+</div>
+
+<!-- ============ KONTAKT ============ -->
+<div class="page" data-page="kontakt" hidden>
+  <section class="phead"><div class="wrap">
+    <div class="crumb"><a href="#start">Start</a> / Kontakt</div>
+    <p class="eyebrow">Kontakt</p>
+    <h1>So erreichen Sie uns.</h1>
+    <p class="lead">Gerne würden wir Sie ganz unverbindlich und individuell beraten.</p>
+  </div></section>
+  <section class="sec"><div class="wrap split" style="align-items:start">
+    <div>
+      <h3>Treppen Schmitz</h3>
+      <p>Klaus-Ulrich Schmitz Bautischlerei<br>Barloer Ringstr. 78<br>46397 Bocholt-Barlo</p>
+      <dl class="kv" style="margin-top:22px">
+        <dt>Telefon</dt><dd><a href="tel:+49287137721">02871 / 37721</a></dd>
+        <dt>Telefax</dt><dd>02871 / 30909</dd>
+        <dt>E-Mail</dt><dd><a href="mailto:Schmitz@TreppenProfi.de">Schmitz@TreppenProfi.de</a></dd>
+      </dl>
+      <div class="btns">
+        <a class="btn solid" href="https://www.google.com/maps/search/?api=1&amp;query=Barloer+Ringstr.+78,+46397+Bocholt" target="_blank" rel="noopener">Route planen</a>
+        <a class="btn line" href="#prospekt">Prospekt &amp; Rückruf</a>
+      </div>
+    </div>
+    <div class="im" style="position:relative"><img src="img/photo-1780245997494-8132f4e8de0d.jpg" alt="Geschwungene Holztreppe mit weißen Stäben" loading="lazy" style="aspect-ratio:4/5;object-fit:cover;width:100%"><span class="tag" style="position:absolute;left:12px;bottom:12px">Beispielfoto</span></div>
+  </div></section>
+</div>
+
+<!-- ============ IMPRESSUM ============ -->
+<div class="page" data-page="impressum" hidden>
+  <section class="phead"><div class="wrap"><div class="crumb"><a href="#start">Start</a> / Impressum</div><h1>Impressum</h1></div></section>
+  <section class="sec legal"><div class="wrap">
+    <p class="note small">Entwurf. Die markierten Angaben bitte ergänzen, bevor die Seite online geht.</p>
+    <h2>Angaben gemäß § 5 DDG</h2>
+    <p>Klaus-Ulrich Schmitz<br>Bautischlerei (Treppen Schmitz)<br>Barloer Ringstr. 78<br>46397 Bocholt</p>
+    <h2>Kontakt</h2>
+    <p>Telefon: 02871 / 37721<br>Telefax: 02871 / 30909<br>E-Mail: Schmitz@TreppenProfi.de</p>
+    <h2>Berufsangaben</h2>
+    <p>Berufsbezeichnung: Schreinermeister (verliehen in Deutschland)<br>Zuständige Kammer: <span class="todo">Handwerkskammer bitte ergänzen</span></p>
+    <h2>Umsatzsteuer</h2>
+    <p>Umsatzsteuer-Identifikationsnummer gemäß § 27a UStG: <span class="todo">bitte ergänzen</span></p>
+  </div></section>
+</div>
+
+<!-- ============ DATENSCHUTZ ============ -->
+<div class="page" data-page="datenschutz" hidden>
+  <section class="phead"><div class="wrap"><div class="crumb"><a href="#start">Start</a> / Datenschutz</div><h1>Datenschutz</h1></div></section>
+  <section class="sec legal"><div class="wrap">
+    <p class="note small">Entwurf, keine Rechtsberatung. Bitte vor der Veröffentlichung prüfen lassen und um Angaben zum Webhoster ergänzen.</p>
+    <h2>Verantwortlich</h2>
+    <p>Klaus-Ulrich Schmitz, Barloer Ringstr. 78, 46397 Bocholt, Schmitz@TreppenProfi.de</p>
+    <h2>Was diese Website speichert</h2>
+    <p>Diese Website setzt keine Cookies und verwendet keine Analyse- oder Werbedienste. Schriften und Bilder liegen auf dem eigenen Server, es werden keine Daten an Google Fonts übertragen.</p>
+    <h2>Server-Protokolle</h2>
+    <p>Beim Aufruf speichert der Webhoster technisch notwendige Daten (zum Beispiel IP-Adresse, Uhrzeit, aufgerufene Seite) in Protokolldateien. <span class="todo">Name des Hosters und Speicherdauer ergänzen</span></p>
+    <h2>Anfragen per E-Mail</h2>
+    <p>Das Anfrageformular speichert nichts. Es öffnet Ihr E-Mail-Programm. Ihre Nachricht verwenden wir nur, um Ihre Anfrage zu beantworten.</p>
+    <h2>Ihre Rechte</h2>
+    <p>Sie haben das Recht auf Auskunft, Berichtigung, Löschung und Einschränkung der Verarbeitung Ihrer Daten sowie ein Beschwerderecht bei der Aufsichtsbehörde (in NRW: LDI NRW).</p>
+  </div></section>
+</div>
+
+<!-- Weiter-Kacheln auf Unterseiten -->
+<section class="sec alt" id="nextsec" hidden><div class="wrap">
+  <p class="eyebrow">Weiter</p>
+  <div class="nextrow" id="next"></div>
+</div></section>
+
+<section class="sec cta" id="cta"><div class="wrap">
+  <div>
+    <h2>Lassen Sie sich beraten.</h2>
+    <p style="color:#cfc5b5;max-width:30em">Prospekt anfordern, Rückruf vereinbaren oder einfach anrufen. Unverbindlich und individuell.</p>
+    <div class="btns"><a class="btn solid" href="#prospekt">Prospekt &amp; Rückruf</a><a class="btn line" href="tel:+49287137721">02871 37721</a></div>
+  </div>
+  <dl>
+    <dt>Adresse</dt><dd>Barloer Ringstr. 78, 46397 Bocholt</dd>
+    <dt>Telefon</dt><dd><a href="tel:+49287137721">02871 / 37721</a></dd>
+    <dt>Telefax</dt><dd>02871 / 30909</dd>
+    <dt>E-Mail</dt><dd><a href="mailto:Schmitz@TreppenProfi.de">Schmitz@TreppenProfi.de</a></dd>
+  </dl>
+</div></section>
+
+</main>
+
+<footer><div class="wrap">
+  <div><b>Treppen Schmitz</b><p style="margin-top:10px">Klaus-Ulrich Schmitz Bautischlerei<br>Barloer Ringstr. 78 · 46397 Bocholt-Barlo</p></div>
+  <ul><li><a href="#treppen">Treppen</a></li><li><a href="#beispiele">Beispiele</a></li><li><a href="#oberflaeche">Oberfläche</a></li><li><a href="#ueber-uns">Über uns</a></li></ul>
+  <ul><li><a href="#prospekt">Prospekt &amp; Rückruf</a></li><li><a href="#kontakt">Kontakt</a></li><li><a href="#impressum">Impressum</a></li><li><a href="#datenschutz">Datenschutz</a></li></ul>
+  <div class="base"><span>© Treppen Schmitz, Bocholt</span><span id="credits"></span></div>
+</div></footer>
+
+<script>
+{
+/* Fehlt ein Foto in img/, wird es direkt von Unsplash geladen */
+document.querySelectorAll('img[src^="img/photo-"]').forEach(im=>{im.addEventListener('error',()=>{const id=im.getAttribute('src').slice(4,-4);if(!im.dataset.f){im.dataset.f=1;im.src=`https://images.unsplash.com/${id}?auto=format&fit=crop&w=1600&q=72`;}},{once:false});});
+
+document.getElementById('credits').textContent='Designvorschlag. Fotos: Unsplash (Unsplash-Lizenz), u. a. Zac Gudakov, Alex Shu, r t, Steven Ungermann, Marcela Miranda, Junar Eliang, Minh Đức, Craft Kitties.';
+
+/* Treppen-Kacheln */
+const cats=[["treppen","Viertelgewendelt","Zum Beispiel in Ahorn natur","photo-1645567454913-56c730ee1bb5"],
+["treppen","Spindeltreppe","Mit Edelstahlrohr","photo-1676349648431-df8ff526d436"],
+["treppen","Glas &amp; Edelstahl","Sicherheitsglas oder polierte Staketen","photo-1668911492597-aa358934d750"],
+["beispiele","Beispiele","Eindrücke aus Holz","photo-1595327775729-266512319652"]];
+document.getElementById('homecards').innerHTML=cats.map(c=>`<a class="card" href="#${c[0]}"><div class="im"><img src="img/${c[3]}.jpg" alt="" loading="lazy"><span class="tag">Beispielfoto</span></div><h3>${c[1]}</h3><p>${c[2]}</p></a>`).join('');
+
+/* Modelle der alten Online-Ausstellung (Ausstellung I und II) */
+const models=[["Buche hell","mit Edelstahl-Lochblech zwischen den Stufen"],["Ahorn natur","¼ gewendelt"],["Esche weiß pigmentiert / Buche hell","mit rundem Handlauf"],["Ahorn / Kirschbaum","hell gebeizt"],["Ahorn schwarz lackiert mit Flitterlack","Spindeltreppe mit Edelstahlrohr, Geländer Edelstahl mit rundem Holzhandlauf"],["Ahorn natur","¼ gewendelt"],["Buche hell","Geländer aus Sicherheitsglas mit Haltern"],["Ahorn natur","Geländer aus Edelstahlstaketen, poliert"]];
+document.getElementById('models').innerHTML=models.map((m,i)=>`<tr><td>${String(i+1).padStart(2,'0')}</td><td>${m[0]}</td><td>${m[1]}</td></tr>`).join('');
+
+/* Anfrageformular: baut eine E-Mail zusammen */
+const form=document.getElementById('form');
+form.addEventListener('submit',e=>{e.preventDefault();
+  const fd=new FormData(form),art=fd.get('art');
+  if(!fd.get('Name').trim()){document.getElementById('f-msg').textContent='Bitte geben Sie Ihren Namen an.';form.querySelector('#f-name').focus();return;}
+  if(art==='Rückruf'&&!fd.get('Telefon').trim()){document.getElementById('f-msg').textContent='Für einen Rückruf brauchen wir Ihre Telefonnummer.';form.querySelector('#f-tel').focus();return;}
+  const lines=['Anfrage über die Website: '+art,''];
+  for(const [k,v] of fd){if(k!=='art'&&String(v).trim())lines.push(k+': '+v);}
+  location.href='mailto:Schmitz@TreppenProfi.de?subject='+encodeURIComponent(art+' – Anfrage über treppenprofi.de')+'&body='+encodeURIComponent(lines.join('\n'));
+  document.getElementById('f-msg').textContent='Ihr E-Mail-Programm sollte sich jetzt öffnen. Falls nicht: Schmitz@TreppenProfi.de oder 02871 37721.';
+});
+
+/* Seiten: jede Rubrik ist eine eigene Seite (#treppen usw.) */
+const pages=[...document.querySelectorAll('.page')],menu=document.getElementById('menu'),burger=document.getElementById('burger');
+const titles={start:'Treppen Schmitz · Schreinermeister Klaus-Ulrich Schmitz, Bocholt-Barlo',treppen:'Treppen · Treppen Schmitz Bocholt',beispiele:'Beispiele · Treppen Schmitz Bocholt',oberflaeche:'Oberfläche · Treppen Schmitz Bocholt','ueber-uns':'Über uns · Treppen Schmitz Bocholt',prospekt:'Prospekt & Rückruf · Treppen Schmitz Bocholt',kontakt:'Kontakt · Treppen Schmitz Bocholt',impressum:'Impressum · Treppen Schmitz',datenschutz:'Datenschutz · Treppen Schmitz'};
+const nexts={treppen:['beispiele','oberflaeche','prospekt'],beispiele:['treppen','oberflaeche','ueber-uns'],oberflaeche:['treppen','beispiele','prospekt'],'ueber-uns':['treppen','beispiele','kontakt'],prospekt:['treppen','beispiele','kontakt'],kontakt:['treppen','beispiele','ueber-uns']};
+const tiles={treppen:['Treppen','Form, Holz und Geländer','photo-1580911498851-4999ad5327b6'],beispiele:['Beispiele','Eindrücke aus Holz','photo-1645567454913-56c730ee1bb5'],oberflaeche:['Oberfläche','UV-gehärteter Acryllack','photo-1611072337226-1140ab367200'],'ueber-uns':['Über uns','Schreinermeister aus Barlo','photo-1659930087003-2d64e33181f7'],prospekt:['Prospekt & Rückruf','Unverbindlich anfragen','photo-1634212926670-026e0b5df7bc'],kontakt:['Kontakt','Barloer Ringstr. 78, Bocholt','photo-1780245997494-8132f4e8de0d']};
+const route=()=>{let h=location.hash.slice(1);if(!titles[h])h='start';
+  pages.forEach(p=>p.hidden=p.dataset.page!==h);
+  document.title=titles[h];
+  menu.querySelectorAll('a').forEach(a=>a.getAttribute('href')==='#'+h?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+  const n=nexts[h];document.getElementById('nextsec').hidden=!n;
+  if(n)document.getElementById('next').innerHTML=n.map(k=>`<a class="card" href="#${k}"><div class="im"><img src="img/${tiles[k][2]}.jpg" alt="" loading="lazy"><span class="tag">Beispielfoto</span></div><h3>${tiles[k][0]}</h3><p>${tiles[k][1]}</p></a>`).join('');
+  document.getElementById('cta').hidden=(h==='prospekt'||h==='kontakt');
+  menu.classList.remove('open');burger.setAttribute('aria-expanded','false');
+  window.scrollTo(0,0);};
+burger.addEventListener('click',()=>{const o=menu.classList.toggle('open');burger.setAttribute('aria-expanded',o);});
+addEventListener('hashchange',route);route();
+}
+</script>
+</body>
+</html>
