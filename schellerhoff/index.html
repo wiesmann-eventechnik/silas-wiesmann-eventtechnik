@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Radbude Schellerhoff · Fahrradhandel &amp; Reparatur in Gescher</title>
+<meta name="description" content="Radbude Schellerhoff in Gescher: Fahrräder und E-Bikes von Bergamont, Batavus, Qwic, Tenways und mehr, Zubehör und eine Meisterwerkstatt mit Bosch- und Shimano-Service. Stationsweg 2, Tel. 02542 4040.">
+<style>
+/* VOICE   Fahrradladen im Ort: direkt, freundlich, Meister erklärt selbst
+   IDEA    Ladenschild und Werkstattzettel: Gelb auf Schwarz wie das alte Schild, Öffnungszeiten immer griffbereit
+   PICTURE echte Fotos (Unsplash), große Werkstattbilder, Räder im Alltag
+   COLOUR  Schwarz #151412, Schildgelb #f4c20d, Werkstattrot #c62b1f, Papier #f5f2ea
+   TYPE    Bitter (Titel, Slab wie Schablonenschrift) + Source Sans 3 (Text), beide lokal
+   LAYOUT  Laptop: Foto groß mit Öffnungszeiten-Zettel daneben; Handy: Foto, Titel, Anruf-Knopf, Zeiten untereinander */
+@font-face{font-family:Bitter;src:url(fonts/bitter.woff2) format("woff2");font-weight:500 800;font-display:swap}
+@font-face{font-family:"Source Sans 3";src:url(fonts/source-sans-3.woff2) format("woff2");font-weight:400 700;font-display:swap}
+@font-face{font-family:"Source Sans 3";src:url(fonts/source-sans-3-italic.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
+:root{color-scheme:light;--ink:#151412;--soft:#5d5a53;--line:#e2ddd0;--paper:#f5f2ea;--yellow:#f4c20d;--red:#c62b1f;--red2:#a32117}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);font:400 18px/1.6 "Source Sans 3",Arial,sans-serif;overflow-x:clip}
+a{color:inherit}
+img{display:block;max-width:100%}
+h1,h2,h3{font-family:Bitter,Georgia,serif;font-weight:800;line-height:1.08;margin:0;letter-spacing:-.01em}
+h2{font-size:clamp(30px,3.6vw,46px);margin-bottom:18px}
+h3{font-size:22px;margin-bottom:8px}
+p{margin:0 0 14px;max-width:64ch}
+ul{margin:0 0 14px;padding-left:20px}
+li{margin-bottom:4px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(4vw,18px)}
+.sec{padding:clamp(56px,7vw,96px) 0}
+.paper{background:var(--paper)}
+.dark{background:var(--ink);color:#eeebe3}
+.kicker{font:700 14px/1 "Source Sans 3",sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--red);margin-bottom:14px;display:block}
+.dark .kicker{color:var(--yellow)}
+.lead{font-size:21px;color:var(--soft)}
+.dark .lead{color:#cfcabe}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:4px;font-weight:700;text-decoration:none;border:2px solid var(--ink);background:var(--ink);color:#fff;font-size:17px}
+.btn:hover{background:#000}
+.btn.y{background:var(--yellow);border-color:var(--yellow);color:var(--ink)}
+.btn.y:hover{background:#ffd43a}
+.btn.o{background:transparent;color:inherit}
+.dark .btn.o,.hero .btn.o{border-color:#eeebe3}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+
+/* Kopf */
+.top{background:var(--ink);color:#fff;position:sticky;top:0;z-index:20}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;height:74px}
+.mark{text-decoration:none;display:flex;flex-direction:column;line-height:1}
+.mark b{font:800 italic 30px/1 Bitter,serif;color:var(--yellow);letter-spacing:-.02em}
+.mark span{font:600 12px/1 "Source Sans 3",sans-serif;letter-spacing:.32em;text-transform:uppercase;color:#fff;margin-top:5px;border-top:2px solid var(--red);padding-top:4px}
+#menu{display:flex;gap:4px;align-items:center}
+#menu a{text-decoration:none;padding:9px 12px;font-weight:600;font-size:16px;color:#e6e2d8;border-radius:3px}
+#menu a:hover{color:#fff;background:#2a2824}
+#menu a[aria-current]{color:var(--ink);background:var(--yellow)}
+#menu .tel{margin-left:10px;color:var(--yellow);border:2px solid var(--yellow)}
+.burger{display:none;background:none;border:2px solid #fff;color:#fff;font:700 15px "Source Sans 3",sans-serif;padding:8px 12px;border-radius:3px}
+@media(max-width:940px){
+ .burger{display:block}
+ #menu{display:none;position:absolute;left:0;right:0;top:74px;background:var(--ink);flex-direction:column;align-items:stretch;padding:8px 18px 18px;border-top:1px solid #333}
+ #menu.open{display:flex}
+ #menu a{padding:13px 8px;font-size:18px;border-bottom:1px solid #2c2a26}
+ #menu .tel{margin:12px 0 0;text-align:center}
+}
+
+/* Startseite Hero */
+.hero{position:relative;background:var(--ink);color:#fff}
+.hero .ph{position:relative;height:min(78vh,720px);min-height:460px;overflow:hidden}
+.hero .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.hero .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(15,14,12,.82) 0%,rgba(15,14,12,.45) 48%,rgba(15,14,12,.05) 80%)}
+.hero .txt{position:absolute;inset:0;display:flex;align-items:flex-end;z-index:2}
+.hero .txt .wrap{width:100%;padding-bottom:clamp(36px,6vw,72px);display:grid;grid-template-columns:1.4fr .8fr;gap:40px;align-items:end}
+.hero h1{font-size:clamp(40px,5.6vw,76px);max-width:13ch}
+.hero h1 em{font-style:normal;color:var(--yellow)}
+.hero p{font-size:21px;color:#e9e5db;max-width:44ch;margin-top:16px}
+.zettel{background:var(--paper);color:var(--ink);padding:24px 26px 20px;border-top:6px solid var(--yellow);box-shadow:0 18px 40px rgba(0,0,0,.35);max-width:420px;justify-self:end}
+.zettel h3{font-size:20px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.status{font:700 13px/1 "Source Sans 3",sans-serif;padding:6px 9px;border-radius:3px;background:#e7e2d4;white-space:nowrap}
+.status.auf{background:#1f7a3a;color:#fff}
+.status.zu{background:var(--red);color:#fff}
+.zeiten{width:100%;border-collapse:collapse;font-size:17px;margin:10px 0 6px}
+.zeiten td{padding:6px 0;border-bottom:1px dashed #cfc8b6;vertical-align:top}
+.zeiten td+td{text-align:right;white-space:nowrap;padding-left:12px}
+.zeiten tr.heute td{font-weight:700}
+.zeiten tr.ruhe td+td{color:var(--red);font-weight:700}
+.zettel small{color:var(--soft);font-size:15px}
+@media(max-width:900px){
+ .hero .ph{height:auto;min-height:0;aspect-ratio:4/3}
+ .hero .ph::after{background:linear-gradient(0deg,rgba(15,14,12,.7),rgba(15,14,12,0) 60%)}
+ .hero .txt{position:static}
+ .hero .txt .wrap{grid-template-columns:1fr;padding-top:28px;gap:28px}
+ .zettel{justify-self:stretch;max-width:none}
+}
+
+/* Leiste mit Fakten */
+.facts{background:var(--yellow);color:var(--ink)}
+.facts .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:0}
+.facts .wrap>div{padding:22px 24px 22px 0;font-weight:600;font-size:18px;line-height:1.35}
+.facts b{display:block;font:800 22px/1.15 Bitter,serif;margin-bottom:4px}
+.facts .wrap>div+div{padding-left:24px;border-left:2px solid rgba(0,0,0,.18)}
+@media(max-width:760px){.facts .wrap{grid-template-columns:1fr}.facts .wrap>div+div{padding-left:0;border-left:0;border-top:2px solid rgba(0,0,0,.15)}}
+
+/* Kacheln */
+.tiles{display:grid;grid-template-columns:repeat(6,1fr);gap:16px;margin-top:34px}
+.tile{position:relative;display:block;text-decoration:none;color:#fff;overflow:hidden;border-radius:4px;background:#222;min-height:300px}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.tile:hover img{transform:scale(1.04)}
+.tile::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(10,10,9,.82),rgba(10,10,9,0) 58%)}
+.tile span{position:absolute;left:20px;right:20px;bottom:18px;z-index:2}
+.tile h3{font-size:26px;margin:0 0 4px}
+.tile small{font-size:16px;color:#e4dfd3;display:block;line-height:1.35}
+.tile.big{grid-column:span 3;min-height:400px}
+.tile.mid{grid-column:span 2}
+@media(max-width:900px){.tiles{grid-template-columns:1fr 1fr}.tile.big,.tile.mid{grid-column:span 1;min-height:260px}.tile.big:first-child{grid-column:span 2}}
+@media(max-width:560px){.tiles{grid-template-columns:1fr}.tile.big:first-child{grid-column:span 1}}
+
+/* Split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,70px);align-items:center}
+.split.rev .pic{order:2}
+.pic{position:relative}
+.pic img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:4px}
+.pic.tall img{aspect-ratio:4/5}
+.pic figcaption{font-size:14px;color:var(--soft);margin-top:8px}
+.quote{border-left:5px solid var(--yellow);padding:4px 0 4px 22px;margin:22px 0;font-size:21px;font-style:italic;max-width:56ch}
+.quote cite{display:block;font-style:normal;font-weight:700;font-size:16px;margin-top:10px;color:var(--soft)}
+.dark .quote cite{color:#bdb7aa}
+@media(max-width:860px){.split{grid-template-columns:1fr}.split.rev .pic{order:0}}
+
+/* Marken */
+.brands{display:flex;flex-wrap:wrap;gap:10px 12px;margin:24px 0 0;padding:0;list-style:none}
+.brands li{font:700 20px/1 Bitter,serif;padding:14px 18px;border:2px solid var(--ink);border-radius:3px;margin:0}
+.dark .brands li{border-color:#4a4740}
+.small-brands{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:10px 0 0}
+.small-brands li{background:#fff;border:1px solid var(--line);padding:6px 12px;border-radius:3px;font-weight:600;font-size:16px;margin:0}
+
+/* Besuch */
+.visit{display:grid;grid-template-columns:1.1fr .9fr;gap:0;background:var(--paper);border-radius:4px;overflow:hidden}
+.visit .pic img{height:100%;aspect-ratio:auto;border-radius:0;min-height:360px}
+.visit .box{padding:clamp(28px,4vw,48px)}
+.visit address{font-style:normal;font-size:20px;line-height:1.5;margin-bottom:16px}
+.visit .box a.line{display:block;font-weight:700;font-size:20px;text-decoration:none;margin:4px 0}
+.visit .box a.line:hover{text-decoration:underline}
+@media(max-width:860px){.visit{grid-template-columns:1fr}.visit .pic img{min-height:240px;aspect-ratio:16/10}}
+
+/* Unterseiten */
+.phead{position:relative;color:#fff;background:var(--ink)}
+.phead img{width:100%;height:clamp(260px,42vh,440px);object-fit:cover;opacity:.7}
+.phead::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(15,14,12,.85),rgba(15,14,12,.15) 70%)}
+.phead .wrap{z-index:2}
+.phead .wrap{position:absolute;left:0;right:0;bottom:0;padding-bottom:clamp(26px,4vw,46px)}
+.phead h1{font-size:clamp(38px,5vw,64px)}
+.phead p{font-size:20px;color:#ece8de;margin:12px 0 0;max-width:52ch}
+.crumb{font-size:15px;color:#d8d3c7;margin-bottom:10px}
+.crumb a{color:var(--yellow);text-decoration:none}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:30px}
+.card img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:4px;margin-bottom:14px}
+.card p{font-size:17px;color:var(--soft)}
+@media(max-width:860px){.cards{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.cards{grid-template-columns:1fr}}
+.list2{columns:2;column-gap:40px;padding-left:20px}
+.list2 li{break-inside:avoid}
+@media(max-width:600px){.list2{columns:1}}
+.note{background:#fff8d9;border-left:5px solid var(--yellow);padding:16px 20px;font-size:17px;max-width:70ch}
+.steps{counter-reset:s;list-style:none;padding:0;margin:26px 0 0;display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.steps li{counter-increment:s;border-top:3px solid var(--ink);padding-top:14px;margin:0}
+.steps li::before{content:counter(s,decimal-leading-zero);font:800 34px/1 Bitter,serif;color:var(--red);display:block;margin-bottom:8px}
+.steps p{font-size:17px;color:var(--soft)}
+@media(max-width:760px){.steps{grid-template-columns:1fr}}
+.next{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.next a{padding:11px 16px;border:2px solid var(--ink);border-radius:3px;text-decoration:none;font-weight:700}
+.next a:hover{background:var(--yellow);border-color:var(--yellow)}
+
+/* Kontakt */
+.kgrid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,64px)}
+form label{display:block;font-weight:700;font-size:16px;margin:14px 0 6px}
+form input,form select,form textarea{width:100%;font:inherit;font-size:17px;padding:11px 12px;border:2px solid #cfc8b6;border-radius:3px;background:#fff}
+form input:focus,form select:focus,form textarea:focus{outline:none;border-color:var(--ink)}
+form textarea{min-height:130px;resize:vertical}
+form .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+form .hint{font-size:14px;color:var(--soft);margin-top:10px}
+.okmsg{background:#e7f3ea;border-left:5px solid #1f7a3a;padding:16px 20px}
+@media(max-width:860px){.kgrid{grid-template-columns:1fr}form .row{grid-template-columns:1fr}}
+.legal h2{font-size:28px;margin-top:34px}
+.legal h3{font-size:20px;margin-top:24px}
+.legal p{font-size:17px}
+
+/* Fuß */
+footer{background:var(--ink);color:#cfcabe;padding:56px 0 30px;font-size:16px}
+footer .cols{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:30px}
+footer h4{font:700 15px/1 "Source Sans 3",sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--yellow);margin:0 0 14px}
+footer a{text-decoration:none}
+footer a:hover{color:#fff;text-decoration:underline}
+footer ul{list-style:none;padding:0;margin:0}
+footer .mark b{font-size:26px}
+footer .base{margin-top:40px;padding-top:18px;border-top:1px solid #34322d;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:14px;color:#9a958a}
+@media(max-width:860px){footer .cols{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){footer .cols{grid-template-columns:1fr}}
+.callbar{display:none}
+@media(max-width:700px){
+ .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--ink);border-top:3px solid var(--yellow)}
+ .callbar a{flex:1;text-align:center;color:#fff;text-decoration:none;font-weight:700;padding:13px 6px;font-size:16px}
+ .callbar a+a{border-left:1px solid #34322d}
+ .callbar a:first-child{color:var(--yellow)}
+ body{padding-bottom:52px}
+}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+
+<header class="top">
+ <div class="wrap">
+  <a class="mark" href="#start" aria-label="Radbude Schellerhoff, zur Startseite"><b>Radbude</b><span>Schellerhoff</span></a>
+  <button class="burger" aria-expanded="false" aria-controls="menu">Menü</button>
+  <nav id="menu" aria-label="Hauptmenü">
+   <a href="#start" data-sec="start">Start</a>
+   <a href="#fahrraeder" data-sec="fahrraeder">Fahrräder &amp; E-Bikes</a>
+   <a href="#zubehoer" data-sec="zubehoer">Zubehör</a>
+   <a href="#werkstatt" data-sec="werkstatt">Werkstatt</a>
+   <a href="#ueber-uns" data-sec="ueber-uns">Über uns</a>
+   <a href="#kontakt" data-sec="kontakt">Kontakt</a>
+   <a class="tel" href="tel:+4925424040">02542 4040</a>
+  </nav>
+ </div>
+</header>
+
+<main>
+
+<!-- ===================== START ===================== -->
+<section data-page="start">
+ <div class="hero">
+  <div class="ph"><img src="img/photo-1676531356064-0a527118baf4.jpg" data-id="1676531356064-0a527118baf4" alt="Mechaniker repariert ein E-Bike in der Werkstatt" fetchpriority="high"></div>
+  <div class="txt">
+   <div class="wrap">
+    <div>
+     <h1>Fahrradhandel &amp; Reparatur <em>in Gescher</em></h1>
+     <p>Neue Räder und E-Bikes, das passende Zubehör und eine Meisterwerkstatt, die fast jedes Fabrikat wieder flott macht. Am Stationsweg 2.</p>
+     <div class="btns">
+      <a class="btn y" href="tel:+4925424040">Anrufen: 02542 4040</a>
+      <a class="btn o" href="#werkstatt">Zur Werkstatt</a>
+     </div>
+    </div>
+    <aside class="zettel" aria-label="Öffnungszeiten">
+     <h3>Öffnungszeiten <span class="status" data-status>&nbsp;</span></h3>
+     <table class="zeiten" data-zeiten></table>
+     <small>Mittwochs ist Ruhetag.</small>
+    </aside>
+   </div>
+  </div>
+ </div>
+
+ <div class="facts">
+  <div class="wrap">
+   <div><b>Meisterbetrieb</b>Zertifizierter Handwerksbetrieb für Fahrräder und E-Bikes</div>
+   <div><b>Bosch &amp; Shimano</b>Regelmäßig geschult für Inspektion und Wartung von E-Bike-Systemen</div>
+   <div><b>Acht Fahrradmarken</b>Von Batavus bis Tenways, dazu Zubehör vieler Anbieter</div>
+  </div>
+ </div>
+
+ <section class="sec">
+  <div class="wrap">
+   <span class="kicker">Im Laden</span>
+   <h2>Was Sie bei uns finden</h2>
+   <p class="lead">Ob für den Weg zur Arbeit, die Runde durchs Münsterland oder das erste eigene Rad: Kommen Sie vorbei, schauen Sie sich die Räder in Ruhe an und lassen Sie sich beraten.</p>
+   <div class="tiles">
+    <a class="tile big" href="#fahrraeder"><img src="img/photo-1778574171631-ed9578da400b.jpg" data-id="1778574171631-ed9578da400b" alt="Zwei Personen fahren mit E-Bikes an einem See entlang" loading="lazy"><span><h3>E-Bikes</h3><small>Zum Beispiel von Qwic und Tenways</small></span></a>
+    <a class="tile big" href="#fahrraeder"><img src="img/photo-1627363707801-543bdb44faf3.jpg" data-id="1627363707801-543bdb44faf3" alt="Rotes Stadtrad mit Kiste auf dem Gepäckträger" loading="lazy"><span><h3>City &amp; Trekking</h3><small>Alltagsräder für Stadt, Land und Radweg</small></span></a>
+    <a class="tile mid" href="#fahrraeder"><img src="img/photo-1559887503-33082f092a4c.jpg" data-id="1559887503-33082f092a4c" alt="Junge fährt mit dem Rad durch eine Pfütze" loading="lazy"><span><h3>Kinderräder</h3><small>Für die Kleinen und die Großen</small></span></a>
+    <a class="tile mid" href="#zubehoer"><img src="img/photo-1596731530340-64945278d9f6.jpg" data-id="1596731530340-64945278d9f6" alt="Fahrradhelm liegt auf dem Gepäckträger eines E-Bikes" loading="lazy"><span><h3>Zubehör</h3><small>Taschen, Helme, Schlösser, Licht</small></span></a>
+    <a class="tile mid" href="#werkstatt"><img src="img/photo-1675798227643-da319f8ee8f7.jpg" data-id="1675798227643-da319f8ee8f7" alt="Hände ziehen ein Tretlager mit Werkzeug fest" loading="lazy"><span><h3>Werkstatt</h3><small>Inspektion, Wartung, Reparatur</small></span></a>
+   </div>
+  </div>
+ </section>
+
+ <section class="sec dark">
+  <div class="wrap split">
+   <figure class="pic tall" style="margin:0"><img src="img/photo-1760062573935-170daf94c45d.jpg" data-id="1760062573935-170daf94c45d" alt="Mechaniker zentriert ein Laufrad im Zentrierständer" loading="lazy"></figure>
+   <div>
+    <span class="kicker">Meisterwerkstatt</span>
+    <h2>Wir reparieren fast alle Hersteller</h2>
+    <p class="lead">Egal, wo Ihr Rad gekauft wurde: Wir bringen Fahrräder und Elektrofahrräder fast aller Hersteller wieder in Ordnung.</p>
+    <blockquote class="quote">„Als Meisterbetrieb besuchen meine Angestellten und ich regelmäßig die Weiterbildungen und Schulungen von Bosch und Shimano, um immer auf dem aktuellen Stand zu sein.“<cite>Detlev Schellerhoff, Inhaber</cite></blockquote>
+    <div class="btns"><a class="btn y" href="#werkstatt">Mehr zur Werkstatt</a><a class="btn o" href="tel:+4925424040">Termin absprechen</a></div>
+   </div>
+  </div>
+ </section>
+
+ <section class="sec">
+  <div class="wrap">
+   <span class="kicker">Marken im Sortiment</span>
+   <h2>Räder, die wir führen</h2>
+   <ul class="brands">
+    <li>Bergamont</li><li>Velo de Ville</li><li>BBF</li><li>Qwic</li><li>Batavus</li><li>Greens</li><li>Bikkel</li><li>Tenways</li>
+   </ul>
+   <div class="next" style="margin-top:26px"><a href="#fahrraeder">Zum Sortiment</a></div>
+  </div>
+ </section>
+
+ <section class="sec" style="padding-top:0">
+  <div class="wrap">
+   <div class="visit">
+    <figure class="pic" style="margin:0"><img src="img/photo-1767193315630-6a6683df1186.jpg" data-id="1767193315630-6a6683df1186" alt="Mechaniker arbeitet vor dem Laden an einem roten Fahrrad" loading="lazy"></figure>
+    <div class="box">
+     <span class="kicker">Besuchen Sie uns</span>
+     <h2>Am Stationsweg in Gescher</h2>
+     <address>Radbude Schellerhoff<br>Stationsweg 2<br>48712 Gescher</address>
+     <a class="line" href="tel:+4925424040">Tel. 02542 4040</a>
+     <a class="line" href="tel:+491714913442">Mobil 0171 4913442</a>
+     <a class="line" href="mailto:info@schellerhoff.com">info@schellerhoff.com</a>
+     <div class="btns"><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Stationsweg+2+48712+Gescher" target="_blank" rel="noopener">Route planen</a><a class="btn o" href="#kontakt">Kontakt &amp; Zeiten</a></div>
+    </div>
+   </div>
+  </div>
+ </section>
+</section>
+
+<!-- ===================== FAHRRÄDER ===================== -->
+<section data-page="fahrraeder" hidden>
+ <div class="phead">
+  <img src="img/photo-1601067095185-b8b73ad7db10.jpg" data-id="1601067095185-b8b73ad7db10" alt="Fahrrad im Laden neben einem Holztisch" style="object-position:50% 60%">
+  <div class="wrap"><div class="crumb"><a href="#start">Start</a> / Fahrräder &amp; E-Bikes</div><h1>Fahrräder &amp; E-Bikes</h1><p>Elektrofahrräder und Fahrräder von acht Marken, zum Anschauen und Probesitzen im Laden.</p></div>
+ </div>
+ <section class="sec">
+  <div class="wrap">
+   <span class="kicker">Für jeden Weg</span>
+   <h2>Welches Rad darf es sein?</h2>
+   <p class="lead">Wir verkaufen Citybikes, Trekkingräder, E-Bikes sowie Jugend- und Kinderräder. Welches Modell zu Ihnen passt, finden wir am besten gemeinsam im Laden heraus.</p>
+   <div class="cards">
+    <div class="card"><img src="img/photo-1758872620091-01bd58d235ba.jpg" data-id="1758872620091-01bd58d235ba" alt="Frau fährt mit dem Rad über eine Landstraße" loading="lazy" style="object-position:50% 35%"><h3>E-Bikes</h3><p>Mit Rückenwind zur Arbeit, zum Einkaufen oder auf Tour. Und wenn mal etwas ist, kümmert sich unsere Werkstatt um Antrieb und Akku-System.</p></div>
+    <div class="card"><img src="img/photo-1561991986-bea7b878e46a.jpg" data-id="1561991986-bea7b878e46a" alt="Schwarzes Hollandrad an einem Geländer" loading="lazy"><h3>City &amp; Trekking</h3><p>Robuste Alltagsräder mit Licht, Schutzblech und Gepäckträger, für kurze Wege im Ort und längere Strecken über Land.</p></div>
+    <div class="card"><img src="img/photo-1784871258485-4f992b9d25e4.jpg" data-id="1784871258485-4f992b9d25e4" alt="Junge fährt auf einem sonnigen Weg Fahrrad" loading="lazy"><h3>Kinder- &amp; Jugendräder</h3><p>Vom ersten eigenen Rad bis zum Jugendrad für den Schulweg. Kinderzubehör wie Sitze und Helme gibt es gleich dazu.</p></div>
+   </div>
+  </div>
+ </section>
+ <section class="sec paper">
+  <div class="wrap split">
+   <div>
+    <span class="kicker">Unsere Marken</span>
+    <h2>Elektrofahrräder und Fahrräder von</h2>
+    <ul class="brands">
+     <li>Bergamont</li><li>Velo de Ville</li><li>BBF</li><li>Qwic</li><li>Batavus</li><li>Greens</li><li>Bikkel</li><li>Tenways</li>
+    </ul>
+    <p style="margin-top:24px">Nicht jedes Modell steht immer im Laden. Rufen Sie gern vorher an, dann sagen wir Ihnen, was gerade da ist.</p>
+    <div class="btns"><a class="btn" href="tel:+4925424040">02542 4040</a><a class="btn o" href="#kontakt">Anfrage schreiben</a></div>
+   </div>
+   <figure class="pic tall" style="margin:0"><img src="img/photo-1648951825096-0cbf586aa11a.jpg" data-id="1648951825096-0cbf586aa11a" alt="Schaufenster mit vielen Fahrrädern" loading="lazy"></figure>
+  </div>
+ </section>
+ <section class="sec">
+  <div class="wrap split rev">
+   <figure class="pic" style="margin:0"><img src="img/photo-1676531356064-0a527118baf4.jpg" data-id="1676531356064-0a527118baf4" alt="Mechaniker arbeitet am Hinterrad eines E-Bikes" loading="lazy"></figure>
+   <div>
+    <span class="kicker">Nach dem Kauf</span>
+    <h2>Service aus derselben Hand</h2>
+    <p>Wer bei uns kauft, hat die Werkstatt gleich nebenan. Inspektion, Wartung und Reparatur erledigen wir selbst, auch für E-Bikes mit Bosch- und Shimano-Systemen.</p>
+    <div class="next"><a href="#werkstatt">Werkstatt</a><a href="#zubehoer">Zubehör</a></div>
+   </div>
+  </div>
+ </section>
+</section>
+
+<!-- ===================== ZUBEHÖR ===================== -->
+<section data-page="zubehoer" hidden>
+ <div class="phead">
+  <img src="img/photo-1760863329383-459cdaf70d54.jpg" data-id="1760863329383-459cdaf70d54" alt="Fahrradhelm und Trinkflasche auf einer Holzbank">
+  <div class="wrap"><div class="crumb"><a href="#start">Start</a> / Zubehör</div><h1>Zubehör &amp; Teile</h1><p>Fahrradzubehör und Ersatzteile der verschiedensten Anbieter, direkt zum Mitnehmen oder gleich montiert.</p></div>
+ </div>
+ <section class="sec">
+  <div class="wrap">
+   <div class="cards">
+    <div class="card"><img src="img/photo-1765979831421-6495a9324421.jpg" data-id="1765979831421-6495a9324421" alt="Fahrrad mit Korb und Kindersitz" loading="lazy"><h3>Taschen &amp; Körbe</h3><p>Fahrradtaschen zum Beispiel von Basil, New Looxs, Haberland, Reisenthel und Norco, passend befestigt mit Klickfix.</p>
+     <ul class="small-brands"><li>Basil</li><li>New Looxs</li><li>Haberland</li><li>Reisenthel</li><li>Norco</li><li>Klickfix</li></ul></div>
+    <div class="card"><img src="img/photo-1596731530340-64945278d9f6.jpg" data-id="1596731530340-64945278d9f6" alt="Grüner Fahrradhelm auf dem Gepäckträger" loading="lazy"><h3>Helme &amp; Schlösser</h3><p>Helme von Abus, Schlösser von Axa, Trelock und weiteren Herstellern.</p>
+     <ul class="small-brands"><li>Abus</li><li>Axa</li><li>Trelock</li></ul></div>
+    <div class="card"><img src="img/photo-1484920274317-87885fcbc504.jpg" data-id="1484920274317-87885fcbc504" alt="Fahrrad mit Korb vor einer orangen Wand" loading="lazy"><h3>Und vieles mehr</h3><p>Beleuchtung verschiedener Hersteller, Fahrradspiegel, Kinderzubehör und Bereifung.</p></div>
+   </div>
+  </div>
+ </section>
+ <section class="sec paper">
+  <div class="wrap split">
+   <div>
+    <span class="kicker">Gleich montiert</span>
+    <h2>Neues Licht, neuer Reifen?</h2>
+    <p>Bringen Sie Ihr Rad einfach mit. Was Sie bei uns kaufen, bauen wir auf Wunsch in der Werkstatt direkt an.</p>
+    <div class="next"><a href="#werkstatt">Werkstatt</a><a href="#fahrraeder">Fahrräder &amp; E-Bikes</a></div>
+   </div>
+   <figure class="pic" style="margin:0"><img src="img/photo-1562615193-cbeef074a501.jpg" data-id="1562615193-cbeef074a501" alt="Werkbank mit Kette, Kettenblatt und Werkzeug" loading="lazy"></figure>
+  </div>
+ </section>
+</section>
+
+<!-- ===================== WERKSTATT ===================== -->
+<section data-page="werkstatt" hidden>
+ <div class="phead">
+  <img src="img/photo-1760310936486-4dd450aab2a8.jpg" data-id="1760310936486-4dd450aab2a8" alt="Werkstattwand mit Werkzeugen über der Werkbank">
+  <div class="wrap"><div class="crumb"><a href="#start">Start</a> / Werkstatt</div><h1>Unsere Werkstatt</h1><p>Zertifizierter Handwerksbetrieb: Wir reparieren Fahrräder und Elektrofahrräder fast aller Hersteller.</p></div>
+ </div>
+ <section class="sec">
+  <div class="wrap split">
+   <div>
+    <span class="kicker">Meisterbetrieb</span>
+    <h2>Fachgerecht, auch beim E-Bike</h2>
+    <blockquote class="quote">„Als Meisterbetrieb besuchen meine Angestellten und ich regelmäßig die Weiterbildungen und Schulungen von Bosch und Shimano, um immer auf dem aktuellen Stand zu sein.“<cite>Detlev Schellerhoff</cite></blockquote>
+    <p>Daher bieten wir fachgerechte Inspektionen und Wartungen für alle Elektrofahrräder mit Bosch- und Shimano-Systemen und natürlich auch für andere Hersteller.</p>
+   </div>
+   <figure class="pic" style="margin:0"><img src="img/photo-1673870861521-626b40f9657e.jpg" data-id="1673870861521-626b40f9657e" alt="Mechaniker stellt mit dem Schraubendreher die Schaltung ein" loading="lazy"></figure>
+  </div>
+ </section>
+ <section class="sec paper">
+  <div class="wrap">
+   <span class="kicker">Leistungen</span>
+   <h2>Was wir für Sie erledigen</h2>
+   <div class="cards">
+    <div class="card"><img src="img/photo-1784215380835-1632473e92cb.jpg" data-id="1784215380835-1632473e92cb" alt="Fahrradrahmen wird mit einem Tuch gereinigt" loading="lazy"><h3>Inspektion &amp; Wartung</h3><p>Damit Ihr Rad sicher und zuverlässig bleibt, vor der Saison oder nach vielen Kilometern.</p></div>
+    <div class="card"><img src="img/photo-1675798227643-da319f8ee8f7.jpg" data-id="1675798227643-da319f8ee8f7" alt="Tretlager wird mit Werkzeug montiert" loading="lazy"><h3>Reparatur</h3><p>Für Fahrräder und Elektrofahrräder fast aller Hersteller, egal wo das Rad gekauft wurde.</p></div>
+    <div class="card"><img src="img/photo-1596731530340-64945278d9f6.jpg" data-id="1596731530340-64945278d9f6" alt="E-Bike mit Akku am Gepäckträger" loading="lazy"><h3>E-Bike-Service</h3><p>Inspektion und Wartung für Bosch- und Shimano-Systeme, mit regelmäßig geschultem Personal.</p></div>
+   </div>
+  </div>
+ </section>
+ <section class="sec">
+  <div class="wrap">
+   <span class="kicker">So einfach geht's</span>
+   <h2>Ihr Rad in die Werkstatt</h2>
+   <ol class="steps">
+    <li><h3>Anrufen oder schreiben</h3><p>Unter 02542 4040 oder per Formular. Sagen Sie kurz, was am Rad nicht stimmt.</p></li>
+    <li><h3>Vorbeibringen</h3><p>Zu den Öffnungszeiten an den Stationsweg 2. Mittwochs ist Ruhetag.</p></li>
+    <li><h3>Abholen</h3><p>Wir melden uns, sobald Ihr Rad fertig ist.</p></li>
+   </ol>
+   <div class="btns"><a class="btn y" href="tel:+4925424040">02542 4040 anrufen</a><a class="btn o" href="#kontakt">Werkstatt-Anfrage</a></div>
+  </div>
+ </section>
+</section>
+
+<!-- ===================== ÜBER UNS ===================== -->
+<section data-page="ueber-uns" hidden>
+ <div class="phead">
+  <img src="img/photo-1781887406440-695a68304d0a.jpg" data-id="1781887406440-695a68304d0a" alt="Radfahrer auf einer Allee im Abendlicht">
+  <div class="wrap"><div class="crumb"><a href="#start">Start</a> / Über uns</div><h1>Die Radbude</h1><p>Ein Fahrradladen mit eigener Meisterwerkstatt in Gescher, geführt von Detlev Schellerhoff.</p></div>
+ </div>
+ <section class="sec">
+  <div class="wrap split">
+   <div>
+    <span class="kicker">Wer wir sind</span>
+    <h2>Fahrradhandel &amp; Reparatur unter einem Dach</h2>
+    <p>Die Radbude Schellerhoff verkauft Fahrräder, E-Bikes und Zubehör und repariert in der eigenen Werkstatt Räder fast aller Hersteller. Als zertifizierter Handwerksbetrieb bilden sich Inhaber Detlev Schellerhoff und sein Team regelmäßig bei Bosch und Shimano weiter.</p>
+    <p>Sie finden uns am Stationsweg 2 in Gescher. Kommen Sie vorbei, wir nehmen uns Zeit für Sie.</p>
+    <div class="note" style="margin-top:20px"><b>Fair Commerce:</b> Seit dem 16.02.2016 sind wir Mitglied der Initiative „FairCommerce“.</div>
+   </div>
+   <figure class="pic tall" style="margin:0"><img src="img/photo-1675798225739-d8919b7a23f7.jpg" data-id="1675798225739-d8919b7a23f7" alt="Mechaniker arbeitet in einer Werkstatt an einem Fahrrad" loading="lazy"></figure>
+  </div>
+ </section>
+ <section class="sec dark">
+  <div class="wrap split rev">
+   <figure class="pic" style="margin:0"><img src="img/photo-1554738744-6ef046ba98c1.jpg" data-id="1554738744-6ef046ba98c1" alt="Hollandrad mit Fahrradtasche an einem Geländer am Kanal" loading="lazy" style="aspect-ratio:16/10;object-position:50% 62%"></figure>
+   <div>
+    <span class="kicker">Rund um Gescher</span>
+    <h2>Gemacht fürs Radland Münsterland</h2>
+    <p class="lead">Im Münsterland ist das Fahrrad für viele das wichtigste Verkehrsmittel. Damit es zuverlässig läuft, sind wir für Sie da.</p>
+    <div class="next" style="margin-top:20px"><a href="#fahrraeder" style="border-color:#eeebe3">Fahrräder</a><a href="#werkstatt" style="border-color:#eeebe3">Werkstatt</a><a href="#kontakt" style="border-color:#eeebe3">Kontakt</a></div>
+   </div>
+  </div>
+ </section>
+</section>
+
+<!-- ===================== KONTAKT ===================== -->
+<section data-page="kontakt" hidden>
+ <div class="phead">
+  <img src="img/photo-1605271864611-58dd08d10547.jpg" data-id="1605271864611-58dd08d10547" alt="Mann steht in einem Fahrradladen neben einem Rad" style="object-position:50% 30%">
+  <div class="wrap"><div class="crumb"><a href="#start">Start</a> / Kontakt</div><h1>Kontakt &amp; Anfahrt</h1><p>Rufen Sie an, schreiben Sie uns oder kommen Sie direkt vorbei.</p></div>
+ </div>
+ <section class="sec">
+  <div class="wrap kgrid">
+   <div>
+    <span class="kicker">So erreichen Sie uns</span>
+    <h2>Radbude Schellerhoff</h2>
+    <p style="font-size:20px;line-height:1.55">Detlev Schellerhoff<br>Stationsweg 2<br>48712 Gescher</p>
+    <p style="font-size:20px;line-height:1.7"><a href="tel:+4925424040"><b>Tel. 02542 4040</b></a><br><a href="tel:+491714913442">Mobil 0171 4913442</a><br><a href="mailto:info@schellerhoff.com">info@schellerhoff.com</a></p>
+    <div class="zettel" style="max-width:420px;justify-self:start;box-shadow:none;border:1px solid var(--line);border-top:6px solid var(--yellow);margin-top:24px">
+     <h3>Öffnungszeiten <span class="status" data-status>&nbsp;</span></h3>
+     <table class="zeiten" data-zeiten></table>
+     <small>Mittwochs ist Ruhetag.</small>
+    </div>
+    <div class="btns"><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Stationsweg+2+48712+Gescher" target="_blank" rel="noopener">Route in Google Maps</a></div>
+   </div>
+   <div>
+    <span class="kicker">Anfrage</span>
+    <h2>Schreiben Sie uns</h2>
+    <form id="anfrage">
+     <label for="f-thema">Worum geht es?</label>
+     <select id="f-thema" name="thema"><option>Werkstatt-Termin</option><option>E-Bike-Service</option><option>Beratung Fahrrad / E-Bike</option><option>Zubehör / Ersatzteil</option><option>Sonstiges</option></select>
+     <div class="row">
+      <div><label for="f-name">Name</label><input id="f-name" name="name" required autocomplete="name"></div>
+      <div><label for="f-tel">Telefon</label><input id="f-tel" name="tel" type="tel" autocomplete="tel"></div>
+     </div>
+     <label for="f-rad">Ihr Rad (Marke, Modell, falls bekannt)</label>
+     <input id="f-rad" name="rad">
+     <label for="f-text">Nachricht</label>
+     <textarea id="f-text" name="text" required></textarea>
+     <div class="btns"><button class="btn y" type="submit">Anfrage senden</button></div>
+     <p class="hint">Ihr E-Mail-Programm öffnet sich mit der fertigen Nachricht. Es werden keine Daten auf dieser Website gespeichert.</p>
+    </form>
+   </div>
+  </div>
+ </section>
+</section>
+
+<!-- ===================== IMPRESSUM ===================== -->
+<section data-page="impressum" hidden>
+ <section class="sec">
+  <div class="wrap legal">
+   <div class="crumb" style="color:var(--soft)"><a href="#start" style="color:var(--red)">Start</a> / Impressum &amp; Datenschutz</div>
+   <h1 style="font-size:clamp(36px,4.6vw,56px)">Impressum</h1>
+   <h2>Gesetzliche Anbieterkennung</h2>
+   <p>Detlev Schellerhoff<br>Radbude Schellerhoff<br>Stationsweg 2<br>48712 Gescher<br>Deutschland</p>
+   <p>Telefon: 02542 4040<br>E-Mail: info@schellerhoff.com</p>
+   <p>USt-IdNr.: DE 214669858</p>
+   <h3>Alternative Streitbeilegung</h3>
+   <p>Die Europäische Kommission stellt eine Plattform für die außergerichtliche Online-Streitbeilegung (OS-Plattform) bereit, aufrufbar unter https://ec.europa.eu/odr.</p>
+   <h2 id="datenschutz">Datenschutz</h2>
+   <p>Diese Website setzt keine Cookies, bindet keine Dienste von Drittanbietern ein und lädt Schriften und Bilder vom eigenen Server. Das Kontaktformular speichert nichts, sondern öffnet Ihr E-Mail-Programm.</p>
+   <p class="note">Platzhalter im Entwurf: Die vollständige Datenschutzerklärung, die AGB und die Widerrufsbelehrung (für Verkäufe über eBay) werden aus der bisherigen Website übernommen.</p>
+  </div>
+ </section>
+</section>
+
+</main>
+
+<footer>
+ <div class="wrap">
+  <div class="cols">
+   <div>
+    <a class="mark" href="#start"><b>Radbude</b><span>Schellerhoff</span></a>
+    <p style="margin-top:18px">Fahrradhandel &amp; Reparatur<br>Stationsweg 2, 48712 Gescher</p>
+   </div>
+   <div>
+    <h4>Kontakt</h4>
+    <ul><li><a href="tel:+4925424040">Tel. 02542 4040</a></li><li><a href="tel:+491714913442">Mobil 0171 4913442</a></li><li><a href="mailto:info@schellerhoff.com">info@schellerhoff.com</a></li></ul>
+   </div>
+   <div>
+    <h4>Geöffnet</h4>
+    <ul><li>Mo, Di, Do, Fr<br>9.00–13.00 und 14.30–18.30</li><li style="margin-top:6px">Sa 9.00–13.00</li><li style="margin-top:6px">Mittwoch Ruhetag</li></ul>
+   </div>
+   <div>
+    <h4>Seiten</h4>
+    <ul><li><a href="#fahrraeder">Fahrräder &amp; E-Bikes</a></li><li><a href="#zubehoer">Zubehör</a></li><li><a href="#werkstatt">Werkstatt</a></li><li><a href="#ueber-uns">Über uns</a></li><li><a href="#kontakt">Kontakt</a></li></ul>
+   </div>
+  </div>
+  <div class="base"><span>© <span data-year>2026</span> Radbude Schellerhoff, Gescher</span><span><a href="#impressum">Impressum</a> · <a href="#impressum">Datenschutz</a></span></div>
+ </div>
+</footer>
+
+<nav class="callbar" aria-label="Schnellkontakt"><a href="tel:+4925424040">Anrufen</a><a href="https://www.google.com/maps/search/?api=1&amp;query=Stationsweg+2+48712+Gescher" target="_blank" rel="noopener">Route</a><a href="#kontakt">Zeiten</a></nav>
+
+<script>
+{
+/* Fotos: lokal aus img/, sonst direkt von Unsplash */
+document.querySelectorAll('img[data-id]').forEach(im=>{
+ im.addEventListener('error',()=>{if(!im.dataset.f){im.dataset.f=1;im.src='https://images.unsplash.com/photo-'+im.dataset.id+'?w=1600&q=72&fm=jpg'}},{once:true});
+});
+
+/* Öffnungszeiten mit Live-Status */
+const TAGE=['Sonntag','Montag','Dienstag','Mittwoch','Donnerstag','Freitag','Samstag'];
+const H={1:[[9,13],[14.5,18.5]],2:[[9,13],[14.5,18.5]],3:[],4:[[9,13],[14.5,18.5]],5:[[9,13],[14.5,18.5]],6:[[9,13]],0:[]};
+const fmt=x=>{const h=Math.floor(x),m=Math.round((x-h)*60);return h+'.'+String(m).padStart(2,'0')};
+const now=new Date(),d=now.getDay(),t=now.getHours()+now.getMinutes()/60;
+document.querySelectorAll('[data-zeiten]').forEach(tb=>{
+ tb.innerHTML=[1,2,3,4,5,6,0].map(i=>{
+  const z=H[i].length?H[i].map(s=>fmt(s[0])+'–'+fmt(s[1])).join(' · '):(i===3?'Ruhetag':'geschlossen');
+  return '<tr class="'+(i===d?'heute ':'')+(i===3?'ruhe':'')+'"><td>'+TAGE[i]+'</td><td>'+z+'</td></tr>';
+ }).join('');
+});
+let txt,cls;
+const offen=H[d].find(s=>t>=s[0]&&t<s[1]);
+if(offen){txt='Jetzt geöffnet bis '+fmt(offen[1]);cls='auf'}
+else{
+ const spaeter=H[d].find(s=>t<s[0]);
+ if(spaeter){txt='Öffnet heute '+fmt(spaeter[0]);cls=''}
+ else{let k=1;while(!H[(d+k)%7].length)k++;const n=(d+k)%7;txt='Öffnet '+(k===1?'morgen':TAGE[n])+' '+fmt(H[n][0][0]);cls='zu'}
+}
+document.querySelectorAll('[data-status]').forEach(s=>{s.textContent=txt;if(cls)s.classList.add(cls)});
+document.querySelectorAll('[data-year]').forEach(s=>s.textContent=now.getFullYear());
+
+/* Unterseiten über #adresse */
+const TITLE={start:'Fahrradhandel & Reparatur in Gescher',fahrraeder:'Fahrräder & E-Bikes',zubehoer:'Zubehör',werkstatt:'Werkstatt',"ueber-uns":'Über uns',kontakt:'Kontakt & Anfahrt',impressum:'Impressum & Datenschutz'};
+const pages=[...document.querySelectorAll('[data-page]')];
+const menu=document.getElementById('menu'),burger=document.querySelector('.burger');
+function show(){
+ let h=location.hash.slice(1)||'start';
+ if(h==='datenschutz')h='impressum';
+ if(!pages.some(p=>p.dataset.page===h))h='start';
+ pages.forEach(p=>p.hidden=p.dataset.page!==h);
+ menu.querySelectorAll('a[data-sec]').forEach(a=>a.dataset.sec===h?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+ document.title='Radbude Schellerhoff · '+TITLE[h];
+ menu.classList.remove('open');burger.setAttribute('aria-expanded','false');
+ window.scrollTo(0,0);
+}
+window.addEventListener('hashchange',show);show();
+burger.addEventListener('click',()=>{const o=menu.classList.toggle('open');burger.setAttribute('aria-expanded',o)});
+
+/* Formular öffnet das E-Mail-Programm */
+document.getElementById('anfrage').addEventListener('submit',e=>{
+ e.preventDefault();
+ const f=e.target,v=n=>f.elements[n].value.trim();
+ const body='Name: '+v('name')+'\nTelefon: '+v('tel')+'\nRad: '+v('rad')+'\n\n'+v('text');
+ location.href='mailto:info@schellerhoff.com?subject='+encodeURIComponent('Anfrage: '+v('thema'))+'&body='+encodeURIComponent(body);
+ const ok=document.createElement('p');ok.className='okmsg';ok.textContent='Danke! Ihr E-Mail-Programm sollte sich jetzt öffnen. Falls nicht, schreiben Sie uns an info@schellerhoff.com oder rufen Sie an: 02542 4040.';
+ f.replaceWith(ok);
+});
+}
+</script>
+</body>
+</html>
