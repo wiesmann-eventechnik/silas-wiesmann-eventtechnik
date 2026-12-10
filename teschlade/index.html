@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Teschlade · Sanitär, Heizung, Klima in Bocholt</title>
+<meta name="description" content="Alfons Teschlade, Bocholt: Fachbetrieb für Sanitär, Heizung und Klima. Badtechnik, Zentralheizungsbau, Lüftungsbau und Klimatechnik, Bauklempnerei, Kundendienst mit Störungsdienst, Beratung und Planung.">
+<style>
+/* VOICE   Familiengeführter SHK-Handwerksbetrieb in Bocholt: freundlich, direkt, ohne Werbesprech
+   IDEA    Ein ordentlicher Handwerker-Auftritt: große echte Fotos, klare Leistungsseiten, Telefonnummer immer sichtbar
+   COLOUR  warmes Weiß, Tinte #1c2230, die drei Farben der alten Seite: Sanitär blau, Heizung rot, Klima gelb (Sonne im Logo)
+   TYPE    Archivo (lokal, variabel): breit und kräftig für Titel, normal für Text */
+@font-face{font-family:Archivo;font-style:normal;font-display:swap;font-weight:100 900;font-stretch:62% 125%;src:url(fonts/archivo.woff2) format("woff2-variations"),url(fonts/archivo.woff2) format("woff2")}
+:root{color-scheme:light;--ink:#1c2230;--soft:#5a6070;--line:#e4e0d6;--paper:#faf8f3;--sand:#f1ede3;--blue:#1d43a6;--red:#c4351f;--sun:#f0b400;--dark:#151a26}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:auto}
+body{font-family:Archivo,system-ui,sans-serif;font-stretch:100%;color:var(--ink);background:var(--paper);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-stretch:112%;line-height:1.08;letter-spacing:-.01em;font-weight:800}
+h1{font-size:clamp(2.3rem,5.4vw,4.4rem)}
+h2{font-size:clamp(1.7rem,3.2vw,2.6rem)}
+h3{font-size:1.2rem;font-stretch:105%;font-weight:700}
+p{max-width:64ch}
+.wrap{max-width:1220px;margin:0 auto;padding:0 28px}
+.eyebrow{font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--soft);display:block;margin-bottom:14px}
+.tri{display:inline-flex;gap:4px;vertical-align:middle;margin-right:10px}
+.tri i{width:9px;height:9px;display:block}
+.tri i:nth-child(1){background:var(--blue)}.tri i:nth-child(2){background:var(--red)}.tri i:nth-child(3){background:var(--sun)}
+
+/* Kopf */
+.topbar{background:var(--dark);color:#d9dce4;font-size:.86rem}
+.topbar .wrap{display:flex;justify-content:space-between;gap:20px;padding-top:8px;padding-bottom:8px}
+.topbar a{text-decoration:none;color:#fff}
+.topbar span+span{margin-left:22px}
+header.site{background:var(--paper);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;height:78px;gap:24px}
+.brand{text-decoration:none;display:flex;flex-direction:column;line-height:1}
+.brand b{font-size:1.65rem;font-stretch:125%;font-weight:900;letter-spacing:.04em}
+.brand small{font-size:.74rem;letter-spacing:.12em;text-transform:uppercase;margin-top:6px;font-weight:700}
+.brand small em{font-style:normal}
+.c-blue{color:var(--blue)}.c-red{color:var(--red)}.c-sun{color:#c99600}
+nav#menu{display:flex;gap:4px;align-items:center}
+nav#menu a{text-decoration:none;font-weight:600;font-size:.95rem;padding:9px 12px;border-radius:2px}
+nav#menu a:hover{background:var(--sand)}
+nav#menu a[aria-current]{box-shadow:inset 0 -3px 0 var(--ink)}
+nav#menu a.call{background:var(--ink);color:#fff;margin-left:10px;padding:10px 16px}
+nav#menu a.call:hover{background:var(--blue)}
+.burger{display:none;background:none;border:1px solid var(--ink);padding:9px 12px;font:600 .9rem Archivo,sans-serif;color:var(--ink);cursor:pointer}
+
+/* Fotos */
+.ph{background:#d8d4ca center/cover no-repeat}
+
+/* Start: Hero */
+.hero{position:relative;min-height:min(82vh,760px);display:grid;grid-template-columns:1.05fr 1fr}
+.hero .txt{padding:9vh 56px 64px max(28px,calc((100vw - 1220px)/2 + 28px));display:flex;flex-direction:column;justify-content:center;background:var(--paper)}
+.hero h1{margin-bottom:22px}
+.hero p.lead{font-size:1.2rem;color:var(--soft);margin-bottom:34px;max-width:46ch}
+.hero .ph{min-height:420px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;text-decoration:none;font-weight:700;padding:15px 24px;border:2px solid var(--ink);background:var(--ink);color:#fff;font-size:1rem}
+.btn:hover{background:var(--blue);border-color:var(--blue)}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:#fff}
+.facts{display:flex;gap:34px;margin-top:46px;padding-top:24px;border-top:1px solid var(--line);flex-wrap:wrap}
+.facts div{font-size:.9rem;color:var(--soft)}
+.facts b{display:block;color:var(--ink);font-size:1.05rem}
+
+/* Bereiche */
+section.block{padding:96px 0}
+section.sand{background:var(--sand)}
+.head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:44px;flex-wrap:wrap}
+.head p{color:var(--soft)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{text-decoration:none;background:#fff;display:flex;flex-direction:column;border:1px solid var(--line);transition:transform .2s}
+.card:hover{transform:translateY(-3px)}
+.card .ph{aspect-ratio:4/3}
+.card .in{padding:22px 24px 26px;border-top:4px solid var(--c,var(--ink))}
+.card h3{margin-bottom:8px}
+.card p{color:var(--soft);font-size:.96rem}
+.card .more{display:inline-block;margin-top:14px;font-weight:700;font-size:.92rem}
+.card.blue{--c:var(--blue)}.card.red{--c:var(--red)}.card.sun{--c:var(--sun)}
+
+.split{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.split .ph{aspect-ratio:5/4}
+.split h2{margin-bottom:20px}
+.split p{color:var(--soft);margin-bottom:16px}
+ul.check{list-style:none;margin:22px 0 30px}
+ul.check li{padding:11px 0 11px 30px;border-bottom:1px solid var(--line);position:relative}
+ul.check li:before{content:"";position:absolute;left:2px;top:19px;width:12px;height:12px;background:var(--c,var(--blue))}
+
+.stoer{background:var(--dark);color:#fff}
+.stoer .wrap{display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:center;padding-top:64px;padding-bottom:64px}
+.stoer p{color:#c3c8d4}
+.stoer .num{font-size:clamp(2rem,4.6vw,3.4rem);font-weight:900;font-stretch:118%;text-decoration:none;color:var(--sun);display:block;line-height:1}
+.stoer small{display:block;color:#9aa1b1;margin-top:10px}
+
+.quote{display:grid;grid-template-columns:auto 1fr;gap:34px;align-items:start}
+.quote blockquote{font-size:clamp(1.3rem,2.4vw,1.8rem);font-stretch:108%;font-weight:600;line-height:1.35;max-width:34ch}
+.quote cite{display:block;margin-top:16px;font-style:normal;color:var(--soft);font-size:1rem;font-weight:600}
+.quote .bar{width:6px;height:100%;min-height:120px;background:linear-gradient(var(--blue) 0 33%,var(--red) 33% 66%,var(--sun) 66%)}
+
+.brands{display:flex;flex-wrap:wrap;gap:10px 12px;margin-top:20px}
+.brands span{border:1px solid var(--line);background:#fff;padding:8px 14px;font-weight:600;font-size:.93rem}
+
+/* Unterseiten */
+.phead{position:relative;min-height:440px;display:flex;align-items:flex-end;color:#fff}
+.phead .ph{position:absolute;inset:0}
+.phead:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,18,28,.05) 30%,rgba(15,18,28,.72))}
+.phead .wrap{position:relative;z-index:1;width:100%;padding-bottom:48px}
+.phead .eyebrow{color:#e9e9e9}
+.phead h1{max-width:18ch}
+.crumbs{font-size:.88rem;margin-bottom:14px;color:#e6e6e6}
+.crumbs a{text-decoration:none}
+.content{display:grid;grid-template-columns:1.6fr 1fr;gap:64px;padding:80px 0}
+.content h2{margin:40px 0 16px;font-size:clamp(1.4rem,2.4vw,1.9rem)}
+.content h2:first-child{margin-top:0}
+.content p{margin-bottom:16px}
+.content p.lead{font-size:1.18rem;color:var(--ink)}
+.content .soft{color:var(--soft)}
+aside.box{background:#fff;border:1px solid var(--line);padding:28px;align-self:start;position:sticky;top:104px}
+aside.box h3{margin-bottom:12px}
+aside.box p{color:var(--soft);font-size:.95rem;margin-bottom:18px}
+aside.box .tel{font-size:1.5rem;font-weight:800;font-stretch:112%;text-decoration:none;display:block;margin-bottom:4px}
+aside.box .btn{width:100%;text-align:center;margin-top:12px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid var(--line);margin:26px 0 10px}
+.steps div{padding:20px 20px 20px 0;border-bottom:1px solid var(--line)}
+.steps b{display:block;font-size:2rem;font-stretch:120%;font-weight:900;color:var(--c,var(--blue));line-height:1;margin-bottom:8px}
+.gallery{display:grid;grid-template-columns:2fr 1fr 1fr;grid-auto-rows:220px;gap:10px;margin:30px 0}
+.gallery .ph:first-child{grid-row:span 2}
+.forms{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-left:1px solid var(--line);border-top:1px solid var(--line);margin:22px 0}
+.forms div{border-right:1px solid var(--line);border-bottom:1px solid var(--line);padding:18px;font-weight:600;background:#fff}
+.forms small{display:block;font-weight:400;color:var(--soft);font-size:.86rem}
+.diagram{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:24px 0}
+.diagram div{background:#fff;border:1px solid var(--line);padding:20px;border-top:4px solid var(--red)}
+.diagram h3{margin-bottom:8px;font-size:1.05rem}
+.diagram p{font-size:.93rem;color:var(--soft);margin:0}
+.qs{columns:2;column-gap:34px;margin:18px 0 24px;list-style:none}
+.qs li{break-inside:avoid;padding:10px 0;border-bottom:1px solid var(--line);font-weight:600}
+.next{background:var(--sand);padding:70px 0}
+.next .cards{grid-template-columns:repeat(4,1fr)}
+.next .card .ph{aspect-ratio:3/2}
+.next .card .in{padding:16px 18px 18px}
+
+/* Kontakt */
+.kgrid{display:grid;grid-template-columns:1fr 1.2fr;gap:56px;padding:80px 0}
+dl.kd{display:grid;grid-template-columns:110px 1fr;gap:12px 18px;margin:22px 0 30px}
+dl.kd dt{color:var(--soft);font-size:.92rem;padding-top:2px}
+dl.kd dd{font-weight:600}
+dl.kd a{text-decoration:none;border-bottom:1px solid var(--line)}
+form.anfrage{background:#fff;border:1px solid var(--line);padding:32px}
+form.anfrage h2{font-size:1.6rem;margin-bottom:6px}
+form.anfrage>p{color:var(--soft);margin-bottom:22px;font-size:.95rem}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+label{display:block;font-weight:600;font-size:.9rem;margin-bottom:14px}
+input,select,textarea{display:block;width:100%;margin-top:6px;padding:12px 13px;border:1px solid #cfcabd;background:var(--paper);font:400 1rem Archivo,sans-serif;color:var(--ink);border-radius:0}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--blue);outline-offset:-1px;background:#fff}
+textarea{min-height:130px;resize:vertical}
+label.ok{display:flex;gap:10px;font-weight:400;font-size:.88rem;color:var(--soft);align-items:flex-start}
+label.ok input{width:auto;margin-top:4px}
+form .btn{border:none;cursor:pointer;font-family:inherit}
+.map{border:1px solid var(--line);background:#fff;padding:22px}
+.map p{font-size:.95rem;color:var(--soft);margin-bottom:12px}
+.legal{padding:80px 0;max-width:820px}
+.legal h2{font-size:1.4rem;margin:34px 0 10px}
+.legal p{margin-bottom:12px;color:var(--soft)}
+.legal p b{color:var(--ink)}
+.note{background:#fff7dc;border:1px solid #efd98c;padding:16px 18px;font-size:.92rem;margin:18px 0}
+
+/* Fuß */
+footer{background:var(--dark);color:#b9bfcc;font-size:.93rem}
+footer .wrap{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px;padding-top:64px;padding-bottom:40px}
+footer h4{color:#fff;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;margin-bottom:14px}
+footer a{text-decoration:none;color:#e6e8ee}
+footer a:hover{color:var(--sun)}
+footer li{list-style:none;margin-bottom:7px}
+footer .brand b{color:#fff}
+footer .bottom{border-top:1px solid #2a3142;padding:18px 0;font-size:.84rem}
+footer .bottom .wrap{display:flex;justify-content:space-between;padding-top:0;padding-bottom:0;grid-template-columns:none}
+
+@media (max-width:980px){
+ nav#menu{display:none;position:absolute;top:78px;left:0;right:0;background:var(--paper);flex-direction:column;align-items:stretch;padding:12px 20px 22px;border-bottom:1px solid var(--line);box-shadow:0 12px 24px rgba(0,0,0,.08)}
+ nav#menu.open{display:flex}
+ nav#menu a{padding:14px 6px;border-bottom:1px solid var(--line);font-size:1.05rem}
+ nav#menu a.call{margin:12px 0 0;text-align:center}
+ .burger{display:block}
+ .hero{grid-template-columns:1fr}
+ .hero .ph{min-height:300px;order:-1}
+ .hero .txt{padding:44px 24px 54px}
+ .cards,.next .cards{grid-template-columns:1fr 1fr}
+ .split,.content,.kgrid,.stoer .wrap{grid-template-columns:1fr;gap:36px}
+ aside.box{position:static}
+ footer .wrap{grid-template-columns:1fr 1fr}
+}
+@media (max-width:640px){
+ body{font-size:16px}
+ .wrap{padding:0 20px}
+ .topbar .hide-s{display:none}
+ .cards,.next .cards{grid-template-columns:1fr}
+ section.block{padding:64px 0}
+ .row,.steps,.diagram,.forms{grid-template-columns:1fr}
+ .qs{columns:1}
+ .gallery{grid-template-columns:1fr 1fr;grid-auto-rows:150px}
+ .gallery .ph:first-child{grid-column:span 2;grid-row:span 1}
+ .phead{min-height:340px}
+ .quote{grid-template-columns:1fr}.quote .bar{min-height:6px;height:6px;width:100%}
+ footer .wrap{grid-template-columns:1fr}
+ footer .bottom .wrap{flex-direction:column;gap:6px}
+ .brand b{font-size:1.35rem}
+}
+</style>
+</head>
+<body>
+
+<div class="topbar"><div class="wrap">
+ <div><span class="hide-s">Daimlerstraße 7 · 46395 Bocholt</span></div>
+ <div><span>Telefon <a href="tel:+49287113396">02871 13396</a></span><span class="hide-s"><a href="mailto:alfons@teschlade.de">alfons@teschlade.de</a></span></div>
+</div></div>
+
+<header class="site"><div class="wrap">
+ <a class="brand" href="#start" aria-label="Teschlade, zur Startseite"><b>TESCHLADE</b><small><em class="c-blue">Sanitär</em> · <em class="c-red">Heizung</em> · <em class="c-sun">Klima</em></small></a>
+ <button class="burger" aria-expanded="false" aria-controls="menu">Menü</button>
+ <nav id="menu">
+  <a href="#bad" data-sec="bad">Bad</a>
+  <a href="#heizung" data-sec="heizung">Heizung</a>
+  <a href="#klima" data-sec="klima">Lüftung &amp; Klima</a>
+  <a href="#klempnerei" data-sec="klempnerei">Bauklempnerei</a>
+  <a href="#kundendienst" data-sec="kundendienst">Kundendienst</a>
+  <a href="#planung" data-sec="planung">Planung</a>
+  <a href="#kontakt" data-sec="kontakt" class="call">Kontakt</a>
+ </nav>
+</div></header>
+
+<main>
+
+<!-- ============ START ============ -->
+<div data-page="start">
+ <section class="hero">
+  <div class="txt">
+   <span class="eyebrow"><span class="tri"><i></i><i></i><i></i></span>Fachbetrieb in Bocholt</span>
+   <h1>Sanitär, Heizung und Klima aus einer Hand.</h1>
+   <p class="lead">Vom neuen Bad über die Heizungsanlage bis zur Lüftung: Wir beraten, planen und bauen ein und sind auch danach für Sie da.</p>
+   <div class="btns"><a class="btn" href="tel:+49287113396">02871 13396 anrufen</a><a class="btn ghost" href="#kontakt">Anfrage schreiben</a></div>
+   <div class="facts">
+    <div><b>Badtechnik</b>Planung am Computer</div>
+    <div><b>Kundendienst</b>Störungsdienst vorhanden</div>
+    <div><b>Wartung</b>auch mit festem Vertrag</div>
+   </div>
+  </div>
+  <div class="ph" data-img="1620626011761-996317b8d101" role="img" aria-label="Helles Badezimmer mit freistehender Wanne"></div>
+ </section>
+
+ <section class="block">
+  <div class="wrap">
+   <div class="head">
+    <div><span class="eyebrow">Unsere Leistungen</span><h2>Was wir für Sie tun</h2></div>
+    <p>Sechs Bereiche, ein Ansprechpartner. Klicken Sie sich durch oder rufen Sie einfach an.</p>
+   </div>
+   <div class="cards">
+    <a class="card blue" href="#bad"><div class="ph" data-img="1584622650111-993a426fbf0a"></div><div class="in"><h3>Badtechnik</h3><p>Individuelle Planung, Lieferung, Entsorgung des alten Bades und passgenaue Montage.</p><span class="more">Zum Bad →</span></div></a>
+    <a class="card red" href="#heizung"><div class="ph" data-img="1584622781564-1d987f7333c1"></div><div class="in"><h3>Zentralheizungsbau</h3><p>Öl, Gas, Holz oder kombiniert: Heizkessel, Wärmeverteilung und Heizflächen.</p><span class="more">Zur Heizung →</span></div></a>
+    <a class="card sun" href="#klima"><div class="ph" data-img="1600566753086-00f18fb6b3ea"></div><div class="in"><h3>Lüftungsbau &amp; Klimatechnik</h3><p>Klimageräte, die kühlen und heizen, und Lüftung mit Wärmerückgewinnung.</p><span class="more">Zu Lüftung &amp; Klima →</span></div></a>
+    <a class="card" href="#klempnerei"><div class="ph" data-img="1632759145351-1d592919f522"></div><div class="in"><h3>Bauklempnerei</h3><p>Dach- und Fassadenbleche aus Kupfer oder Zink, Dachentwässerung, Abdeckungen.</p><span class="more">Zur Bauklempnerei →</span></div></a>
+    <a class="card" href="#kundendienst"><div class="ph" data-img="1585704032915-c3400ca199e7"></div><div class="in"><h3>Kundendienst</h3><p>Armaturen, Rohrbrüche, Verstopfungen, Heizungen aller Art. Störungsdienst vorhanden.</p><span class="more">Zum Kundendienst →</span></div></a>
+    <a class="card" href="#planung"><div class="ph" data-img="1503387762-592deb58ef4e"></div><div class="in"><h3>Beratung &amp; Planung</h3><p>Beratung und Planung von Gebäuden und haustechnischen Anlagen.</p><span class="more">Zur Planung →</span></div></a>
+   </div>
+  </div>
+ </section>
+
+ <section class="block sand">
+  <div class="wrap split">
+   <div class="ph" data-img="1604709177225-055f99402ea3" role="img" aria-label="Modernes Bad in Grau mit Wanne und Waschtisch"></div>
+   <div>
+    <span class="eyebrow">Ihr neues Bad</span>
+    <h2>Erst am Bildschirm sehen, dann bauen.</h2>
+    <p>Wir entwerfen Ihr Bad am Computer, passend zu Ihren räumlichen Gegebenheiten. So sehen Sie vorher, wie es wirkt, und suchen danach in Ruhe Möbel, Wanne, Duschkabine, WC und Waschtisch aus.</p>
+    <ul class="check">
+     <li>Individuelle Planung und Beratung</li>
+     <li>Termingerechte Lieferung, Entsorgung des alten Bades</li>
+     <li>Passgenaue Montage</li>
+     <li>Kundenservice rund um Ihr neues Bad</li>
+    </ul>
+    <a class="btn" href="#bad">Mehr zur Badtechnik</a>
+   </div>
+  </div>
+ </section>
+
+ <section class="stoer">
+  <div class="wrap">
+   <div>
+    <span class="eyebrow" style="color:#9aa1b1">Kundendienst</span>
+    <h2>Rohrbruch, Heizung kalt, Abfluss dicht?</h2>
+    <p style="margin-top:14px">Ein Störungsdienst ist vorhanden. Rufen Sie uns an, wir sagen Ihnen, wie es weitergeht.</p>
+   </div>
+   <div><a class="num" href="tel:+49287113396">02871 13396</a><small>Alfons Teschlade · Daimlerstraße 7 · Bocholt</small></div>
+  </div>
+ </section>
+
+ <section class="block">
+  <div class="wrap quote">
+   <div class="bar"></div>
+   <div>
+    <blockquote>„Wir freuen uns, Sie begrüßen zu dürfen, und laden Sie ein, unseren Sanitär-, Heizungs- und Klima-Fachbetrieb näher kennenzulernen.“</blockquote>
+    <cite>Alfons Teschlade</cite>
+    <div class="brands" aria-label="Hersteller, mit denen wir arbeiten">
+     <span>Buderus</span><span>Viessmann</span><span>Junkers</span><span>Vaillant</span><span>Grohe</span><span>Villeroy &amp; Boch</span><span>Duravit</span><span>GEA</span><span>Rheinzink</span>
+    </div>
+   </div>
+  </div>
+ </section>
+</div>
+
+<!-- ============ BAD ============ -->
+<div data-page="bad" hidden>
+ <section class="phead"><div class="ph" data-img="1631889993959-41b4e9c6e3c5"></div><div class="wrap">
+  <div class="crumbs"><a href="#start">Start</a> / Badtechnik</div>
+  <span class="eyebrow">Badtechnik</span><h1>Das Bad als Ort der Ruhe.</h1>
+ </div></section>
+ <div class="wrap content">
+  <div>
+   <p class="lead">Das Badezimmer ist ein Ort der Ruhe, an dem man abschalten kann. Damit es genau so wird, planen wir es mit Ihnen gemeinsam.</p>
+   <h2>Was Sie von uns erwarten können</h2>
+   <ul class="check">
+    <li>Individuelle Planung und Beratung Ihres Bades nach Ihren räumlichen Gegebenheiten</li>
+    <li>Termingerechte Lieferung Ihres neuen und Entsorgung Ihres alten Bades</li>
+    <li>Passgenaue Montage</li>
+    <li>Kundenservice rund um Ihr neues Bad</li>
+   </ul>
+   <h2>Geplant am Computer</h2>
+   <p>Wir entwerfen Ihr individuelles Bad am Computer. Anschließend suchen Sie Möbel, Wanne, Duschkabine, WC, Bidet und Waschtische bei einem unserer Hersteller aus.</p>
+   <div class="gallery">
+    <div class="ph" data-img="1507652313519-d4e9174996dd"></div>
+    <div class="ph" data-img="1595515106969-1ce29566ff1c"></div>
+    <div class="ph" data-img="1564540583246-934409427776"></div>
+    <div class="ph" data-img="1600566752355-35792bedcfea"></div>
+    <div class="ph" data-img="1552321554-5fefe8c9ef14"></div>
+   </div>
+   <h2>Jeder Grundriss hat eine Lösung</h2>
+   <p class="soft">Ob unter der Dachschräge oder im schmalen Schlauch: Für typische Raumformen haben wir Grundideen, die wir an Ihr Bad anpassen.</p>
+   <div class="forms">
+    <div>Bad mit Dachschräge</div><div>Schlauchform</div><div>Standardbad</div>
+    <div>L-Form</div><div>Minibad</div><div>Freie Form</div>
+   </div>
+   <h2>Unsere Hersteller</h2>
+   <div class="brands"><span>Kludi</span><span>Duscholux</span><span>Hansa</span><span>Duravit</span><span>Bette</span><span>Villeroy &amp; Boch</span><span>Grohe</span><span>Hüppe</span></div>
+  </div>
+  <aside class="box"><h3>Bad planen lassen</h3><p>Erzählen Sie uns kurz, wie Ihr Bad heute aussieht. Wir melden uns für einen Termin.</p><a class="tel" href="tel:+49287113396">02871 13396</a><a class="btn" href="#kontakt">Anfrage schreiben</a></aside>
+ </div>
+ <div class="next" data-next="bad"></div>
+</div>
+
+<!-- ============ HEIZUNG ============ -->
+<div data-page="heizung" hidden>
+ <section class="phead"><div class="ph" data-img="1607472586893-edb57bdc0e39"></div><div class="wrap">
+  <div class="crumbs"><a href="#start">Start</a> / Zentralheizungsbau</div>
+  <span class="eyebrow">Zentralheizungsbau</span><h1>Wärme, die zu Ihrem Haus passt.</h1>
+ </div></section>
+ <div class="wrap content">
+  <div>
+   <p class="lead">Sie wollen mit Öl oder Gas heizen? Oder interessieren sich für Holz, allein oder in Kombination mit Öl oder Gas?</p>
+   <p>Wir bieten bodenstehende Öl-, Gas- und Holzheizkessel, wandstehende Öl-/Gas-Kompaktheizkessel und Gas-Wandheizkessel.</p>
+   <h2>So ist eine Zentralheizung aufgebaut</h2>
+   <p class="soft">Jede Zentralheizung besteht im Kern aus drei Teilen. Häufig gehört zum Heizkessel auch die Warmwasserbereitung.</p>
+   <div class="diagram">
+    <div><h3>1 · Heizkessel</h3><p>Setzt Brennstoffenergie in nutzbare Wärme um: Kesselkörper mit Wärmetauscher, Brennraum, Öl- oder Gasbrenner und Regelung.</p></div>
+    <div><h3>2 · Wärmeverteilung</h3><p>Bringt das warme Kesselwasser zu den Räumen. Pumpen und Absperrschieber sitzen meist als fertige Baugruppe am Kessel.</p></div>
+    <div><h3>3 · Heizflächen</h3><p>Der sichtbare Teil: sorgt für gleichmäßige, angenehme Wärme und muss auch optisch und hygienisch passen.</p></div>
+   </div>
+   <h2>Gute Ideen beginnen mit den richtigen Fragen</h2>
+   <ul class="qs">
+    <li>Warum ist meine Heizungsrechnung so hoch?</li>
+    <li>Warum ist mein Kessel nachts so laut?</li>
+    <li>Warum ist mein Warmwasser morgens kalt?</li>
+    <li>Bietet meine Heizung noch genug Komfort?</li>
+    <li>Verbraucht sie zu viel Energie?</li>
+    <li>Belastet sie die Umwelt unnötig?</li>
+    <li>Was sagt der Gesetzgeber dazu?</li>
+    <li>Muss ich modernisieren, und was kostet das?</li>
+   </ul>
+   <p>Wenn Sie sich eine dieser Fragen stellen, rufen Sie uns an. Wir beantworten sie gern.</p>
+   <h2>Unsere Hersteller</h2>
+   <div class="brands"><span>Buderus</span><span>Viessmann</span><span>Junkers</span><span>Vaillant</span></div>
+  </div>
+  <aside class="box"><h3>Heizung prüfen lassen</h3><p>Ob Modernisierung, neue Anlage oder Wartung: Sprechen Sie mit uns.</p><a class="tel" href="tel:+49287113396">02871 13396</a><a class="btn" href="#kontakt">Anfrage schreiben</a></aside>
+ </div>
+ <div class="next" data-next="heizung"></div>
+</div>
+
+<!-- ============ KLIMA ============ -->
+<div data-page="klima" hidden>
+ <section class="phead"><div class="ph" data-img="1585128792020-803d29415281"></div><div class="wrap">
+  <div class="crumbs"><a href="#start">Start</a> / Lüftungsbau &amp; Klimatechnik</div>
+  <span class="eyebrow">Lüftungsbau &amp; Klimatechnik</span><h1>Kühl im Sommer, frische Luft das ganze Jahr.</h1>
+ </div></section>
+ <div class="wrap content">
+  <div>
+   <h2>Klimageräte können mehr als kühlen</h2>
+   <p>Beim Kühlen arbeitet ein Klimagerät im Prinzip wie ein Kühlschrank: Im Kältekreislauf nimmt das Kältemittel Wärme aus dem Raum auf und transportiert sie nach außen.</p>
+   <p>An kühlen Tagen kann ein Klimagerät auch heizen. Dann wird der Kältekreislauf einfach umgekehrt. Selbst bei tiefen Temperaturen lässt sich der Außenluft noch Wärme entziehen und an den Raum abgeben. Klimageräte, die auch heizen können, nennt man <b>Wärmepumpen</b>.</p>
+   <h2>Lüftungsbau</h2>
+   <p>Die verbrauchte Luft im Haus wird ständig gegen gefilterte Frischluft getauscht. Staub, Ruß und Pollen bleiben draußen, Gerüche und Feuchtigkeit werden abgeführt. So haben Schimmel und Feuchtschäden keine Chance.</p>
+   <ul class="check" style="--c:var(--sun)">
+    <li>Wärmerückgewinnung: Die Wärme der Abluft geht an die Frischluft, ohne dass sich die Luftströme mischen</li>
+    <li>Auch Sonne, Licht und Personen im Raum liefern Wärme, die genutzt wird</li>
+    <li>Das spart Heizenergie und entlastet die Umwelt</li>
+    <li>Fenster können zu bleiben, nichts stört Ihre Nachtruhe</li>
+    <li>Durch die Gerätezulassung sind Fördermaßnahmen für Ihre Anlage möglich</li>
+   </ul>
+   <h2>Unsere Hersteller</h2>
+   <div class="brands"><span>GEA</span><span>Airwell</span><span>Smeets</span></div>
+  </div>
+  <aside class="box"><h3>Klima oder Lüftung?</h3><p>Wir schauen uns Ihre Räume an und sagen Ihnen, was sinnvoll ist.</p><a class="tel" href="tel:+49287113396">02871 13396</a><a class="btn" href="#kontakt">Anfrage schreiben</a></aside>
+ </div>
+ <div class="next" data-next="klima"></div>
+</div>
+
+<!-- ============ KLEMPNEREI ============ -->
+<div data-page="klempnerei" hidden>
+ <section class="phead"><div class="ph" data-img="1600566753190-17f0baa2a6c3"></div><div class="wrap">
+  <div class="crumbs"><a href="#start">Start</a> / Bauklempnerei</div>
+  <span class="eyebrow">Bauklempnerei</span><h1>Kupfer und Zink für Dach und Fassade.</h1>
+ </div></section>
+ <div class="wrap content">
+  <div>
+   <p class="lead">Dacheindeckungen und Fassadenbekleidungen aus Blech, etwa aus Kupfer oder Zink, sieht man immer häufiger.</p>
+   <p>Sie sind langlebig und lassen sich gut formen, deshalb passen sie fast überall. Damit entstehen hochwertige Lösungen, die auch gut aussehen. Das gilt genauso für die Entwässerung: Farblich angepasste Lösungen sind heute kein Problem mehr.</p>
+   <h2>Zum Beispiel</h2>
+   <div class="forms">
+    <div>Dachentwässerung<small>Rinnen und Fallrohre</small></div>
+    <div>Regenwassersammler</div>
+    <div>Fassadensysteme</div>
+    <div>Treppendach</div>
+    <div>Mauerwerksabdeckungen</div>
+    <div>Dachabdeckungen</div>
+   </div>
+   <div class="gallery">
+    <div class="ph" data-img="1632759145351-1d592919f522"></div>
+    <div class="ph" data-img="1676311396794-f14881e9daaa"></div>
+    <div class="ph" data-img="1581244277943-fe4a9c777189"></div>
+   </div>
+   <h2>Unsere Hersteller</h2>
+   <div class="brands"><span>Rheinzink</span><span>Lemp Hirz</span><span>Saturnblei</span></div>
+  </div>
+  <aside class="box"><h3>Dach oder Fassade?</h3><p>Schicken Sie uns gern ein Foto der Stelle mit, dann können wir besser einschätzen.</p><a class="tel" href="tel:+49287113396">02871 13396</a><a class="btn" href="#kontakt">Anfrage schreiben</a></aside>
+ </div>
+ <div class="next" data-next="klempnerei"></div>
+</div>
+
+<!-- ============ KUNDENDIENST ============ -->
+<div data-page="kundendienst" hidden>
+ <section class="phead"><div class="ph" data-img="1585704032915-c3400ca199e7"></div><div class="wrap">
+  <div class="crumbs"><a href="#start">Start</a> / Kundendienst</div>
+  <span class="eyebrow">Kundendienst</span><h1>Wenn etwas tropft, klemmt oder kalt bleibt.</h1>
+ </div></section>
+ <div class="wrap content">
+  <div>
+   <div class="steps">
+    <div style="--c:var(--blue)"><b>Sanitär</b>Wannen, Waschtische, Armaturen, Rohrbrüche und Verstopfungen</div>
+    <div style="--c:var(--red)"><b>Heizung</b>Kundendienst an Heizungen aller Art</div>
+    <div style="--c:var(--sun)"><b>Notfall</b>Ein Störungsdienst ist vorhanden</div>
+   </div>
+   <h2>Sanitär</h2>
+   <ul class="check">
+    <li>Kundendienst im Porzellanbereich: Wannen und Waschtische</li>
+    <li>Armaturen</li>
+    <li>Rohrbrüche</li>
+    <li>Rohrreinigung bei Verstopfung, in Zusammenarbeit mit Spezial-Rohrreinigungsfirmen</li>
+   </ul>
+   <h2>Heizung</h2>
+   <p>Kundendienst an Heizungen aller Art.</p>
+   <h2>Wartung</h2>
+   <p>Wartungen machen wir nach Absprache oder über feste Wartungsverträge. Sprechen Sie mit uns, wir freuen uns auf Sie.</p>
+  </div>
+  <aside class="box"><h3>Störung melden</h3><p>Am schnellsten geht es per Telefon.</p><a class="tel" href="tel:+49287113396">02871 13396</a><a class="btn" href="#kontakt">Wartung anfragen</a></aside>
+ </div>
+ <div class="next" data-next="kundendienst"></div>
+</div>
+
+<!-- ============ PLANUNG ============ -->
+<div data-page="planung" hidden>
+ <section class="phead"><div class="ph" data-img="1503387762-592deb58ef4e"></div><div class="wrap">
+  <div class="crumbs"><a href="#start">Start</a> / Beratung &amp; Planung</div>
+  <span class="eyebrow">Beratung &amp; Planung</span><h1>Wir ziehen für Sie die Strippen.</h1>
+ </div></section>
+ <div class="wrap content">
+  <div>
+   <p class="lead">Wir beraten und planen bei Gebäuden und haustechnischen Anlagen, ob Neubau, Altbau oder Renovierung.</p>
+   <p>Sanitär, Heizung, Lüftung und Klima greifen ineinander. Wer alles aus einer Hand plant, vermeidet Schnittstellen und Nacharbeit. Rufen Sie uns an, und wir besprechen Ihr Vorhaben.</p>
+   <div class="gallery">
+    <div class="ph" data-img="1517581177682-a085bb7ffb15"></div>
+    <div class="ph" data-img="1545259741-2ea3ebf61fa3"></div>
+    <div class="ph" data-img="1584622650111-993a426fbf0a"></div>
+   </div>
+   <div class="note">Hinweis für den Entwurf: Die alte Seite hatte hier nur Platzhaltertext. Inhalte (z. B. Ablauf, Referenzen) bitte ergänzen.</div>
+  </div>
+  <aside class="box"><h3>Vorhaben besprechen</h3><p>Ein kurzes Telefonat reicht für den Anfang.</p><a class="tel" href="tel:+49287113396">02871 13396</a><a class="btn" href="#kontakt">Anfrage schreiben</a></aside>
+ </div>
+ <div class="next" data-next="planung"></div>
+</div>
+
+<!-- ============ KONTAKT ============ -->
+<div data-page="kontakt" hidden>
+ <section class="phead" style="min-height:320px"><div class="ph" data-img="1600566753086-00f18fb6b3ea"></div><div class="wrap">
+  <div class="crumbs"><a href="#start">Start</a> / Kontakt</div>
+  <span class="eyebrow">Anfahrt &amp; Kontakt</span><h1>So erreichen Sie uns.</h1>
+ </div></section>
+ <div class="wrap kgrid">
+  <div>
+   <h2>Alfons Teschlade</h2>
+   <p style="color:var(--soft)">Sanitär · Heizung · Klima</p>
+   <dl class="kd">
+    <dt>Adresse</dt><dd>Daimlerstraße 7<br>46395 Bocholt</dd>
+    <dt>Telefon</dt><dd><a href="tel:+49287113396">02871 13396</a></dd>
+    <dt>Telefax</dt><dd>02871 180965</dd>
+    <dt>E-Mail</dt><dd><a href="mailto:alfons@teschlade.de">alfons@teschlade.de</a></dd>
+   </dl>
+   <div class="map">
+    <p>Die Karte öffnet sich in einem neuen Fenster bei OpenStreetMap. Es werden vorher keine Daten an Dritte übertragen.</p>
+    <a class="btn ghost" href="https://www.openstreetmap.org/search?query=Daimlerstra%C3%9Fe%207%2C%2046395%20Bocholt" target="_blank" rel="noopener">Route planen</a>
+   </div>
+  </div>
+  <form class="anfrage" id="anfrage">
+   <h2>Ihre Frage an uns</h2>
+   <p>Das Formular öffnet Ihr E-Mail-Programm mit einer fertigen Nachricht an uns.</p>
+   <div class="row">
+    <label>Ihr Name<input name="name" required autocomplete="name"></label>
+    <label>Telefon<input name="tel" type="tel" autocomplete="tel"></label>
+   </div>
+   <label>Worum geht es?
+    <select name="thema"><option>Bad</option><option>Heizung</option><option>Lüftung / Klima</option><option>Bauklempnerei</option><option>Kundendienst / Wartung</option><option>Beratung &amp; Planung</option><option>Sonstiges</option></select>
+   </label>
+   <label>Ihre Nachricht<textarea name="text" required></textarea></label>
+   <label class="ok"><input type="checkbox" required><span>Ich bin einverstanden, dass meine Angaben nur zur Beantwortung meiner Anfrage genutzt werden. Mehr in der <a href="#datenschutz">Datenschutzerklärung</a>.</span></label>
+   <button class="btn" type="submit">Nachricht vorbereiten</button>
+  </form>
+ </div>
+</div>
+
+<!-- ============ IMPRESSUM ============ -->
+<div data-page="impressum" hidden>
+ <div class="wrap legal">
+  <span class="eyebrow">Rechtliches</span><h1 style="font-size:2.4rem">Impressum</h1>
+  <h2>Angaben gemäß § 5 DDG</h2>
+  <p><b>Alfons Teschlade</b><br>Daimlerstraße 7<br>46395 Bocholt</p>
+  <p>Telefon: 02871 13396<br>Telefax: 02871 180965<br>E-Mail: alfons@teschlade.de</p>
+  <p>Handelsregister: HRA 4855<br>Zuständige Handwerkskammer: Münster<br>Umsatzsteuer-ID: DE 124 22 78 22</p>
+  <div class="note">Entwurf: Angaben aus dem bisherigen Impressum übernommen. Registergericht, Rechtsform, Berufsbezeichnung und Verbraucherstreitbeilegung vor dem Livegang bitte ergänzen bzw. prüfen. Die alte Seite verweist noch auf das Teledienstgesetz, das seit 2007 nicht mehr gilt.</div>
+  <h2>Haftung für Links</h2>
+  <p>Trotz sorgfältiger inhaltlicher Kontrolle übernehmen wir keine Haftung für die Inhalte externer Links. Für den Inhalt der verlinkten Seiten sind ausschließlich deren Betreiber verantwortlich.</p>
+ </div>
+</div>
+
+<!-- ============ DATENSCHUTZ ============ -->
+<div data-page="datenschutz" hidden>
+ <div class="wrap legal">
+  <span class="eyebrow">Rechtliches</span><h1 style="font-size:2.4rem">Datenschutz</h1>
+  <p>Diese Seite lädt keine Schriften, Karten oder Skripte von fremden Servern und setzt keine Cookies. Das Kontaktformular verschickt selbst nichts, es öffnet nur Ihr eigenes E-Mail-Programm.</p>
+  <div class="note">Entwurf: Hier gehört die vollständige Datenschutzerklärung hin. Die bestehende Erklärung der alten Seite kann übernommen und an die neue Technik angepasst werden.</div>
+ </div>
+</div>
+
+</main>
+
+<footer>
+ <div class="wrap">
+  <div><a class="brand" href="#start"><b>TESCHLADE</b><small><em class="c-blue" style="color:#7d9bff">Sanitär</em> · <em style="color:#ff8a70">Heizung</em> · <em style="color:var(--sun)">Klima</em></small></a><p style="margin-top:18px">Ihr Fachbetrieb für Sanitär, Heizung und Klima in Bocholt.</p></div>
+  <div><h4>Leistungen</h4><ul><li><a href="#bad">Badtechnik</a></li><li><a href="#heizung">Zentralheizungsbau</a></li><li><a href="#klima">Lüftung &amp; Klima</a></li><li><a href="#klempnerei">Bauklempnerei</a></li></ul></div>
+  <div><h4>Service</h4><ul><li><a href="#kundendienst">Kundendienst</a></li><li><a href="#planung">Beratung &amp; Planung</a></li><li><a href="#kontakt">Anfahrt &amp; Kontakt</a></li></ul></div>
+  <div><h4>Kontakt</h4><ul><li>Daimlerstraße 7, 46395 Bocholt</li><li><a href="tel:+49287113396">02871 13396</a></li><li><a href="mailto:alfons@teschlade.de">alfons@teschlade.de</a></li></ul></div>
+ </div>
+ <div class="bottom"><div class="wrap"><span>© Alfons Teschlade, Bocholt</span><span><a href="#impressum">Impressum</a> · <a href="#datenschutz">Datenschutz</a></span></div></div>
+</footer>
+
+<script>
+{
+const IMG=window.IMGDATA||{};
+const src=id=>IMG[id]||('img/photo-'+id+'.jpg');
+const remote=id=>'https://images.unsplash.com/photo-'+id+'?w=1600&q=72&fm=jpg';
+document.querySelectorAll('[data-img]').forEach(el=>{
+ const id=el.dataset.img,u=src(id);
+ el.classList.add('ph');
+ if(u.startsWith('data:')){el.style.backgroundImage='url("'+u+'")';return}
+ const t=new Image();
+ t.onload=()=>{el.style.backgroundImage='url("'+u+'")'};
+ t.onerror=()=>{el.style.backgroundImage='url("'+remote(id)+'")'};
+ t.src=u;
+});
+
+const PAGES=[
+ ['bad','Badtechnik','1584622650111-993a426fbf0a'],
+ ['heizung','Zentralheizungsbau','1584622781564-1d987f7333c1'],
+ ['klima','Lüftung & Klima','1600566753086-00f18fb6b3ea'],
+ ['klempnerei','Bauklempnerei','1632759145351-1d592919f522'],
+ ['kundendienst','Kundendienst','1585704032915-c3400ca199e7'],
+ ['planung','Beratung & Planung','1503387762-592deb58ef4e']
+];
+document.querySelectorAll('[data-next]').forEach(box=>{
+ const i=PAGES.findIndex(p=>p[0]===box.dataset.next);
+ const pick=[1,2,3,4].map(k=>PAGES[(i+k)%PAGES.length]);
+ box.innerHTML='<div class="wrap"><span class="eyebrow">Weitere Leistungen</span><div class="cards">'+pick.map(p=>
+  '<a class="card" href="#'+p[0]+'"><div class="ph" style="background-image:url(&quot;'+src(p[2])+'&quot;)"></div><div class="in"><h3>'+p[1].replace('&','&amp;')+'</h3></div></a>').join('')+'</div></div>';
+});
+
+const TITLE={start:'Sanitär, Heizung, Klima in Bocholt',bad:'Badtechnik',heizung:'Zentralheizungsbau',klima:'Lüftungsbau & Klimatechnik',klempnerei:'Bauklempnerei',kundendienst:'Kundendienst',planung:'Beratung & Planung',kontakt:'Anfahrt & Kontakt',impressum:'Impressum',datenschutz:'Datenschutz'};
+const pages=[...document.querySelectorAll('[data-page]')];
+const menu=document.getElementById('menu'),burger=document.querySelector('.burger');
+function show(){
+ let h=location.hash.slice(1)||'start';
+ if(!pages.some(p=>p.dataset.page===h))h='start';
+ pages.forEach(p=>p.hidden=p.dataset.page!==h);
+ menu.querySelectorAll('a[data-sec]').forEach(a=>a.dataset.sec===h?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+ document.title='Teschlade · '+TITLE[h];
+ menu.classList.remove('open');burger.setAttribute('aria-expanded','false');
+ window.scrollTo(0,0);
+}
+window.addEventListener('hashchange',show);show();
+burger.addEventListener('click',()=>{const o=menu.classList.toggle('open');burger.setAttribute('aria-expanded',o)});
+
+document.getElementById('anfrage').addEventListener('submit',e=>{
+ e.preventDefault();
+ const f=e.target,v=n=>f.elements[n].value.trim();
+ const body='Name: '+v('name')+'\nTelefon: '+v('tel')+'\nThema: '+v('thema')+'\n\n'+v('text');
+ location.href='mailto:alfons@teschlade.de?subject='+encodeURIComponent('Anfrage über die Website: '+v('thema'))+'&body='+encodeURIComponent(body);
+});
+}
+</script>
+</body>
+</html>
