@@ -6,15 +6,25 @@
 <meta name="robots" content="noindex, nofollow">
 <title>Wilkes Oberflächentechnik · Gronau-Epe</title>
 <meta name="description" content="Wilkes Oberflächentechnik in Gronau-Epe: Korrosionsschutz, Malerarbeiten, Bautenschutz, Industriereinigung und Gerüstbau. Seit 1880.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<meta property="og:title" content="Wilkes Oberflächentechnik · Gronau-Epe">
+<meta property="og:description" content="Korrosionsschutz, Malerarbeiten, Bautenschutz, Industriereinigung und Gerüstbau aus Gronau-Epe. Seit 1880.">
+<meta property="og:image" content="img/photo-1601061122640-75971c51392b.jpg">
+<meta name="theme-color" content="#1e3179">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 46 30'%3E%3Cpath d='M11 3 19 15 11 27 3 15Z' fill='%238c2a1c'/%3E%3Cpath d='M23 3 31 15 23 27 15 15Z' fill='%232f55b5'/%3E%3Cpath d='M35 3 43 15 35 27 27 15Z' fill='%23f0b400'/%3E%3C/svg%3E">
 <style>
 @font-face{font-family:"Instrument Sans";font-style:normal;font-display:swap;font-weight:400 700;font-stretch:75% 100%;src:url(fonts/instrument-sans.woff2) format("woff2-variations"),url(fonts/instrument-sans.woff2) format("woff2")}
 :root{--navy:#1e3179;--navy-d:#141f4d;--ink:#14171f;--text:#3a3f4b;--mute:#6b7080;--paper:#f4f2ed;--line:#dcd8cf;--signal:#f0b400;--rust:#8c2a1c;--blue:#2f55b5;--w:1220px}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+html{-webkit-text-size-adjust:100%}
 body{font-family:"Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:17px;line-height:1.6;color:var(--text);background:#fff;font-stretch:100%}
 img{max-width:100%;display:block}
 a{color:var(--navy)}
-h1,h2,h3,h4{color:var(--ink);font-stretch:80%;font-weight:700;line-height:1.08;letter-spacing:-.01em}
+h1,h2,h3,h4{color:var(--ink);font-stretch:80%;font-weight:700;line-height:1.08;letter-spacing:-.01em;text-wrap:balance}
+::selection{background:var(--signal);color:var(--ink)}
+a{text-underline-offset:.2em;text-decoration-thickness:1px}
+p{text-wrap:pretty}
 h1{font-size:clamp(40px,6.2vw,78px)}
 h2{font-size:clamp(30px,3.8vw,48px)}
 h3{font-size:clamp(22px,2.2vw,28px)}
@@ -35,8 +45,8 @@ nav .wrap{display:flex;align-items:center;gap:24px;min-height:78px}
 .logo b{display:block;font-size:25px;font-stretch:85%;letter-spacing:.06em;line-height:1}
 .logo small{display:block;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--mute);margin-top:4px}
 .menu{display:flex;gap:4px;margin-left:auto;align-items:center}
-.menu a{text-decoration:none;color:var(--ink);font-size:15.5px;font-weight:500;padding:8px 11px;border-radius:3px}
-.menu a:hover{background:var(--paper)}
+.menu a{display:flex;align-items:center;min-height:44px;text-decoration:none;color:var(--ink);font-size:15.5px;font-weight:500;padding:0 9px;border-radius:3px}
+
 .menu a[aria-current]{box-shadow:inset 0 -3px 0 var(--signal)}
 .menu a.btn{margin-left:10px}
 .burger{display:none;margin-left:auto;background:none;border:1px solid var(--line);font:inherit;font-weight:600;padding:9px 14px;border-radius:3px;cursor:pointer;color:var(--ink)}
@@ -44,13 +54,13 @@ nav .wrap{display:flex;align-items:center;gap:24px;min-height:78px}
 .burger i::before,.burger i::after{content:"";position:absolute;left:0;width:16px;height:2px;background:currentColor}
 .burger i::before{top:-5px}.burger i::after{top:5px}
 
-.btn{display:inline-flex;align-items:center;gap:8px;background:var(--signal);color:var(--ink);font-weight:600;text-decoration:none;padding:13px 22px;border-radius:3px;border:0;font-size:16px;cursor:pointer;font-family:inherit}
-.btn:hover{background:#ffc61a}
+.btn{display:inline-flex;white-space:nowrap;align-items:center;justify-content:center;min-height:46px;gap:8px;transition:transform 120ms cubic-bezier(.23,1,.32,1),background-color 120ms ease-out;background:var(--signal);color:var(--ink);font-weight:600;text-decoration:none;padding:13px 22px;border-radius:3px;border:0;font-size:16px;cursor:pointer;font-family:inherit}
+.btn:active{transform:scale(.97)}
 .btn.line{background:transparent;color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.7)}
-.btn.line:hover{background:rgba(255,255,255,.1)}
-.btn.dark{background:var(--navy);color:#fff}.btn.dark:hover{background:var(--navy-d)}
+
+.btn.dark{background:var(--navy);color:#fff}
 .menu a.btn{padding:10px 18px}
-.menu a.btn:hover{background:#ffc61a}
+
 
 /* Fotos */
 .ph{background-color:#2b2f38;background-size:cover;background-position:center}
@@ -59,22 +69,11 @@ nav .wrap{display:flex;align-items:center;gap:24px;min-height:78px}
 .hero{position:relative;color:#fff;min-height:min(84vh,760px);display:flex;align-items:flex-end}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(12,15,24,.86) 0%,rgba(12,15,24,.6) 45%,rgba(12,15,24,.15) 100%),linear-gradient(0deg,rgba(12,15,24,.6),rgba(12,15,24,0) 40%)}
 .hero .wrap{position:relative;z-index:1;width:100%;padding-top:110px;padding-bottom:70px}
-.hero .since{display:inline-flex;align-items:center;gap:10px;font-size:15px;letter-spacing:.14em;text-transform:uppercase;color:#e6e8f0;margin-bottom:22px}
-.hero .since::before{content:"";width:34px;height:2px;background:var(--signal)}
 .hero h1{color:#fff;max-width:15ch}
 .hero p.lead{font-size:clamp(18px,1.6vw,21px);max-width:560px;margin-top:22px;color:#e9ebf2}
 .hero .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
 .hero .tel{margin-top:38px;font-size:15px;color:#c8ccda}
 .hero .tel a{color:#fff;font-weight:600;font-size:20px;text-decoration:none;margin-left:6px}
-
-/* Kennzahlen */
-.facts{background:var(--navy);color:#dfe3f2}
-.facts .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
-.fact{padding:30px 22px 30px 0;border-right:1px solid rgba(255,255,255,.14)}
-.fact+.fact{padding-left:26px}
-.fact:last-child{border-right:0}
-.fact b{display:block;color:#fff;font-size:34px;font-stretch:78%;line-height:1.05}
-.fact span{font-size:15px}
 
 /* Abschnitte */
 .sec{padding:clamp(64px,8vw,110px) 0}
@@ -83,7 +82,7 @@ nav .wrap{display:flex;align-items:center;gap:24px;min-height:78px}
 .sec.dark h2,.sec.dark h3{color:#fff}
 .kicker{font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:var(--rust);font-weight:600;margin-bottom:14px;display:block}
 .sec.dark .kicker{color:var(--signal)}
-.head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:44px;flex-wrap:wrap}
+.head{display:flex;justify-content:space-between;align-items:start;gap:30px;margin-bottom:44px;flex-wrap:wrap}
 .head p{max-width:520px}
 .split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(36px,6vw,90px);align-items:center}
 .split.top{align-items:start}
@@ -91,14 +90,13 @@ nav .wrap{display:flex;align-items:center;gap:24px;min-height:78px}
 
 /* Leistungs-Liste Startseite */
 .svc{border-top:1px solid var(--line)}
-.svc a{display:grid;grid-template-columns:70px minmax(0,1.1fr) minmax(0,1.4fr) 200px;gap:28px;align-items:center;padding:26px 0;border-bottom:1px solid var(--line);text-decoration:none;color:var(--text);transition:background .2s}
-.svc a:hover{background:var(--paper)}
-.svc .n{font-size:15px;color:var(--mute);font-variant-numeric:tabular-nums;padding-left:8px}
+.svc a{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.4fr) 200px;gap:28px;align-items:center;padding:26px 0;border-bottom:1px solid var(--line);text-decoration:none;color:var(--text)}
+.svc .thumb{overflow:hidden}
 .svc h3{font-size:clamp(24px,2.6vw,34px)}
 .svc p{font-size:16px}
 .svc .thumb{height:110px;border-radius:2px}
-.svc a:hover h3{color:var(--navy)}
-.svc .also{padding:20px 8px;font-size:15.5px;color:var(--mute)}
+
+.svc .also{padding:20px 0;font-size:15.5px;color:var(--mute)}
 
 /* Bildpaar */
 .pair{display:grid;grid-template-columns:1.25fr 1fr;gap:16px}
@@ -106,18 +104,11 @@ nav .wrap{display:flex;align-items:center;gap:24px;min-height:78px}
 .pair .ph:nth-child(2){margin-top:60px}
 .cap{font-size:13.5px;color:var(--mute);margin-top:8px}
 
-/* Werte */
-.vals{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-top:3px solid var(--ink)}
-.vals div{padding:26px 24px 10px 0}
-.vals div+div{padding-left:24px;border-left:1px solid var(--line)}
-.vals h4{font-size:21px;margin-bottom:8px}
-.vals p{font-size:15.5px}
-
 /* Referenzen */
 .refline{display:flex;flex-wrap:wrap;gap:10px 12px}
 .refline span{border:1px solid rgba(255,255,255,.22);padding:8px 14px;border-radius:2px;font-size:15px;color:#e5e7ee}
 .refgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px}
-.refgrid h3{font-size:22px;padding-bottom:12px;border-bottom:3px solid var(--navy);margin-bottom:6px}
+.refgrid h2{font-size:22px;padding-bottom:12px;border-bottom:3px solid var(--navy);margin-bottom:6px}
 .refgrid ul{list-style:none}
 .refgrid li{padding:11px 0;border-bottom:1px solid var(--line);color:var(--ink)}
 
@@ -130,8 +121,8 @@ nav .wrap{display:flex;align-items:center;gap:24px;min-height:78px}
 .crumbs a{color:#fff;text-decoration:none}
 .subnav{background:var(--paper);border-bottom:1px solid var(--line);overflow-x:auto}
 .subnav .wrap{display:flex;gap:6px;white-space:nowrap}
-.subnav a{display:block;padding:15px 14px;text-decoration:none;color:var(--ink);font-size:15.5px;font-weight:500}
-.subnav a:hover{color:var(--navy);box-shadow:inset 0 -3px 0 var(--navy)}
+.subnav a{display:flex;align-items:center;min-height:48px;padding:0 14px;text-decoration:none;color:var(--ink);font-size:15.5px;font-weight:500}
+.subnav a:focus-visible,.subnav a:hover{color:var(--navy);box-shadow:inset 0 -3px 0 var(--navy)}
 .item{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,5vw,70px);align-items:center;padding:clamp(44px,5vw,70px) 0;border-bottom:1px solid var(--line);scroll-margin-top:90px}
 .item:last-child{border-bottom:0}
 .item:nth-child(even) .ph{order:2}
@@ -145,10 +136,20 @@ nav .wrap{display:flex;align-items:center;gap:24px;min-height:78px}
 .ask h3{color:#fff;font-size:clamp(24px,2.4vw,32px)}
 .ask .tel{font-size:26px;font-weight:700;color:#fff;text-decoration:none;font-stretch:85%;display:block;margin-bottom:10px}
 .more{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:22px}
-.more a{display:block;text-decoration:none;color:#fff;position:relative;min-height:170px;border-radius:2px;overflow:hidden}
+.more a{display:block;text-decoration:none;color:#fff;position:relative;min-height:170px;border-radius:2px;overflow:hidden;background:#2b2f38}
+.more a i{position:absolute;inset:0;background-size:cover;background-position:center;transition:transform 200ms cubic-bezier(.23,1,.32,1)}
 .more a::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(12,15,24,.8),rgba(12,15,24,.1))}
 .more a span{position:absolute;left:18px;bottom:16px;z-index:1;font-weight:600;font-size:19px;font-stretch:85%}
-.more a:hover span{text-decoration:underline;text-decoration-color:var(--signal);text-underline-offset:5px}
+@media (hover:hover) and (pointer:fine){
+ .btn:hover{background:#ffc61a}.btn.line:hover{background:rgba(255,255,255,.1)}.btn.dark:hover{background:var(--navy-d)}
+ .menu a:not(.btn):hover{background:var(--paper)}
+ .svc a:hover h3{color:var(--navy)}
+ .more a{transition:transform 160ms cubic-bezier(.23,1,.32,1)}
+ .more a:hover{transform:translateY(-2px)}
+ .more a:hover i{transform:scale(1.03)}
+ .more a:hover span{text-decoration:underline;text-decoration-color:var(--signal);text-underline-offset:5px}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
 
 /* Kontakt */
 .cgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(36px,6vw,80px)}
@@ -158,22 +159,24 @@ nav .wrap{display:flex;align-items:center;gap:24px;min-height:78px}
 .addr dd a{color:var(--ink);font-weight:600}
 form{display:grid;grid-template-columns:1fr 1fr;gap:16px}
 label{font-size:14.5px;font-weight:600;color:var(--ink);display:block}
-input,select,textarea{display:block;width:100%;margin-top:6px;font:inherit;font-size:16px;padding:12px 13px;border:1px solid #c9c5bb;border-radius:3px;background:#fff;color:var(--ink)}
+input:user-invalid,textarea:user-invalid{border-color:#b3261e;box-shadow:0 0 0 1px #b3261e}
+.err{display:none;color:#b3261e;font-size:14px;font-weight:500;margin-top:5px}
+label:has(:user-invalid) .err{display:block}
+input,select,textarea{min-height:46px;display:block;width:100%;margin-top:6px;font:inherit;font-size:16px;padding:12px 13px;border:1px solid #c9c5bb;border-radius:3px;background:#fff;color:var(--ink)}
 textarea{min-height:150px;resize:vertical}
 .full{grid-column:1/-1}
 .small{font-size:14px;color:var(--mute)}
-.okmsg{background:var(--paper);padding:24px;border-left:4px solid var(--signal)}
+.okmsg{background:#fff6d6;padding:24px;border:1px solid #ecd27a;border-radius:3px}
 .map{background:var(--paper);border:1px solid var(--line);padding:24px;margin-top:30px}
 .map b{color:var(--ink)}
 
 /* Unternehmen */
-.year{font-size:clamp(90px,15vw,200px);font-stretch:75%;font-weight:700;color:var(--navy);line-height:.85;letter-spacing:-.03em}
 .legal h2{font-size:28px;margin:36px 0 12px}
 .legal p,.legal dd{max-width:760px}
 .legal dl{display:grid;grid-template-columns:220px 1fr;gap:8px 20px;max-width:760px}
 .legal dt{color:var(--mute)}
 .legal dd{color:var(--ink)}
-.note{font-size:14.5px;color:var(--mute);background:var(--paper);padding:14px 18px;border-left:3px solid var(--line)}
+.note{font-size:14.5px;color:var(--mute);background:var(--paper);padding:14px 18px;border:1px solid var(--line);border-radius:3px}
 
 /* Fuß */
 footer{background:var(--ink);color:#a9aebb;font-size:15.5px;padding:70px 0 30px}
@@ -182,7 +185,7 @@ footer h4{color:#fff;font-size:16px;letter-spacing:.06em;text-transform:uppercas
 footer a{color:#dfe2ea;text-decoration:none}
 footer a:hover{text-decoration:underline}
 footer ul{list-style:none}
-footer li{padding:3px 0}
+footer li a{display:inline-block;padding:13px 0}footer li{line-height:1.2}
 footer .logo{color:#fff;margin-bottom:18px}
 footer .logo small{color:#8f95a6}
 footer .bottom{border-top:1px solid #2a2f3b;margin-top:50px;padding-top:22px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:13.5px;color:#7d8394}
@@ -197,19 +200,15 @@ footer .bottom{border-top:1px solid #2a2f3b;margin-top:50px;padding-top:22px;dis
  .menu a[aria-current]{box-shadow:inset 3px 0 0 var(--signal);padding-left:12px}
  .burger{display:flex;align-items:center;white-space:nowrap}
  .svc p.also{display:block}
- .svc a{grid-template-columns:50px minmax(0,1fr) 160px}
+ .svc a{grid-template-columns:minmax(0,1fr) 160px}
  .svc p{display:none}
  .more{grid-template-columns:repeat(2,minmax(0,1fr))}
  footer .cols{grid-template-columns:1fr 1fr}
 }
 @media(max-width:820px){
- .facts .wrap{grid-template-columns:1fr 1fr}
- .fact{padding:22px 14px!important;border-right:0;border-bottom:1px solid rgba(255,255,255,.14)}
  .split,.cgrid,.item{grid-template-columns:minmax(0,1fr)}
  .item:nth-child(even) .ph{order:0}
  .item .ph{min-height:260px}
- .vals{grid-template-columns:1fr 1fr}
- .vals div{padding:22px 16px 14px 0!important;border-left:0!important;border-bottom:1px solid var(--line)}
  .refgrid{grid-template-columns:minmax(0,1fr)}
  .ask{grid-template-columns:minmax(0,1fr)}
  .pair .ph{min-height:280px}
@@ -217,9 +216,8 @@ footer .bottom{border-top:1px solid #2a2f3b;margin-top:50px;padding-top:22px;dis
 }
 @media(max-width:560px){
  body{font-size:16.5px}
- .svc a{grid-template-columns:38px minmax(0,1fr);gap:14px}
+ .svc a{grid-template-columns:minmax(0,1fr);gap:14px;padding:20px 0}
  .svc .thumb{display:none}
- .fact b{font-size:27px}
  .hero{min-height:620px}
  .hero::after{background:linear-gradient(0deg,rgba(12,15,24,.9) 10%,rgba(12,15,24,.45))}
  form{grid-template-columns:minmax(0,1fr)}
@@ -230,6 +228,12 @@ footer .bottom{border-top:1px solid #2a2f3b;margin-top:50px;padding-top:22px;dis
  .pair .ph:nth-child(2){margin-top:0}
  .more{grid-template-columns:minmax(0,1fr)}
  .util .wrap{gap:14px;font-size:13px}
+ nav .wrap{gap:12px}
+ .logo{gap:8px;min-width:0}
+ .logo svg{width:36px;height:24px}
+ .logo b{font-size:21px}
+ .logo small{font-size:9.5px;letter-spacing:.12em}
+ .burger{padding:0 12px;min-height:44px}
 }
 </style>
 </head>
@@ -262,7 +266,7 @@ footer .bottom{border-top:1px solid #2a2f3b;margin-top:50px;padding-top:22px;dis
   <a href="#geruestbau" data-sec="geruestbau">Gerüstbau</a>
   <a href="#referenzen" data-sec="referenzen">Referenzen</a>
   <a href="#unternehmen" data-sec="unternehmen">Unternehmen</a>
-  <a href="#kontakt" data-sec="kontakt" class="btn">Anfrage</a>
+  <a href="#kontakt" data-sec="kontakt" class="btn">Anfrage stellen</a>
  </div>
 </div></nav>
 
@@ -272,66 +276,59 @@ footer .bottom{border-top:1px solid #2a2f3b;margin-top:50px;padding-top:22px;dis
 <div data-page="start">
  <header class="hero ph" data-img="1601061122640-75971c51392b" role="img" aria-label="Arbeiter mit Strahlhelm beim Sandstrahlen von Stahlträgern">
   <div class="wrap">
-   <span class="since">Seit 1880 in Epe</span>
-   <h1>Oberflächen&shy;schutz für Industrie und Gebäude</h1>
-   <p class="lead">Korrosionsschutz, Malerarbeiten, Bautenschutz, Industriereinigung und Gerüstbau. Aus Gronau-Epe, mit eigenem Personal und als Komplettlösung aus einer Hand.</p>
+      <h1>Oberflächen&shy;schutz für Industrie und Gebäude</h1>
+   <p class="lead">Korrosionsschutz, Malerarbeiten, Bautenschutz, Industriereinigung und Gerüstbau aus Gronau-Epe, seit 1880. Für Energieversorger und Anlagenbauer genauso wie für Kirchengemeinden.</p>
    <div class="cta"><a class="btn" href="#kontakt">Projekt anfragen</a><a class="btn line" href="#leistungen">Leistungen ansehen</a></div>
    <p class="tel">Direkt erreichbar: <a href="tel:+49256597900">02565 97900</a></p>
   </div>
  </header>
 
- <section class="facts" aria-label="Auf einen Blick"><div class="wrap">
-  <div class="fact"><b>1880</b><span>Firmengeschichte in Epe</span></div>
-  <div class="fact"><b>5</b><span>Leistungsbereiche, ein Ansprechpartner</span></div>
-  <div class="fact"><b>Kurzfristig</b><span>flexibel auch bei eiligen Aufträgen</span></div>
-  <div class="fact"><b>Gronau-Epe</b><span>Gronauer Straße 89, Kreis Borken</span></div>
- </div></section>
 
  <section class="sec" id="leistungen"><div class="wrap">
   <div class="head">
-   <div><span class="kicker">Leistungen</span><h2>Was wir für Sie übernehmen</h2></div>
-   <p>Vom Strahlen einer Rohrleitung bis zum Anstrich der Kirchendecke. Wählen Sie einen Bereich für die Details.</p>
+   <div><h2>Was wir für Sie übernehmen</h2></div>
+   <p>Vom Strahlen einer Rohrleitung bis zum Anstrich im Kirchenraum. Jeder Bereich hat eine eigene Seite mit den einzelnen Arbeiten.</p>
   </div>
   <div class="svc">
-   <a href="#korrosionsschutz"><span class="n">01</span><h3>Korrosions&shy;schutz</h3><p>Strahlen und Beschichten, Innenrohrbeschichtung, Umhüllungsarbeiten</p><span class="thumb ph" data-img="1757573711796-518f9de7fd47"></span></a>
-   <a href="#malerarbeiten"><span class="n">02</span><h3>Malerarbeiten</h3><p>Tapezieren, Lackierarbeiten, Fassadengestaltung, Kirchenrenovierung</p><span class="thumb ph" data-img="1717281234297-3def5ae3eee1"></span></a>
-   <a href="#bautenschutz"><span class="n">03</span><h3>Bautenschutz</h3><p>Bodenbeschichtung nach WHG, Brandschutzbeschichtung, Betonsanierung</p><span class="thumb ph" data-img="1772305595483-6b058aff40f9"></span></a>
-   <a href="#industriereinigung"><span class="n">04</span><h3>Industrie&shy;reinigung</h3><p>Grundreinigung, Brandsanierung, Maschinen- und Anlagenreinigung, Leckagen</p><span class="thumb ph" data-img="1779517226309-6a053d0a5f96"></span></a>
-   <a href="#geruestbau"><span class="n">05</span><h3>Gerüstbau</h3><p>Arbeitsgerüste für unsere eigenen Arbeiten und für Ihr Projekt</p><span class="thumb ph" data-img="1713593930871-e21d7f9ef4a1"></span></a>
+   <a href="#korrosionsschutz"><h3>Korrosions&shy;schutz</h3><p>Strahlen und Beschichten, Innenrohrbeschichtung, Umhüllungsarbeiten</p><span class="thumb ph" data-img="1757573711796-518f9de7fd47"></span></a>
+   <a href="#malerarbeiten"><h3>Malerarbeiten</h3><p>Tapezieren, Lackierarbeiten, Fassadengestaltung, Kirchenrenovierung</p><span class="thumb ph" data-img="1717281234297-3def5ae3eee1"></span></a>
+   <a href="#bautenschutz"><h3>Bautenschutz</h3><p>Bodenbeschichtung nach WHG, Brandschutzbeschichtung, Betonsanierung</p><span class="thumb ph" data-img="1772305595483-6b058aff40f9"></span></a>
+   <a href="#industriereinigung"><h3>Industrie&shy;reinigung</h3><p>Grundreinigung, Brandsanierung, Maschinen- und Anlagenreinigung, Leckagen</p><span class="thumb ph" data-img="1779517226309-6a053d0a5f96"></span></a>
+   <a href="#geruestbau"><h3>Gerüstbau</h3><p>Arbeitsgerüste für unsere eigenen Arbeiten und für Ihr Projekt</p><span class="thumb ph" data-img="1713593930871-e21d7f9ef4a1"></span></a>
    <p class="also">Außerdem: Installationsböden.</p>
   </div>
  </div></section>
 
  <section class="sec paper"><div class="wrap split">
   <div>
-   <span class="kicker">Arbeitsweise</span>
-   <h2>Beraten, schnell abwickeln, alles aus einer Hand</h2>
-   <p class="lead2" style="margin-top:22px">Unser besonderes Augenmerk liegt auf einer guten und kompetenten Beratung in allen Fragen und auf einer schnellen Abwicklung Ihrer Aufträge.</p>
-   <p style="margin-top:16px">Durch unsere technische und personelle Qualifikation bieten wir Komplettlösungen: Gerüst, Reinigung, Untergrundvorbereitung und Beschichtung kommen von einem Betrieb. Unsere langjährigen Kunden schätzen besonders, dass wir auch kurzfristige Aufträge flexibel erledigen.</p>
-   <p style="margin-top:28px"><a class="btn dark" href="#unternehmen">Über Wilkes</a></p>
+   
+   <h2>Gerüst, Reinigung und Beschichtung aus einem Betrieb</h2>
+   <p class="lead2" style="margin-top:22px">Wenn wir eine Stahlkonstruktion beschichten, stellen wir das Gerüst, reinigen und strahlen den Untergrund und tragen die Beschichtung auf. Sie haben dafür einen Ansprechpartner und einen Terminplan.</p>
+   <p style="margin-top:16px">Vor dem Auftrag beraten wir Sie zu Untergrund, Verfahren und Ablauf. Auch kurzfristige Aufträge nehmen wir an.</p>
+   <p style="margin-top:28px"><a class="btn dark" href="#unternehmen">Unternehmen ansehen</a></p>
   </div>
   <div>
    <div class="pair">
     <div class="ph" data-img="1759159091245-fc043faacddc" role="img" aria-label="Lackierer in Schutzanzug und Atemschutz"></div>
-    <div class="ph" data-img="1713593930871-e21d7f9ef4a1" role="img" aria-label="Zwei Gerüstbauer auf einem Gerüst"></div>
+    <div class="ph" data-img="1753223386004-6485ef89db5e" role="img" aria-label="Eingerüstete Backsteinfassade"></div>
    </div>
   </div>
  </div></section>
 
  <section class="sec dark"><div class="wrap">
   <div class="head">
-   <div><span class="kicker">Referenzen</span><h2>Von der Gasspeicher-Anlage bis zur Pfarrkirche</h2></div>
+   <div><h2>Von der Gasspeicher-Anlage bis zur Pfarrkirche</h2></div>
    <p>Ein Auszug aus unserer Kundenliste: Energieversorger, Speicherbetreiber, Anlagen- und Rohrleitungsbauer und Kirchengemeinden aus der Region.</p>
   </div>
   <div class="refline">
    <span>E.ON Ruhrgas AG</span><span>RWE Systems AG</span><span>Salzgewinnungsgesellschaft Westfalen</span><span>Essent Energie Gasspeicher</span><span>DSD Streicher Anlagenbau</span><span>Käfer Isoliertechnik</span><span>PPS Winter Rohrbau</span><span>Kath. Pfarrgemeinde St. Agatha Epe</span><span>Kirchengemeinde St. Peter und Paul Nienborg</span>
   </div>
-  <p style="margin-top:34px"><a class="btn" href="#referenzen">Komplette Referenzliste</a></p>
+  <p style="margin-top:34px"><a class="btn" href="#referenzen">Referenzliste ansehen</a></p>
  </div></section>
 
  <section class="sec"><div class="wrap">
   <div class="ask">
-   <div><h3>Sie haben ein Objekt, das Schutz braucht?</h3><p style="margin-top:10px">Rufen Sie an oder schicken Sie uns Fotos und eine kurze Beschreibung. Wir beraten Sie ausführlich.</p></div>
+   <div><h3>Anfrage für Ihr Objekt</h3><p style="margin-top:10px">Rufen Sie an oder schicken Sie Fotos und eine kurze Beschreibung: Ort, Fläche, Zustand, gewünschter Zeitraum.</p></div>
    <div><a class="tel" href="tel:+49256597900">02565 97900</a><a class="btn" href="#kontakt">Anfrage schreiben</a></div>
   </div>
  </div></section>
@@ -343,23 +340,23 @@ footer .bottom{border-top:1px solid #2a2f3b;margin-top:50px;padding-top:22px;dis
   <div class="wrap"><p class="crumbs"><a href="#start">Start</a> / Leistungen</p><h1>Korrosionsschutz</h1></div>
  </header>
  <div class="subnav"><div class="wrap"><a href="#korrosionsschutz/strahlen">Strahlen und Beschichten</a><a href="#korrosionsschutz/innenrohr">Innenrohrbeschichtung</a><a href="#korrosionsschutz/umhuellung">Umhüllungsarbeiten</a></div></div>
- <section class="sec" style="padding-bottom:0"><div class="wrap"><p class="lead2" style="max-width:780px">Stahl rostet, wenn man ihn lässt. Wir bereiten Oberflächen fachgerecht vor und schützen Stahlbauteile, Behälter und Rohrleitungen mit passenden Beschichtungen.</p></div></section>
+ <section class="sec" style="padding-bottom:0"><div class="wrap"><p class="lead2" style="max-width:780px">Korrosionsschutz für Stahlbauteile, Behälter und Rohrleitungen: Untergrund vorbereiten, beschichten, umhüllen.</p></div></section>
  <section class="sec" style="padding-top:20px"><div class="wrap">
   <article class="item" id="korrosionsschutz/strahlen">
    <div class="ph" data-img="1601061122640-75971c51392b" role="img" aria-label="Sandstrahlen von Stahlprofilen"></div>
-   <div><span class="no">01</span><h2>Strahlen und Beschichten</h2>
+   <div><h2>Strahlen und Beschichten</h2>
     <p>Rost, alte Anstriche und Verunreinigungen werden durch Strahlen entfernt. Auf den vorbereiteten Untergrund folgt der Aufbau der Korrosionsschutz-Beschichtung.</p>
     <ul><li>Untergrundvorbereitung durch Strahlen</li><li>Grund-, Zwischen- und Deckbeschichtung</li><li>Stahlbau, Behälter, Anlagenteile</li></ul></div>
   </article>
   <article class="item" id="korrosionsschutz/innenrohr">
    <div class="ph" data-img="1793651979489-7bea6df54be6" role="img" aria-label="Stahlrohrleitungen mit Absperrschiebern"></div>
-   <div><span class="no">02</span><h2>Innenrohr&shy;beschichtung</h2>
+   <div><h2>Innenrohr&shy;beschichtung</h2>
     <p>Schutz der Innenflächen von Rohrleitungen, dort wo das Medium den Stahl angreift.</p>
     <ul><li>Beschichtung von Rohrinnenflächen</li><li>Für Rohrleitungs- und Anlagenbau</li></ul></div>
   </article>
   <article class="item" id="korrosionsschutz/umhuellung">
    <div class="ph" data-img="1620203853151-496c7228306c" role="img" aria-label="Netz aus Industrierohren und Ventilen"></div>
-   <div><span class="no">03</span><h2>Umhüllungs&shy;arbeiten</h2>
+   <div><h2>Umhüllungs&shy;arbeiten</h2>
     <p>Rohrleitungen, Armaturen und Verbindungsstellen erhalten eine schützende Umhüllung gegen Feuchtigkeit und Korrosion.</p>
     <ul><li>Umhüllung von Rohrleitungen und Armaturen</li><li>Nachumhüllung an Schweiß- und Verbindungsstellen</li></ul></div>
   </article>
@@ -374,48 +371,48 @@ footer .bottom{border-top:1px solid #2a2f3b;margin-top:50px;padding-top:22px;dis
   <div class="wrap"><p class="crumbs"><a href="#start">Start</a> / Leistungen</p><h1>Malerarbeiten</h1></div>
  </header>
  <div class="subnav"><div class="wrap"><a href="#malerarbeiten/tapezieren">Tapezieren</a><a href="#malerarbeiten/lackieren">Lackierarbeiten</a><a href="#malerarbeiten/fassade">Fassadengestaltung</a><a href="#malerarbeiten/kirche">Kirchenrenovierung</a></div></div>
- <section class="sec" style="padding-bottom:0"><div class="wrap"><p class="lead2" style="max-width:780px">Allgemeine Malerarbeiten gehören seit jeher zu unserem Betrieb. Innen wie außen, für Privatkunden, Gewerbe und Kirchengemeinden.</p></div></section>
+ <section class="sec" style="padding-bottom:0"><div class="wrap"><p class="lead2" style="max-width:780px">Allgemeine Malerarbeiten innen und außen: tapezieren, lackieren, Fassaden streichen und Kirchenräume renovieren.</p></div></section>
  <section class="sec" style="padding-top:20px"><div class="wrap">
   <article class="item" id="malerarbeiten/tapezieren">
-   <div class="ph" data-img="1717281234297-3def5ae3eee1" role="img" aria-label="Maler auf einem Rollgerüst an einer weißen Wand"></div>
-   <div><span class="no">01</span><h2>Tapezieren</h2><p>Untergrund vorbereiten, tapezieren, streichen. Für Wohnräume, Büros und öffentliche Gebäude.</p></div>
+   <div class="ph" data-img="1693985120993-e9b203ce7631" role="img" aria-label="Farbrolle an einer frisch gestrichenen Wand"></div>
+   <div><h2>Tapezieren</h2><p>Untergrund vorbereiten, tapezieren, streichen. Für Wohnräume, Büros und öffentliche Gebäude.</p></div>
   </article>
   <article class="item" id="malerarbeiten/lackieren">
    <div class="ph" data-img="1759159091245-fc043faacddc" role="img" aria-label="Lackierer im Schutzanzug"></div>
-   <div><span class="no">02</span><h2>Lackierarbeiten</h2><p>Lackierungen auf Holz, Metall und anderen Untergründen, im Gebäude und an Bauteilen.</p></div>
+   <div><h2>Lackierarbeiten</h2><p>Lackierungen auf Holz, Metall und anderen Untergründen, im Gebäude und an Bauteilen.</p></div>
   </article>
   <article class="item" id="malerarbeiten/fassade">
    <div class="ph" data-img="1794316174850-4128ddff4fb8" role="img" aria-label="Maler auf einem Gerüst vor einem rosa Hausgiebel"></div>
-   <div><span class="no">03</span><h2>Fassaden&shy;gestaltung</h2><p>Neue Farbe für die Fassade. Das Gerüst stellen wir selbst, so bleibt alles in einer Hand.</p></div>
+   <div><h2>Fassaden&shy;gestaltung</h2><p>Neue Farbe für die Fassade. Das Gerüst stellen wir selbst, so bleibt alles in einer Hand.</p></div>
   </article>
   <article class="item" id="malerarbeiten/kirche">
    <div class="ph" data-img="1792257327607-8465471054b3" role="img" aria-label="Innenraum einer alten Kirche mit Holzbänken"></div>
-   <div><span class="no">04</span><h2>Kirchen&shy;renovierung</h2><p>Malerarbeiten in Kirchenräumen erfordern Sorgfalt und Rücksicht auf den laufenden Betrieb der Gemeinde. Zu unseren Kunden gehören mehrere Kirchengemeinden in Gronau, Epe und Nienborg.</p><p style="margin-top:14px"><a href="#referenzen">Zur Referenzliste</a></p></div>
+   <div><h2>Kirchen&shy;renovierung</h2><p>Malerarbeiten in Kirchenräumen, abgestimmt auf Gottesdienste und Termine der Gemeinde. Auf unserer Referenzliste stehen vier Kirchengemeinden aus Epe, Gronau und Nienborg.</p><p style="margin-top:14px"><a href="#referenzen">Zur Referenzliste</a></p></div>
   </article>
  </div></section>
- <section class="sec paper"><div class="wrap"><div class="ask"><div><h3>Malerarbeiten anfragen</h3><p style="margin-top:10px">Gerne kommen wir für ein Angebot vorbei.</p></div><div><a class="tel" href="tel:+49256597900">02565 97900</a><a class="btn" href="#kontakt">Anfrage schreiben</a></div></div>
+ <section class="sec paper"><div class="wrap"><div class="ask"><div><h3>Malerarbeiten anfragen</h3><p style="margin-top:10px">Für ein Angebot sehen wir uns die Räume oder die Fassade vor Ort an.</p></div><div><a class="tel" href="tel:+49256597900">02565 97900</a><a class="btn" href="#kontakt">Anfrage schreiben</a></div></div>
   <h3 style="margin-top:60px">Weitere Leistungen</h3><div class="more" data-more="malerarbeiten"></div></div></section>
 </div>
 
 <!-- ================= BAUTENSCHUTZ ================= -->
 <div data-page="bautenschutz" hidden>
- <header class="phead ph" data-img="1772305595483-6b058aff40f9" role="img" aria-label="Arbeiter beschichten einen Hallenboden">
+ <header class="phead ph" data-img="1772209415876-76ea6cbc2f0c" role="img" aria-label="Zwei Arbeiter beschichten einen Hallenboden">
   <div class="wrap"><p class="crumbs"><a href="#start">Start</a> / Leistungen</p><h1>Bautenschutz</h1></div>
  </header>
  <div class="subnav"><div class="wrap"><a href="#bautenschutz/boden">Bodenbeschichtung nach WHG</a><a href="#bautenschutz/brandschutz">Brandschutzbeschichtung</a><a href="#bautenschutz/beton">Betonsanierung</a></div></div>
- <section class="sec" style="padding-bottom:0"><div class="wrap"><p class="lead2" style="max-width:780px">Beschichtungen, die Böden dicht, Stahl feuerbeständiger und Beton wieder belastbar machen.</p></div></section>
+ <section class="sec" style="padding-bottom:0"><div class="wrap"><p class="lead2" style="max-width:780px">Bodenbeschichtungen für Anlagen mit wassergefährdenden Stoffen, Brandschutzbeschichtungen auf Stahl und Betonsanierung.</p></div></section>
  <section class="sec" style="padding-top:20px"><div class="wrap">
   <article class="item" id="bautenschutz/boden">
    <div class="ph" data-img="1772305595483-6b058aff40f9" role="img" aria-label="Beschichtung eines großen Industriebodens"></div>
-   <div><span class="no">01</span><h2>Boden&shy;beschichtung nach WHG</h2><p>Wo mit wassergefährdenden Stoffen umgegangen wird, verlangt das Wasserhaushaltsgesetz dichte Flächen. Wir beschichten Böden in Hallen, Lagern und Anlagen.</p></div>
+   <div><h2>Boden&shy;beschichtung nach WHG</h2><p>Wo mit wassergefährdenden Stoffen umgegangen wird, verlangt das Wasserhaushaltsgesetz dichte Flächen. Wir beschichten Böden in Hallen, Lagern und Anlagen.</p></div>
   </article>
   <article class="item" id="bautenschutz/brandschutz">
    <div class="ph" data-img="1690746044008-c3d46556cd79" role="img" aria-label="Arbeiter auf einer Stahlkonstruktion"></div>
-   <div><span class="no">02</span><h2>Brandschutz&shy;beschichtung</h2><p>Beschichtungen für tragende Stahlbauteile, die im Brandfall die Standzeit der Konstruktion verlängern.</p></div>
+   <div><h2>Brandschutz&shy;beschichtung</h2><p>Beschichtungen für tragende Stahlbauteile, die im Brandfall die Standzeit der Konstruktion verlängern.</p></div>
   </article>
   <article class="item" id="bautenschutz/beton">
    <div class="ph" data-img="1791385227482-5e26f4b23659" role="img" aria-label="Beschädigte Betonkante mit freiliegender Bewehrung"></div>
-   <div><span class="no">03</span><h2>Beton&shy;sanierung</h2><p>Abplatzungen und freiliegende Bewehrung werden instand gesetzt, damit der Beton wieder schützt, was er schützen soll.</p></div>
+   <div><h2>Beton&shy;sanierung</h2><p>Abplatzungen und freiliegende Bewehrung werden instand gesetzt, damit die Bewehrung wieder geschützt ist.</p></div>
   </article>
  </div></section>
  <section class="sec paper"><div class="wrap"><div class="ask"><div><h3>Bautenschutz anfragen</h3><p style="margin-top:10px">Beschreiben Sie Fläche, Nutzung und Zustand. Wir melden uns.</p></div><div><a class="tel" href="tel:+49256597900">02565 97900</a><a class="btn" href="#kontakt">Anfrage schreiben</a></div></div>
@@ -424,30 +421,30 @@ footer .bottom{border-top:1px solid #2a2f3b;margin-top:50px;padding-top:22px;dis
 
 <!-- ================= INDUSTRIEREINIGUNG ================= -->
 <div data-page="industriereinigung" hidden>
- <header class="phead ph" data-img="1779517226079-4f20b7ca0698" role="img" aria-label="Reinigung einer Förderanlage mit dem Schlauch" style="background-position:center 35%">
+ <header class="phead ph" data-img="1718152421680-d1580e843cc9" role="img" aria-label="Arbeiter reinigt einen Boden mit einem Flächenreiniger" style="background-position:center 30%">
   <div class="wrap"><p class="crumbs"><a href="#start">Start</a> / Leistungen</p><h1>Industriereinigung</h1></div>
  </header>
  <div class="subnav"><div class="wrap"><a href="#industriereinigung/grund">Grundreinigung</a><a href="#industriereinigung/brand">Brandsanierung</a><a href="#industriereinigung/anlagen">Maschinen- und Anlagenreinigung</a><a href="#industriereinigung/leckagen">Leckagenreinigung</a></div></div>
- <section class="sec" style="padding-bottom:0"><div class="wrap"><p class="lead2" style="max-width:780px">Saubere Anlagen laufen besser und lassen sich prüfen, warten und beschichten. Wir reinigen Hallen, Maschinen und Anlagenteile, auch kurzfristig.</p></div></section>
+ <section class="sec" style="padding-bottom:0"><div class="wrap"><p class="lead2" style="max-width:780px">Wir reinigen Hallen, Maschinen und Anlagenteile, sanieren nach Bränden und beseitigen Leckagen. Auch kurzfristig.</p></div></section>
  <section class="sec" style="padding-top:20px"><div class="wrap">
   <article class="item" id="industriereinigung/grund">
    <div class="ph" data-img="1779517226079-4f20b7ca0698" role="img" aria-label="Zwei Arbeiter reinigen eine Industrieanlage"></div>
-   <div><span class="no">01</span><h2>Grundreinigung</h2><p>Gründliche Reinigung von Hallen, Böden und Anlagenbereichen, zum Beispiel vor einer neuen Beschichtung.</p></div>
+   <div><h2>Grundreinigung</h2><p>Gründliche Reinigung von Hallen, Böden und Anlagenbereichen, zum Beispiel vor einer neuen Beschichtung.</p></div>
   </article>
   <article class="item" id="industriereinigung/brand">
-   <div class="ph" data-img="1757573711796-518f9de7fd47" role="img" aria-label="Verschmutzte Industrieanlage"></div>
-   <div><span class="no">02</span><h2>Brandsanierung</h2><p>Nach einem Brand: Ruß und Brandrückstände entfernen, damit Räume und Anlagen wieder nutzbar werden.</p></div>
+   <div class="ph" data-img="1748816964367-e44aa0cd3e4e" role="img" aria-label="Ausgebrannter Raum mit Trümmern"></div>
+   <div><h2>Brandsanierung</h2><p>Nach einem Brand: Ruß und Brandrückstände entfernen, damit Räume und Anlagen wieder nutzbar werden.</p></div>
   </article>
   <article class="item" id="industriereinigung/anlagen">
    <div class="ph" data-img="1779517226309-6a053d0a5f96" role="img" aria-label="Arbeiter reinigt ein Förderband"></div>
-   <div><span class="no">03</span><h2>Maschinen- und Anlagen&shy;reinigung</h2><p>Reinigung von Maschinen und Anlagenteilen im laufenden Betrieb oder während Stillständen.</p></div>
+   <div><h2>Maschinen- und Anlagen&shy;reinigung</h2><p>Reinigung von Maschinen und Anlagenteilen im laufenden Betrieb oder während Stillständen.</p></div>
   </article>
   <article class="item" id="industriereinigung/leckagen">
    <div class="ph" data-img="1620203853151-496c7228306c" role="img" aria-label="Rohrleitungen und Ventile"></div>
-   <div><span class="no">04</span><h2>Leckagen&shy;reinigung und Entsorgung</h2><p>Ausgetretene Stoffe aufnehmen, Flächen reinigen und die Reste ordnungsgemäß entsorgen.</p></div>
+   <div><h2>Leckagen&shy;reinigung und Entsorgung</h2><p>Ausgetretene Stoffe aufnehmen, Flächen reinigen und die Reste ordnungsgemäß entsorgen.</p></div>
   </article>
  </div></section>
- <section class="sec paper"><div class="wrap"><div class="ask"><div><h3>Eilt es? Rufen Sie an.</h3><p style="margin-top:10px">Kurzfristige Einsätze sind unsere Stärke.</p></div><div><a class="tel" href="tel:+49256597900">02565 97900</a><a class="btn" href="#kontakt">Anfrage schreiben</a></div></div>
+ <section class="sec paper"><div class="wrap"><div class="ask"><div><h3>Reinigung anfragen</h3><p style="margin-top:10px">Bei eiligen Einsätzen am besten direkt anrufen.</p></div><div><a class="tel" href="tel:+49256597900">02565 97900</a><a class="btn" href="#kontakt">Anfrage schreiben</a></div></div>
   <h3 style="margin-top:60px">Weitere Leistungen</h3><div class="more" data-more="industriereinigung"></div></div></section>
 </div>
 
@@ -457,9 +454,9 @@ footer .bottom{border-top:1px solid #2a2f3b;margin-top:50px;padding-top:22px;dis
   <div class="wrap"><p class="crumbs"><a href="#start">Start</a> / Leistungen</p><h1>Gerüstbau</h1></div>
  </header>
  <section class="sec"><div class="wrap split">
-  <div><span class="kicker">Eigene Gerüste</span><h2>Das Gerüst steht, wenn wir anfangen</h2>
+  <div><h2>Arbeitsgerüste aus dem eigenen Betrieb</h2>
    <p class="lead2" style="margin-top:22px">Wir stellen Arbeitsgerüste selbst. Für unsere eigenen Maler-, Korrosionsschutz- und Beschichtungsarbeiten und für Ihre Projekte.</p>
-   <p style="margin-top:16px">Gerüst und Ausführung aus einem Betrieb heißt: ein Termin, ein Ansprechpartner, keine Wartezeit zwischen zwei Firmen.</p>
+   <p style="margin-top:16px">Wenn Gerüst und Ausführung aus einem Betrieb kommen, stimmen Sie nur einen Termin ab.</p>
    <p style="margin-top:28px"><a class="btn dark" href="#kontakt">Gerüst anfragen</a></p></div>
   <div class="pair">
    <div class="ph" data-img="1713593930871-e21d7f9ef4a1" role="img" aria-label="Gerüstbauer bei der Arbeit"></div>
@@ -475,38 +472,32 @@ footer .bottom{border-top:1px solid #2a2f3b;margin-top:50px;padding-top:22px;dis
   <div class="wrap"><p class="crumbs"><a href="#start">Start</a></p><h1>Referenzen</h1></div>
  </header>
  <section class="sec"><div class="wrap">
-  <p class="lead2" style="max-width:780px;margin-bottom:50px">Für diese Unternehmen und Gemeinden haben wir gearbeitet. Ein Auszug aus unserer Referenzliste.</p>
+  <p class="lead2" style="max-width:780px;margin-bottom:50px">Für diese Unternehmen und Gemeinden haben wir gearbeitet.</p>
   <div class="refgrid">
-   <div><h3>Energie und Speicher</h3><ul><li>E.ON Ruhrgas AG</li><li>RWE Systems AG</li><li>Salzgewinnungsgesellschaft Westfalen mbH &amp; Co. KG</li><li>Untergrundspeicher- u. Geotechnologie-Systeme GmbH</li><li>Essent Energie Gasspeicher</li><li>Kavernenbau Service Kuhnke</li></ul></div>
-   <div><h3>Industrie, Anlagen- und Tiefbau</h3><ul><li>A. Fichter GmbH Rohrleitungs-, Anlagen- und Tiefbau</li><li>Elpro GmbH</li><li>Bröker Tiefbau GmbH</li><li>BIS Industrieservice West GmbH</li><li>Josef Pötter GmbH</li><li>Vorwerk ASA GmbH Rohrleitungs- und Anlagenbau</li><li>Käfer Isoliertechnik GmbH &amp; Co. KG</li><li>PPS Winter Rohrbau</li><li>Anton Meyer GmbH &amp; Co. KG Hoch-, Tief- und Ingenieurbau</li><li>DSD Streicher Anlagenbau GmbH</li></ul></div>
-   <div><h3>Kirchengemeinden</h3><ul><li>Kath. Pfarrgemeinde St. Agatha Epe</li><li>Kath. Pfarrgemeinde St. Antonius Epe</li><li>Kath. Pfarrgemeinde St. Antonius Gronau</li><li>Kirchengemeinde St. Peter und Paul Nienborg</li></ul>
+   <div><h2 class="rh">Energie und Speicher</h2><ul><li>E.ON Ruhrgas AG</li><li>RWE Systems AG</li><li>Salzgewinnungsgesellschaft Westfalen mbH &amp; Co. KG</li><li>Untergrundspeicher- u. Geotechnologie-Systeme GmbH</li><li>Essent Energie Gasspeicher</li><li>Kavernenbau Service Kuhnke</li></ul></div>
+   <div><h2 class="rh">Industrie, Anlagen- und Tiefbau</h2><ul><li>A. Fichter GmbH Rohrleitungs-, Anlagen- und Tiefbau</li><li>Elpro GmbH</li><li>Bröker Tiefbau GmbH</li><li>BIS Industrieservice West GmbH</li><li>Josef Pötter GmbH</li><li>Vorwerk ASA GmbH Rohrleitungs- und Anlagenbau</li><li>Käfer Isoliertechnik GmbH &amp; Co. KG</li><li>PPS Winter Rohrbau</li><li>Anton Meyer GmbH &amp; Co. KG Hoch-, Tief- und Ingenieurbau</li><li>DSD Streicher Anlagenbau GmbH</li></ul></div>
+   <div><h2 class="rh">Kirchengemeinden</h2><ul><li>Kath. Pfarrgemeinde St. Agatha Epe</li><li>Kath. Pfarrgemeinde St. Antonius Epe</li><li>Kath. Pfarrgemeinde St. Antonius Gronau</li><li>Kirchengemeinde St. Peter und Paul Nienborg</li></ul>
     <div class="ph" data-img="1792257327607-8465471054b3" role="img" aria-label="Kircheninnenraum" style="min-height:220px;margin-top:30px;border-radius:2px"></div></div>
   </div>
  </div></section>
- <section class="sec paper"><div class="wrap"><div class="ask"><div><h3>Werden Sie unsere nächste Referenz</h3></div><div><a class="tel" href="tel:+49256597900">02565 97900</a><a class="btn" href="#kontakt">Anfrage schreiben</a></div></div></div></section>
+ <section class="sec paper"><div class="wrap"><div class="ask"><div><h3>Projekt anfragen</h3><p style="margin-top:10px">Telefon oder Formular, wir melden uns.</p></div><div><a class="tel" href="tel:+49256597900">02565 97900</a><a class="btn" href="#kontakt">Anfrage schreiben</a></div></div></div></section>
 </div>
 
 <!-- ================= UNTERNEHMEN ================= -->
 <div data-page="unternehmen" hidden>
  <section class="sec"><div class="wrap split">
-  <div><p class="crumbs" style="color:var(--mute)"><a href="#start" style="color:var(--navy)">Start</a> / Unternehmen</p><div class="year">1880</div><p class="kicker" style="margin-top:20px">So lange gibt es uns schon</p></div>
-  <div><h1 style="font-size:clamp(34px,4.4vw,56px)">Seit über 140 Jahren in Epe zu Hause</h1>
+  <div class="ph" data-img="1601061122640-75971c51392b" role="img" aria-label="Arbeiter beim Sandstrahlen" style="min-height:440px;border-radius:2px"></div>
+  <div><p class="crumbs" style="color:var(--mute)"><a href="#start" style="color:var(--navy)">Start</a> / Unternehmen</p><h1 style="font-size:clamp(34px,4.4vw,56px)">Wilkes Oberflächentechnik, seit 1880 in Epe</h1>
    <p class="lead2" style="margin-top:24px">Seit 1880 steht unser Unternehmen für Arbeiten in den Bereichen Korrosionsschutz, Bautenschutz, Industriereinigung, Gerüstbau, Installationsboden und allgemeine Malerarbeiten.</p>
-   <p style="margin-top:16px">Unsere Geschäftsräume befinden sich in der Gronauer Straße 89 in Gronau-Epe. Waren liefern Sie bitte an unser Lager in der Straße Zum Bahnhof 12.</p></div>
+   <p style="margin-top:16px">Unsere Geschäftsräume befinden sich in der Gronauer Straße 89 in Gronau-Epe. Die Warenanlieferung ist Zum Bahnhof 12.</p></div>
  </div></section>
  <section class="sec paper"><div class="wrap">
-  <span class="kicker">Worauf Sie sich verlassen</span>
-  <h2 style="margin-bottom:40px">Was unsere Kunden an uns schätzen</h2>
-  <div class="vals">
-   <div><h4>Beratung</h4><p>Gute und kompetente Beratung in allen Fragen, bevor die erste Arbeit beginnt.</p></div>
-   <div><h4>Schnelle Abwicklung</h4><p>Ihre Probleme und Wünsche werden zügig erledigt.</p></div>
-   <div><h4>Komplettlösungen</h4><p>Technische und personelle Qualifikation für alle Leistungen aus einer Hand.</p></div>
-   <div><h4>Flexibilität</h4><p>Auch kurzfristige Aufträge erledigen wir zuverlässig.</p></div>
-  </div>
+  <h2>Wie wir arbeiten</h2>
+  <p class="lead2" style="margin-top:20px;max-width:780px">Vor jedem Auftrag steht die Beratung: Untergrund, Verfahren, Ablauf. Danach wollen wir zügig fertig werden. Weil Gerüstbau, Reinigung und Beschichtung im selben Betrieb liegen, bieten wir Komplettlösungen an, und kurzfristige Aufträge sind bei uns kein Sonderfall.</p>
  </div></section>
  <section class="sec"><div class="wrap split">
   <div class="ph" data-img="1794316174850-4128ddff4fb8" role="img" aria-label="Maler auf einem Gerüst an einem Giebel" style="min-height:420px;border-radius:2px"></div>
-  <div><span class="kicker">Neu bei uns?</span><h2>Lassen Sie uns kennenlernen</h2><p style="margin-top:20px">Wenn Sie uns erst im Internet gefunden haben, freuen wir uns besonders, von Ihnen zu hören. Sagen Sie uns Ihre Wünsche und Fragen, wir beraten Sie ausführlich.</p><p style="margin-top:28px"><a class="btn dark" href="#kontakt">Kontakt aufnehmen</a></p></div>
+  <div><h2>Sie kennen uns noch nicht?</h2><p style="margin-top:20px">Wenn Sie uns erst im Internet gefunden haben, freuen wir uns besonders, von Ihnen zu hören. Sagen Sie uns Ihre Wünsche und Fragen, wir beraten Sie ausführlich.</p><p style="margin-top:28px"><a class="btn dark" href="#kontakt">Kontakt aufnehmen</a></p></div>
  </div></section>
 </div>
 
@@ -529,12 +520,12 @@ footer .bottom{border-top:1px solid #2a2f3b;margin-top:50px;padding-top:22px;dis
   <div>
    <h2 style="font-size:32px;margin-bottom:24px">Anfrage senden</h2>
    <form id="anfrage">
-    <label>Name<input name="name" required autocomplete="name"></label>
+    <label>Name<input name="name" required autocomplete="name"><span class="err">Bitte Ihren Namen angeben.</span></label>
     <label>Firma / Gemeinde<input name="firma" autocomplete="organization"></label>
     <label>Telefon<input name="tel" type="tel" autocomplete="tel"></label>
-    <label>E-Mail<input name="email" type="email" required autocomplete="email"></label>
+    <label>E-Mail<input name="email" type="email" required autocomplete="email"><span class="err">Bitte eine gültige E-Mail-Adresse angeben.</span></label>
     <label class="full">Leistung<select name="thema"><option>Korrosionsschutz</option><option>Malerarbeiten</option><option>Bautenschutz</option><option>Industriereinigung</option><option>Gerüstbau</option><option>Installationsboden</option><option>Sonstiges</option></select></label>
-    <label class="full">Ihr Anliegen<textarea name="text" required placeholder="Objekt, Ort, Fläche oder Umfang, gewünschter Zeitraum"></textarea></label>
+    <label class="full">Ihr Anliegen<textarea name="text" required placeholder="Objekt, Ort, Fläche oder Umfang, gewünschter Zeitraum"></textarea><span class="err">Bitte beschreiben Sie kurz Ihr Anliegen.</span></label>
     <p class="small full">Das Formular öffnet Ihr E-Mail-Programm mit einer fertigen Nachricht an info@wilkes-ot.de. Es werden keine Daten auf dieser Website gespeichert.</p>
     <div class="full"><button class="btn" type="submit">Anfrage absenden</button></div>
    </form>
@@ -579,14 +570,15 @@ footer .bottom{border-top:1px solid #2a2f3b;margin-top:50px;padding-top:22px;dis
 const IMG=window.IMGDATA||{};
 const src=id=>IMG[id]||('img/photo-'+id+'.jpg');
 const remote=id=>'https://images.unsplash.com/photo-'+id+'?w=1600&q=72&fm=jpg';
-document.querySelectorAll('[data-img]').forEach(el=>{
+function loadImgs(root){root.querySelectorAll('[data-img]:not([data-ok])').forEach(el=>{
+ el.dataset.ok=1;
  const id=el.dataset.img,u=src(id);
  if(u.startsWith('data:')){el.style.backgroundImage='url("'+u+'")';return}
  const t=new Image();
  t.onload=()=>{el.style.backgroundImage='url("'+u+'")'};
  t.onerror=()=>{el.style.backgroundImage='url("'+remote(id)+'")'};
  t.src=u;
-});
+})}
 
 const SVC=[
  ['korrosionsschutz','Korrosionsschutz','1757573711796-518f9de7fd47'],
@@ -596,9 +588,11 @@ const SVC=[
  ['geruestbau','Gerüstbau','1713593930871-e21d7f9ef4a1']
 ];
 document.querySelectorAll('[data-more]').forEach(box=>{
- box.innerHTML=SVC.filter(s=>s[0]!==box.dataset.more).map(s=>'<a href="#'+s[0]+'" class="ph" style="background-image:url(\''+src(s[2])+'\')"><span>'+s[1]+'</span></a>').join('');
+ box.innerHTML=SVC.filter(s=>s[0]!==box.dataset.more).map(s=>'<a href="#'+s[0]+'"><i class="ph" data-img="'+s[2]+'"></i><span>'+s[1]+'</span></a>').join('');
 });
 
+const DESC={start:'Korrosionsschutz, Malerarbeiten, Bautenschutz, Industriereinigung und Gerüstbau aus Gronau-Epe. Seit 1880.',korrosionsschutz:'Strahlen und Beschichten, Innenrohrbeschichtung und Umhüllungsarbeiten von Wilkes Oberflächentechnik, Gronau-Epe.',malerarbeiten:'Tapezieren, Lackierarbeiten, Fassadengestaltung und Kirchenrenovierung von Wilkes Oberflächentechnik, Gronau-Epe.',bautenschutz:'Bodenbeschichtung nach WHG, Brandschutzbeschichtung und Betonsanierung von Wilkes Oberflächentechnik, Gronau-Epe.',industriereinigung:'Grundreinigung, Brandsanierung, Maschinen- und Anlagenreinigung und Leckagenreinigung von Wilkes Oberflächentechnik, Gronau-Epe.',geruestbau:'Arbeitsgerüste von Wilkes Oberflächentechnik, Gronau-Epe.',referenzen:'Referenzliste von Wilkes Oberflächentechnik: Energieversorger, Anlagenbauer und Kirchengemeinden.',unternehmen:'Wilkes Oberflächentechnik, seit 1880 in Gronau-Epe.',kontakt:'Kontakt zu Wilkes Oberflächentechnik, Gronauer Straße 89, 48599 Gronau-Epe, Tel. 02565 97900.',impressum:'Impressum von Wilkes Oberflächentechnik, Gronau-Epe.'};
+const metaD=document.querySelector('meta[name=description]'),ogT=document.querySelector('meta[property="og:title"]'),ogD=document.querySelector('meta[property="og:description"]');
 const TITLE={start:'Gronau-Epe',korrosionsschutz:'Korrosionsschutz',malerarbeiten:'Malerarbeiten',bautenschutz:'Bautenschutz',industriereinigung:'Industriereinigung',geruestbau:'Gerüstbau',referenzen:'Referenzen',unternehmen:'Unternehmen',kontakt:'Kontakt',impressum:'Impressum'};
 const pages=[...document.querySelectorAll('[data-page]')];
 const menu=document.getElementById('menu'),burger=document.querySelector('.burger');
@@ -612,6 +606,8 @@ function show(){
   pages.forEach(p=>p.hidden=p.dataset.page!==h);
   menu.querySelectorAll('a[data-sec]').forEach(a=>a.dataset.sec===h?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
   document.title='Wilkes Oberflächentechnik · '+TITLE[h];
+  metaD.content=ogD.content=DESC[h];ogT.content=document.title;
+  loadImgs(pages.find(p=>p.dataset.page===h));
   cur=h;
  }
  menu.classList.remove('open');burger.setAttribute('aria-expanded','false');
@@ -629,7 +625,7 @@ document.getElementById('anfrage').addEventListener('submit',e=>{
  const ok=document.createElement('p');ok.className='okmsg';ok.textContent='Danke! Ihr E-Mail-Programm sollte sich jetzt öffnen. Falls nicht, schreiben Sie uns an info@wilkes-ot.de oder rufen Sie an: 02565 97900.';
  f.replaceWith(ok);
 });
-document.getElementById('credits').textContent='Designvorschlag. Inhalte von wilkes-ot.de. Fotos: Unsplash (Unsplash-Lizenz), u. a. Rezli, Jakub Żerdzicki, Ernys, Nik, Antje Winkler, Andrei Castanha, Bernd Dittrich, Hans Westbeek, Jan Huber.';
+document.getElementById('credits').textContent='Designvorschlag. Inhalte von wilkes-ot.de. Fotos: Unsplash (Unsplash-Lizenz), u. a. Rezli, Jakub Żerdzicki, Ernys, Nik, Antje Winkler, Andrei Castanha, Bernd Dittrich, Hans Westbeek, Jan Huber, Craftsman Concrete Floors, The Graphic Space, Shayne Carpenter, Andrew Itaga.';
 }
 </script>
 </body>
