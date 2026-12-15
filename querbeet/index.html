@@ -11,7 +11,7 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Querbeet · Wir gestalten Gärten">
 <meta property="og:description" content="Planen, pflanzen, pflastern, pflegen. Gartengestaltung aus Rhede, auch zum Mitmachen.">
-<meta property="og:image" content="img/pexels-30498806.jpg">
+<meta property="og:image" content="img/echt-garten-rhede-24.jpg">
 <meta property="og:locale" content="de_DE">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%233d6b35'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-weight='700' font-size='38' text-anchor='middle' fill='%23fbf8f1'%3Eq%3C/text%3E%3C/svg%3E">
 <style>
@@ -23,7 +23,7 @@
    LAYOUT  Großer Satz mit den vier Verben, dann vier Abschnitte, die je ein Verb ausführen */
 @font-face{font-family:Fraunces;src:url(fonts/fraunces-500-700.woff2) format("woff2");font-weight:500 700;font-display:swap}
 @font-face{font-family:"Public Sans";src:url(fonts/public-sans-400-700.woff2) format("woff2");font-weight:400 700;font-display:swap}
-:root{--ease:cubic-bezier(0.23,1,0.32,1);--paper:#fbf8f1;--paper2:#f1ecdf;--green:#3d6b35;--green2:#2f5528;--orange:#e07b24;--ink:#2a241d;--soft:#5d564c;--line:#ddd5c3}
+:root{--ease:cubic-bezier(0.23,1,0.32,1);--paper:#ffffff;--paper2:#f0f3ec;--green:#3d6b35;--green2:#2f5528;--orange:#e07b24;--ink:#2a241d;--soft:#5d564c;--line:#ddd5c3}
 *{box-sizing:border-box;min-width:0}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--paper);color:var(--ink);font:400 18px/1.62 "Public Sans",Arial,sans-serif;overflow-x:clip}
@@ -75,8 +75,6 @@ nav a[aria-current]{color:var(--green);box-shadow:inset 0 -3px 0 var(--orange)}
 .hero .grid{display:grid;grid-template-columns:7fr 5fr;gap:clamp(28px,5vw,64px);align-items:end}
 .verben{font:600 clamp(44px,6.4vw,92px)/1.02 Fraunces,serif;margin:0 0 22px;letter-spacing:-.015em}
 .verben span{display:block}
-.verben span:nth-child(odd){color:var(--green)}
-.verben span:last-child:after{content:".";color:var(--orange)}
 .hero img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:4px}
 .hero .row{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
 @media (max-width:860px){.hero .grid{grid-template-columns:1fr}.hero img{aspect-ratio:4/3;order:-1}}
@@ -105,7 +103,7 @@ nav a[aria-current]{color:var(--green);box-shadow:inset 0 -3px 0 var(--orange)}
 
 /* Leistungen */
 .verb{padding:clamp(48px,7vw,88px) 0;border-top:1px solid var(--line)}
-.verb h2 span{color:var(--orange)}
+.verb h2 span{display:none}
 
 /* Referenzen */
 .refs{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:0 clamp(24px,4vw,56px)}
@@ -174,6 +172,23 @@ footer nav.fnav a{padding:3px 0;font-weight:400;font-size:16px;box-shadow:none}
 footer .cols{grid-template-columns:1.6fr 1fr 1fr 1fr!important}
 @media (max-width:900px){footer .cols{grid-template-columns:1fr 1fr!important}}
 @media (max-width:520px){footer .cols{grid-template-columns:1fr!important}}
+
+/* echte Fotos */
+.wer{display:flex;align-items:center;gap:10px;margin:6px 0 18px}
+.wer img{width:56px;height:56px;border-radius:50%;object-fit:cover;object-position:50% 20%}
+.wer p{margin:0 0 0 6px;font-size:16px}
+.inhaber{display:flex;gap:16px;margin-top:18px}
+.inhaber figure{margin:0}
+.inhaber img{width:160px;height:auto}
+.inhaber figcaption{font-size:15px;margin-top:6px;color:var(--soft)}
+.refgal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:20px}
+.refgal figure{margin:0}
+.refgal img{width:100%;aspect-ratio:3/2;object-fit:cover;display:block}
+.refgal figcaption{font-size:15px;color:var(--soft);margin-top:6px}
+@media (max-width:760px){.refgal{grid-template-columns:1fr 1fr}}
+footer nav.fnav{display:block!important;position:static!important;background:none!important;border:0!important}
+footer nav.fnav ul{flex-direction:column!important;padding:0!important}
+footer nav.fnav a{border:0!important;padding:3px 0!important;font-size:16px!important}
 </style>
 </head>
 <body>
@@ -205,13 +220,13 @@ footer .cols{grid-template-columns:1.6fr 1fr 1fr 1fr!important}
    <div>
     <h1 class="verben"><span>planen,</span><span>pflanzen,</span><span>pflastern,</span><span>pflegen</span></h1>
     <p class="lead">Wir gestalten Privatgärten in Rhede und Umgebung, neu oder um. Mit Beratung bei Ihnen vor Ort, einem Entwurf mit genauem Angebot und eigener Ausführung.</p>
-    <p>Ihre Gärtnermeister und Gartenbautechniker Franz-Josef Kleinkes und Christian Wiesmann.</p>
+    <div class="wer"><img src="img/echt-franz-josef-kleinkes.jpg" width="216" height="300" alt=""><img src="img/echt-christian-wiesmann.jpg" width="216" height="300" alt=""><p>Ihre Gärtnermeister und Gartenbautechniker Franz-Josef Kleinkes und Christian Wiesmann.</p></div>
     <div class="row">
      <a class="btn" href="tel:+492872997430">02872 9974-30 anrufen</a>
      <a class="btn line" href="#referenzen">Gärten ansehen</a>
     </div>
    </div>
-   <img src="img/pexels-30498806.jpg" width="2000" height="1333" alt="Natursteintreppe mit roten Begonien in gemauerten Pflanzkästen" fetchpriority="high">
+   <img src="img/echt-garten-rhede-24.jpg" width="1280" height="960" alt="Hausgarten in Rhede mit Pflasterterrasse, Sitzgruppe und Staudenbeeten, angelegt von Querbeet" fetchpriority="high">
   </div>
  </div>
 
@@ -219,10 +234,10 @@ footer .cols{grid-template-columns:1.6fr 1fr 1fr 1fr!important}
   <div class="wrap">
    <h2>Was wir machen</h2>
    <div class="vier">
-    <a href="#leistungen"><img src="img/pexels-34861784.jpg" width="1200" height="1800" alt="Geschwungener Weg aus Steinplatten zwischen Hecken" loading="lazy"><h3>planen</h3><p>Gespräch bei Ihnen vor Ort, Entwurf, genaues Angebot in nachvollziehbaren Einzelschritten.</p></a>
-    <a href="#leistungen"><img src="img/pexels-7728921.jpg" width="1400" height="933" alt="Hände setzen junge Pflanzen in die Erde" loading="lazy"><h3>pflanzen</h3><p>Stauden, Gehölze und Hecken, passend zum Standort. Pflegeleicht oder üppig blühend, wie Sie möchten.</p></a>
-    <a href="#leistungen"><img src="img/pexels-33446093.jpg" width="1200" height="1800" alt="Geschwungene Natursteintreppe im Garten" loading="lazy"><h3>pflastern</h3><p>Wege, Treppen und Mauern aus Naturstein, Betonstein und Klinker.</p></a>
-    <a href="#leistungen"><img src="img/pexels-38936347.jpg" width="1400" height="934" alt="Hecke wird mit der Gartenschere geschnitten" loading="lazy"><h3>pflegen</h3><p>Einzelne Arbeiten wie der Gehölzschnitt oder die komplette Pflege Ihres Gartens.</p></a>
+    <a href="#leistungen"><img src="img/echt-planen.jpg" width="1280" height="796" alt="Rundes Lavendelbeet mit Kantenstein in einem Hausgarten in Rhede" loading="lazy"><h3>planen</h3><p>Gespräch bei Ihnen vor Ort, Entwurf, genaues Angebot in nachvollziehbaren Einzelschritten.</p></a>
+    <a href="#leistungen"><img src="img/echt-pflanzen.jpg" width="1280" height="853" alt="Staudenbeet mit Salbei am Schreinereimuseum Gescher" loading="lazy"><h3>pflanzen</h3><p>Stauden, Gehölze und Hecken, passend zum Standort. Pflegeleicht oder üppig blühend, wie Sie möchten.</p></a>
+    <a href="#leistungen"><img src="img/echt-pflastern.jpg" width="854" height="1280" alt="Geschwungener Klinkerweg durch den Rasen in Burlo" loading="lazy"><h3>pflastern</h3><p>Wege, Treppen und Mauern aus Naturstein, Betonstein und Klinker.</p></a>
+    <a href="#leistungen"><img src="img/echt-pflegen.jpg" width="1280" height="853" alt="Formgehölze und Natursteinmauer vor einem Wohnhaus in Bocholt" loading="lazy"><h3>pflegen</h3><p>Einzelne Arbeiten wie der Gehölzschnitt oder die komplette Pflege Ihres Gartens.</p></a>
    </div>
   </div>
  </div>
@@ -234,7 +249,7 @@ footer .cols{grid-template-columns:1.6fr 1fr 1fr 1fr!important}
     <p>Gartengestaltung zum Mitmachen: Unter fachlicher Anleitung helfen Sie bei Ihrem Garten selbst mit und sparen so Lohnkosten. Pflaster aufnehmen, Sträucher entfernen, Material in den Garten bringen. Vielleicht helfen Freunde oder Nachbarn mit.</p>
     <a class="btn line" style="color:#fff;box-shadow:inset 0 0 0 2px #fff" href="#mitmachen">So funktioniert es</a>
    </div>
-   <img class="ph" src="img/pexels-27176061.jpg" width="1400" height="933" alt="Hände in Gartenhandschuhen pflanzen in ein Beet" loading="lazy">
+   <img class="ph" src="img/echt-mitmachen.jpg" width="1280" height="853" alt="Sandgarten mit Holzpfählen und Feuerstelle in Raesfeld" loading="lazy">
   </div>
  </div>
 
@@ -245,7 +260,7 @@ footer .cols{grid-template-columns:1.6fr 1fr 1fr 1fr!important}
     <p>Ein Vor- und Hausgarten in Borken mit Stufen aus Ruhrsandstein, Felsen aus Trendelburger Sandstein und einem Zaun mit Tor aus Kastanienholz. Dazu viele Hausgärten in Rhede, Bocholt, Burlo, Raesfeld und Dorsten.</p>
     <a class="btn line" href="#referenzen">Alle Referenzen</a>
    </div>
-   <img class="ph" src="img/pexels-10831661.jpg" width="1200" height="1500" alt="Treppe aus Natursteinplatten zwischen Pflanzen und Blumen" loading="lazy">
+   <img class="ph" src="img/echt-borken-zaun.jpg" width="1280" height="853" alt="Vorgarten in Borken mit Zaun und Tor aus Kastanienholz" loading="lazy">
   </div>
  </div>
 </section>
@@ -265,7 +280,7 @@ footer .cols{grid-template-columns:1.6fr 1fr 1fr 1fr!important}
     <p>In einem ausführlichen Gespräch bei Ihnen vor Ort klären wir, welcher Gartenstil zu Ihnen und Ihrem Haus passt. Daraus entsteht ein Entwurf, der unsere Ideen zur Umsetzung zeigt.</p>
     <p>Zum Entwurf bekommen Sie ein genaues Angebot. Alle Bauabläufe sind in einzelne Leistungsschritte aufgeteilt, damit Sie nachvollziehen können, was was kostet.</p>
    </div>
-   <img class="ph" src="img/pexels-36866669.jpg" width="1200" height="1800" alt="Gartenweg aus Betonplatten mit Kieselrand am Holzzaun" loading="lazy">
+   <img class="ph" src="img/echt-l-planen.jpg" width="1280" height="960" alt="Haus- und Vorgarten in Bocholt mit Pflasterfläche und Beeten" loading="lazy">
   </div>
  </div>
  <div class="verb">
@@ -275,7 +290,7 @@ footer .cols{grid-template-columns:1.6fr 1fr 1fr 1fr!important}
     <p>Pflanzen beleben den Garten und verändern ihn mit den Jahreszeiten. Stauden, Gehölze und Heckenpflanzen wählen wir passend zum Standort und in Pflanzengemeinschaften, die zusammenpassen.</p>
     <p>Ihre Wünsche fließen ein, zum Beispiel besonders pflegeleicht oder mit auffälliger Blüte. Erst eine gut geplante Bepflanzung verbindet Wege, Mauern und Rasen zu einem Garten.</p>
    </div>
-   <img class="ph" src="img/pexels-27176056.jpg" width="1400" height="933" alt="Junge Pflanze wird in ein Beet gesetzt" loading="lazy">
+   <img class="ph" src="img/echt-l-pflanzen.jpg" width="1280" height="960" alt="Blühende Stauden und Taglilien im Vorgarten in Rhede" loading="lazy">
   </div>
  </div>
  <div class="verb">
@@ -285,7 +300,7 @@ footer .cols{grid-template-columns:1.6fr 1fr 1fr 1fr!important}
     <p>Steine geben dem Garten Form. Wir verarbeiten ausgesuchte Natursteine, hochwertige Betonsteine und Klinker zu Wegen, Treppen und Mauern.</p>
     <p>Welches Material es wird, entscheiden wir gemeinsam mit Ihnen bei der Planung: nach Aussehen, Gebrauch und Budget.</p>
    </div>
-   <img class="ph" src="img/pexels-37305278.jpg" width="1200" height="1689" alt="Trittsteine aus Naturstein in einer Wiese" loading="lazy">
+   <img class="ph" src="img/echt-l-pflastern.jpg" width="1280" height="853" alt="Klinker im Fischgrätverband mit eingelegtem Feld aus Natursteinpflaster" loading="lazy">
   </div>
  </div>
  <div class="verb">
@@ -296,7 +311,7 @@ footer .cols{grid-template-columns:1.6fr 1fr 1fr 1fr!important}
     <p>Nach einem gemeinsamen Rundgang durch Ihren Garten bekommen Sie ein Pflegeangebot. Die Arbeit machen unsere ausgebildeten Fachkräfte.</p>
     <a class="btn" href="#kontakt">Termin vereinbaren</a>
    </div>
-   <img class="ph" src="img/pexels-38936347.jpg" width="1400" height="934" alt="Hecke wird mit der Gartenschere geschnitten" loading="lazy">
+   <img class="ph" src="img/echt-l-pflegen.jpg" width="853" height="1280" alt="Formgehölz in einem Hochbeet aus Naturstein" loading="lazy">
   </div>
  </div>
 </section>
@@ -310,7 +325,7 @@ footer .cols{grid-template-columns:1.6fr 1fr 1fr 1fr!important}
     <p class="lead">Gartengestaltung zum Mitmachen. Sie helfen unter fachlicher Anleitung mit und sparen dadurch Geld.</p>
     <p>Eigenleistung lohnt sich vor allem bei den Arbeiten, die sonst viel Lohn kosten. Dabei lernen Sie nebenbei Tricks und Kniffe und merken, wie viel Spaß es macht, den eigenen Garten zu gestalten.</p>
    </div>
-   <img class="ph" src="img/pexels-27176061.jpg" width="1400" height="933" alt="Hände in Gartenhandschuhen pflanzen in ein Beet" loading="lazy">
+   <img class="ph" src="img/echt-mitmachen.jpg" width="1280" height="853" alt="Sandgarten mit Holzpfählen und Feuerstelle in Raesfeld" loading="lazy">
   </div>
  </div>
  <div class="sec mit">
@@ -345,14 +360,36 @@ footer .cols{grid-template-columns:1.6fr 1fr 1fr 1fr!important}
     <li><b>Hausgarten in Rhede</b><div class="tags"><span><i>Flächen:</i> Klinker</span><span><i>Mauern:</i> Ruhrsandstein</span><span><i>Stufen:</i> Sandstein</span></div></li>
     <li><b>Terrasse in Rhede</b><div class="tags"><span><i>Fläche:</i> Keramikplatten</span></div></li>
    </ul>
-  </div>
- </div>
- <div class="sec alt">
-  <div class="wrap">
-   <h2>Außerdem</h2>
-   <ul class="orte">
-    <li>Hausgärten in Rhede</li><li>Hausgärten in Bocholt</li><li>Haus- und Vorgarten in Bocholt</li><li>Hausgärten in Burlo</li><li>Hausgarten in Raesfeld</li><li>Hausgarten in Dorsten</li><li>Schreinereimuseum in Gescher</li><li>Ausstellungen zum Maien- und Klumpensonntag in Rhede</li>
-   </ul>
+   <h2 style="margin-top:clamp(48px,6vw,80px)">27 Gärten in Bildern</h2>
+   <div class="refgal">
+    <figure><img src="img/ref/01-vorgartenanlage-in-rhede.jpg" alt="Vorgarten in Rhede, angelegt von Querbeet" loading="lazy"><figcaption>Vorgarten in Rhede</figcaption></figure>
+    <figure><img src="img/ref/02-hausgartenanlage-in-rhede.jpg" alt="Hausgarten in Rhede, angelegt von Querbeet" loading="lazy"><figcaption>Hausgarten in Rhede</figcaption></figure>
+    <figure><img src="img/ref/03-hausgartenanlage-in-bocholt.jpg" alt="Hausgarten in Bocholt, angelegt von Querbeet" loading="lazy"><figcaption>Hausgarten in Bocholt</figcaption></figure>
+    <figure><img src="img/ref/04-hausgartenanlage-in-rhede.jpg" alt="Hausgarten in Rhede, angelegt von Querbeet" loading="lazy"><figcaption>Hausgarten in Rhede</figcaption></figure>
+    <figure><img src="img/ref/05-vor-und-hausgartenanlage-in-borken.jpg" alt="Vor- und Hausgarten in Borken, angelegt von Querbeet" loading="lazy"><figcaption>Vor- und Hausgarten in Borken</figcaption></figure>
+    <figure><img src="img/ref/06-hausgartenanlage-in-rhede.jpg" alt="Hausgarten in Rhede, angelegt von Querbeet" loading="lazy"><figcaption>Hausgarten in Rhede</figcaption></figure>
+    <figure><img src="img/ref/07-vorgartenanlage-in-rhede.jpg" alt="Vorgarten in Rhede, angelegt von Querbeet" loading="lazy"><figcaption>Vorgarten in Rhede</figcaption></figure>
+    <figure><img src="img/ref/08-terrassenanlage-in-rhede.jpg" alt="Terrasse in Rhede, angelegt von Querbeet" loading="lazy"><figcaption>Terrasse in Rhede</figcaption></figure>
+    <figure><img src="img/ref/09-hausgartenanlage-in-rhede.jpg" alt="Hausgarten in Rhede, angelegt von Querbeet" loading="lazy"><figcaption>Hausgarten in Rhede</figcaption></figure>
+    <figure><img src="img/ref/10-hausgartenanlage-in-rhede.jpg" alt="Hausgarten in Rhede, angelegt von Querbeet" loading="lazy"><figcaption>Hausgarten in Rhede</figcaption></figure>
+    <figure><img src="img/ref/11-hausgartenanlage-in-rhede.jpg" alt="Hausgarten in Rhede, angelegt von Querbeet" loading="lazy"><figcaption>Hausgarten in Rhede</figcaption></figure>
+    <figure><img src="img/ref/12-hausgartenanlage-in-burlo.jpg" alt="Hausgarten in Burlo, angelegt von Querbeet" loading="lazy"><figcaption>Hausgarten in Burlo</figcaption></figure>
+    <figure><img src="img/ref/13-hausgartenanlage-in-raesfeld.jpg" alt="Hausgarten in Raesfeld, angelegt von Querbeet" loading="lazy"><figcaption>Hausgarten in Raesfeld</figcaption></figure>
+    <figure><img src="img/ref/14-hausgartenanlage-in-rhede.jpg" alt="Hausgarten in Rhede, angelegt von Querbeet" loading="lazy"><figcaption>Hausgarten in Rhede</figcaption></figure>
+    <figure><img src="img/ref/15-hausgartenanlage-in-bocholt.jpg" alt="Hausgarten in Bocholt, angelegt von Querbeet" loading="lazy"><figcaption>Hausgarten in Bocholt</figcaption></figure>
+    <figure><img src="img/ref/16-hausgartenanlage-in-rhede.jpg" alt="Hausgarten in Rhede, angelegt von Querbeet" loading="lazy"><figcaption>Hausgarten in Rhede</figcaption></figure>
+    <figure><img src="img/ref/17-hausgartenanlage-in-dorsten.jpg" alt="Hausgarten in Dorsten, angelegt von Querbeet" loading="lazy"><figcaption>Hausgarten in Dorsten</figcaption></figure>
+    <figure><img src="img/ref/18-hausgartenanlage-in-rhede.jpg" alt="Hausgarten in Rhede, angelegt von Querbeet" loading="lazy"><figcaption>Hausgarten in Rhede</figcaption></figure>
+    <figure><img src="img/ref/19-hausgartenanlage-in-rhede.jpg" alt="Hausgarten in Rhede, angelegt von Querbeet" loading="lazy"><figcaption>Hausgarten in Rhede</figcaption></figure>
+    <figure><img src="img/ref/20-hausgartenanlage-in-bocholt.jpg" alt="Hausgarten in Bocholt, angelegt von Querbeet" loading="lazy"><figcaption>Hausgarten in Bocholt</figcaption></figure>
+    <figure><img src="img/ref/21-hausgartenanlage-in-rhede.jpg" alt="Hausgarten in Rhede, angelegt von Querbeet" loading="lazy"><figcaption>Hausgarten in Rhede</figcaption></figure>
+    <figure><img src="img/ref/22-haus-und-vorgartenanlage-in-bocholt.jpg" alt="Haus- und Vorgarten in Bocholt, angelegt von Querbeet" loading="lazy"><figcaption>Haus- und Vorgarten in Bocholt</figcaption></figure>
+    <figure><img src="img/ref/23-schreinereimuseum-in-gescher.jpg" alt="Schreinereimuseum in Gescher, angelegt von Querbeet" loading="lazy"><figcaption>Schreinereimuseum in Gescher</figcaption></figure>
+    <figure><img src="img/ref/24-hausgartenanlage-in-rhede.jpg" alt="Hausgarten in Rhede, angelegt von Querbeet" loading="lazy"><figcaption>Hausgarten in Rhede</figcaption></figure>
+    <figure><img src="img/ref/25-hausgartenanlage-in-burlo.jpg" alt="Hausgarten in Burlo, angelegt von Querbeet" loading="lazy"><figcaption>Hausgarten in Burlo</figcaption></figure>
+    <figure><img src="img/ref/26-vorgartenanlage-in-rhede.jpg" alt="Vorgarten in Rhede, angelegt von Querbeet" loading="lazy"><figcaption>Vorgarten in Rhede</figcaption></figure>
+    <figure><img src="img/ref/27-ausstellungen-maien-und-klumpensonntag-in-rhede.jpg" alt="Ausstellungen Maien- und Klumpensonntag in Rhede, angelegt von Querbeet" loading="lazy"><figcaption>Ausstellungen Maien- und Klumpensonntag in Rhede</figcaption></figure>
+   </div>
   </div>
  </div>
 </section>
@@ -364,9 +401,10 @@ footer .cols{grid-template-columns:1.6fr 1fr 1fr 1fr!important}
    <div class="txt">
     <h1 style="margin-bottom:14px">Über uns</h1>
     <p class="lead">Querbeet, das sind Franz-Josef Kleinkes und Christian Wiesmann, Gärtnermeister und Gartenbautechniker, mit ihrem Team in Rhede-Vardingholt.</p>
+    <div class="inhaber"><figure><img src="img/echt-franz-josef-kleinkes.jpg" width="216" height="300" alt="Franz-Josef Kleinkes"><figcaption>Franz-Josef Kleinkes</figcaption></figure><figure><img src="img/echt-christian-wiesmann.jpg" width="216" height="300" alt="Christian Wiesmann"><figcaption>Christian Wiesmann</figcaption></figure></div>
     <p>Unser Schwerpunkt sind Privatgärten: Neugestaltung und Umgestaltung, von der ersten Idee bis zur Pflege. Rufen Sie uns einfach an, wir beraten Sie gern.</p>
    </div>
-   <img class="ph" src="img/pexels-38810751.jpg" width="1400" height="1050" alt="Hauswand aus Naturstein mit Blumenkübel und Stauden" loading="lazy">
+   <img class="ph" src="img/echt-ausstellung.jpg" width="1280" height="960" alt="Querbeet-Ausstellungsgarten mit Firmenschild zum Maiensonntag in Rhede" loading="lazy">
   </div>
  </div>
  <div class="sec alt">
@@ -427,7 +465,7 @@ footer .cols{grid-template-columns:1.6fr 1fr 1fr 1fr!important}
    <h3 id="datenschutz">Datenschutz</h3>
    <p>Diese Website setzt keine Cookies, verwendet kein Tracking und lädt keine Inhalte von fremden Servern. Schriften und Bilder liegen auf diesem Server. Wenn Sie uns per E-Mail schreiben, verwenden wir Ihre Angaben nur, um Ihre Anfrage zu beantworten. [Datenschutzerklärung der bisherigen Seite anpassen und hier einsetzen.]</p>
    <h3>Bildnachweis</h3>
-   <p>Fotos: Pexels (Pexels-Lizenz). Symbolbilder, keine Gärten von Querbeet.</p>
+   <p>Alle Gartenfotos und die Fotos der Inhaber: Querbeet Kleinkes &amp; Wiesmann GbR (von der bisherigen Website).</p>
   </div>
  </div>
 </section>

@@ -23,10 +23,10 @@
    LAYOUT  Großes Gartenfoto, darunter das Gartenjahr als vier Spalten mit Strich, Leistungen als ruhige Zeilen */
 @font-face{font-family:Gelasio;src:url(fonts/gelasio-500-700.woff2) format("woff2");font-weight:500 700;font-display:swap}
 @font-face{font-family:Figtree;src:url(fonts/figtree-400-700.woff2) format("woff2");font-weight:400 700;font-display:swap}
-:root{--ease:cubic-bezier(0.23,1,0.32,1);--green:#1f3d2b;--green2:#16301f;--moss:#6b7f3a;--sand:#efe9dc;--ink:#1d211c;--soft:#545a50;--line:#d8d0bd}
+:root{--ease:cubic-bezier(0.23,1,0.32,1);--green:#1f3d2b;--green2:#16301f;--moss:#6b7f3a;--sand:#eef1ea;--ink:#1d211c;--soft:#545a50;--line:#d8d0bd}
 *{box-sizing:border-box;min-width:0}
 html{-webkit-text-size-adjust:100%}
-body{margin:0;background:#fbf9f4;color:var(--ink);font:400 18px/1.62 Figtree,Arial,sans-serif;overflow-x:clip}
+body{margin:0;background:#fff;color:var(--ink);font:400 18px/1.62 Figtree,Arial,sans-serif;overflow-x:clip}
 ::selection{background:var(--green);color:#fff}
 a{color:inherit;text-underline-offset:3px}
 a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid var(--moss);outline-offset:3px}
@@ -164,6 +164,28 @@ footer nav.fnav a{padding:3px 0;font-weight:400;font-size:16px;box-shadow:none}
 footer .cols{grid-template-columns:1.6fr 1fr 1fr 1fr!important}
 @media (max-width:900px){footer .cols{grid-template-columns:1fr 1fr!important}}
 @media (max-width:520px){footer .cols{grid-template-columns:1fr!important}}
+
+/* echte Projektfotos */
+.pj-head{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(20px,4vw,64px);align-items:end;margin-bottom:clamp(24px,3vw,40px)}
+.pj-head h2,.pj-head p{margin:0}
+@media (max-width:860px){.pj-head{grid-template-columns:1fr}}
+.pj{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,1.6vw,20px)}
+.pj figure{margin:0}
+.pj img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+.pj figcaption{font-size:16px;color:var(--soft);margin-top:8px}
+.pj .big{grid-column:span 2;grid-row:span 2}
+.pj .big img{aspect-ratio:auto;height:calc(100% - 34px)}
+.pj.three{margin-top:24px}
+@media (max-width:760px){.pj{grid-template-columns:1fr 1fr}.pj .big{grid-column:1/-1;grid-row:auto}.pj .big img{aspect-ratio:4/3;height:auto}}
+.team{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,64px);margin-top:8px}
+.team h3{font-size:24px;margin-bottom:10px}
+.team ul{list-style:none;margin:0;padding:0}
+.team li{padding:12px 0;border-bottom:1px solid var(--line)}
+.team li b{display:block}
+@media (max-width:760px){.team{grid-template-columns:1fr}}
+footer nav.fnav{display:block!important;position:static!important;background:none!important;border:0!important}
+footer nav.fnav ul{flex-direction:column!important;padding:0!important}
+footer nav.fnav a{border:0!important;padding:3px 0!important;font-size:16px!important}
 </style>
 </head>
 <body>
@@ -218,7 +240,7 @@ footer .cols{grid-template-columns:1.6fr 1fr 1fr 1fr!important}
 
  <div class="sec sand">
   <div class="wrap split">
-   <img class="ph" src="img/pexels-37785078.jpg" width="1400" height="1050" alt="Sitzplatz aus Natursteinplatten unter Bäumen mit zwei Steinbänken" loading="lazy">
+   <img class="ph" src="img/echt-terrasse.jpg" width="1024" height="768" alt="Terrasse aus Natursteinplatten mit Holztisch und Rattanstühlen in einem Privatgarten" loading="lazy">
    <div class="txt">
     <h2>Erst reden, dann planen</h2>
     <p>Am Anfang steht ein Gespräch bei Ihnen im Garten. Danach entsteht ein Plan, der zu Ihrem Grundstück und Ihrem Budget passt. Für größere Planungen arbeiten wir mit Freiraum Architektur Georg Ubbenhorst zusammen.</p>
@@ -228,6 +250,22 @@ footer .cols{grid-template-columns:1.6fr 1fr 1fr 1fr!important}
  </div>
 
  <div class="sec">
+  <div class="wrap">
+   <div class="pj-head">
+    <h2>Aus unseren Projekten</h2>
+    <p>Vom Hausgarten bis zur Außenanlage für Stadt und Firmen. Alle Fotos zeigen Arbeiten von uns.</p>
+   </div>
+   <div class="pj">
+    <figure class="big"><img src="img/echt-hang-wasser.jpg" width="1024" height="768" alt="Garten am Hang mit Natursteinen, Gabionen und Wasserbecken" loading="lazy"><figcaption>Garten am Hang mit Steinen, Stauden und Wasser</figcaption></figure>
+    <figure><img src="img/echt-kraeuterspirale.jpg" width="1024" height="768" alt="Kräuterspirale aus Sandstein vor einem Wohnhaus" loading="lazy"><figcaption>Kräuterspirale aus Sandstein</figcaption></figure>
+    <figure><img src="img/echt-stufen.jpg" width="1024" height="768" alt="Stufenanlage aus dunklen Natursteinblöcken" loading="lazy"><figcaption>Stufenanlage</figcaption></figure>
+    <figure><img src="img/echt-zaun.jpg" width="1024" height="768" alt="Mitarbeiter montiert einen Sichtschutzzaun aus Douglasie" loading="lazy"><figcaption>Sichtschutzzaun aus Douglasie</figcaption></figure>
+    <figure><img src="img/echt-kindergarten.jpg" width="1024" height="768" alt="Außenanlage eines Kindergartens mit Rasen und Spielgeräten" loading="lazy"><figcaption>Kindergartenanlage in Ahaus</figcaption></figure>
+    <figure><img src="img/echt-textilmuseum.jpg" width="1024" height="768" alt="Pflasterung vor dem Backsteingebäude des Textilmuseums" loading="lazy"><figcaption>Pflasterung am Textilmuseum Bocholt</figcaption></figure>
+   </div>
+  </div>
+ </div>
+ <div class="sec">
   <div class="wrap split rev">
    <div class="txt">
     <h2>Rund 23 Leute, ein Hof in Ahaus</h2>
@@ -235,7 +273,7 @@ footer .cols{grid-template-columns:1.6fr 1fr 1fr 1fr!important}
     <ul class="facts"><li>Verband GaLaBau NRW</li><li>Anerkannter Ausbildungsbetrieb</li><li>GARDENA Competence Partner</li></ul>
     <p style="margin-top:20px"><a class="btn line" href="#betrieb">Über den Betrieb</a></p>
    </div>
-   <img class="ph" src="img/pexels-16239805.jpg" width="1400" height="933" alt="Gärtner verlegt Pflastersteine auf einer Fläche" loading="lazy">
+   <img class="ph" src="img/echt-hof.jpg" width="1024" height="768" alt="Firmenschild Garten- und Landschaftsbau Klaus Verweyen vor den Hallen am Nackenstroetken" loading="lazy">
   </div>
  </div>
 </section>
@@ -281,7 +319,7 @@ footer .cols{grid-template-columns:1.6fr 1fr 1fr 1fr!important}
      <li><b>Pflasterung</b><p>Pflasterarbeiten am Textilmuseum Bocholt</p></li>
     </ul>
    </div>
-   <img class="ph" src="img/pexels-14846286.jpg" width="1400" height="933" alt="Minibagger auf einer Baustelle an einem Gebäude" loading="lazy">
+   <img class="ph" src="img/echt-parkplatz.jpg" width="1024" height="768" alt="Bau eines Parkplatzes mit Radlader und Lkw" loading="lazy">
   </div>
  </div>
  <div class="sec sand">
@@ -291,7 +329,7 @@ footer .cols{grid-template-columns:1.6fr 1fr 1fr 1fr!important}
     <p>Rasen, Hecken, Beete und Gehölze. Regelmäßig oder einmalig, für Privatgärten und Firmengelände.</p>
     <a class="btn line" href="#kontakt">Pflege anfragen</a>
    </div>
-   <img class="ph" src="img/pexels-24595769.jpg" width="1400" height="933" alt="Mann schneidet eine Hecke mit der Heckenschere" loading="lazy">
+   <img class="ph" src="img/echt-baumpflege.jpg" width="1024" height="768" alt="Baumpflege mit der Hubarbeitsbühne an einem großen Baum" loading="lazy">
   </div>
  </div>
  <div class="sec grun">
@@ -315,7 +353,7 @@ footer .cols{grid-template-columns:1.6fr 1fr 1fr 1fr!important}
     <p class="lead">Garten- und Landschaftsbau Klaus Verweyen, Nackenstroetken 24 in Ahaus.</p>
     <p>Rund 23 Mitarbeiter, ein Betriebsgelände von 6.250 m². Wir sind Mitglied im Verband Garten-, Landschafts- und Sportplatzbau NRW und anerkannter Ausbildungsbetrieb.</p>
    </div>
-   <img class="ph" src="img/pexels-37093541.jpg" width="1400" height="933" alt="Roter Minibagger auf einer Wiese" loading="lazy">
+   <img class="ph" src="img/echt-hof.jpg" width="1024" height="768" alt="Firmenschild und Hallen am Nackenstroetken in Ahaus" loading="lazy">
   </div>
  </div>
  <div class="sec sand">
@@ -326,6 +364,43 @@ footer .cols{grid-template-columns:1.6fr 1fr 1fr 1fr!important}
     <li><b>1996</b><span>Umzug auf das heutige Gelände am Nackenstroetken.</span></li>
     <li><b>Heute</b><span>Rund 23 Mitarbeiter, jedes Jahr neue Auszubildende.</span></li>
    </ol>
+  </div>
+ </div>
+ <div class="sec">
+  <div class="wrap">
+   <h2>Wer Ihr Ansprechpartner ist</h2>
+   <div class="team">
+    <div><h3>Im Büro</h3>
+     <ul>
+      <li><b>Klaus Verweyen</b>Inhaber, Meister im Garten- und Landschaftsbau. Beratung, Planung, Projektbetreuung, Ausbildung</li>
+      <li><b>Tobias Ruhkamp</b>Technischer Angestellter</li>
+      <li><b>Annette Nienkemper und Anja Vortkamp</b>Kaufmännische Angestellte, Ihre Ansprechpartnerinnen am Telefon</li>
+     </ul>
+    </div>
+    <div><h3>Auf der Baustelle</h3>
+     <p>Jede Baustelle leitet ein Vorarbeiter, der während der Bauphase Ihr Ansprechpartner ist. Zum Team gehören unter anderem Vorarbeiter Paul Büttelbrock, Straßenbaumeister Günter Cossmann und Gärtnermeister Jan Volkery, dazu Gärtner, Werker, ein Schlosser in der eigenen Werkstatt und unsere Auszubildenden.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="sec sand">
+  <div class="wrap">
+   <h2>Fahrzeuge und Maschinen</h2>
+   <p>Für jede Arbeit das passende Gerät, vom Minibagger bis zum Abrollkipper. Auf dem Hof gibt es Schüttboxen, Lagerflächen für Baustoffe, Flächen mit Gehölzen und Stauden und eine eigene Werkstatt.</p>
+   <div class="pj three">
+    <figure><img src="img/echt-lkw.jpg" width="700" height="525" alt="Lkw mit Abrollcontainer und Verweyen-Logo" loading="lazy"><figcaption>Abrollkipper</figcaption></figure>
+    <figure><img src="img/echt-minibagger.jpg" width="1024" height="768" alt="Roter Minibagger auf dem Betriebshof" loading="lazy"><figcaption>Minibagger</figcaption></figure>
+    <figure><img src="img/echt-transporter.jpg" width="1024" height="1024" alt="Transporter mit Verweyen-Logo" loading="lazy"><figcaption>Transporter</figcaption></figure>
+   </div>
+  </div>
+ </div>
+ <div class="sec">
+  <div class="wrap split">
+   <img class="ph" src="img/echt-trikots.jpg" width="1280" height="720" alt="Handballmannschaft in neuen Trikots vor einem Verweyen-Lkw" loading="lazy">
+   <div class="txt">
+    <h2>Auch außerhalb der Gärten</h2>
+    <p>Neue Trikots für die A-Jugend des TV Vreden zum Aufstieg in die Verbandsliga und eine Trikotspende für Kinder in einem Dorf in Tansania. Und jedes Jahr freuen wir uns mit unseren Auszubildenden über die bestandene Prüfung.</p>
+   </div>
   </div>
  </div>
 </section>
@@ -344,7 +419,7 @@ footer .cols{grid-template-columns:1.6fr 1fr 1fr 1fr!important}
     </ul>
     <p style="margin-top:22px">Bewerbung am liebsten per E-Mail an <a href="mailto:info@verweyen-gartenbau.de">info@verweyen-gartenbau.de</a> oder einfach anrufen: <a href="tel:+4925611839">02561 1839</a>.</p>
    </div>
-   <img class="ph" src="img/pexels-16239805.jpg" width="1400" height="933" alt="Gärtner verlegt Pflastersteine" loading="lazy">
+   <img class="ph" src="img/echt-zaun.jpg" width="1024" height="768" alt="Mitarbeiter montiert einen Sichtschutzzaun aus Douglasie" loading="lazy">
   </div>
  </div>
 </section>
@@ -393,7 +468,7 @@ footer .cols{grid-template-columns:1.6fr 1fr 1fr 1fr!important}
    <h3 id="datenschutz">Datenschutz</h3>
    <p>Diese Website setzt keine Cookies, verwendet kein Tracking und lädt keine Inhalte von fremden Servern. Schriften und Bilder liegen auf diesem Server. Wenn Sie uns per E-Mail schreiben, verwenden wir Ihre Angaben nur, um Ihre Anfrage zu beantworten. [Vollständige Datenschutzerklärung wird vor Veröffentlichung ergänzt.]</p>
    <h3>Bildnachweis</h3>
-   <p>Fotos: Pexels (Pexels-Lizenz). Symbolbilder, keine Projekte der Firma Verweyen.</p>
+   <p>Projekt-, Fahrzeug- und Betriebsfotos: Garten- und Landschaftsbau Klaus Verweyen (von der bisherigen Website). Weitere Fotos: Pexels (Pexels-Lizenz), Symbolbilder.</p>
   </div>
  </div>
 </section>

@@ -13,8 +13,8 @@
 <meta property="og:description" content="Pizza, Pasta, Salate und Wraps. Restaurant, Abholung und Lieferung in Weseke und Borken.">
 <meta property="og:image" content="img/pizza-oben.jpg">
 <meta property="og:locale" content="de_DE">
-<meta name="theme-color" content="#d3291b">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23d3291b'/%3E%3Ctext x='34' y='50' font-family='Arial Narrow,Arial,sans-serif' font-style='italic' font-weight='900' font-size='50' text-anchor='middle' fill='%23fff'%3EV%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#d6214b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23d6214b'/%3E%3Ctext x='34' y='50' font-family='Arial Narrow,Arial,sans-serif' font-style='italic' font-weight='900' font-size='50' text-anchor='middle' fill='%23fff'%3EV%3C/text%3E%3C/svg%3E">
 <link rel="preload" href="fonts/sofia-sans-extra-condensed.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 /* IDEE    Der Pizzakarton und die Telefonnummer am Kühlschrank. Weißer Grund, roter Druck,
@@ -26,7 +26,7 @@
            Die drei Pizzagrößen sind maßstabsgetreu (20, 26, 50 cm). */
 @font-face{font-family:"Sofia XC";src:url(fonts/sofia-sans-extra-condensed.woff2) format("woff2");font-weight:800;font-style:italic;font-display:swap}
 @font-face{font-family:"Sofia Sans";src:url(fonts/sofia-sans.woff2) format("woff2");font-weight:400 800;font-style:normal;font-display:swap}
-:root{--red:#d3291b;--red-dk:#ad1f13;--blue:#1b2a5e;--blue-dk:#121d45;--cheese:#f6c445;--flour:#f1f2f4;--ink:#1b2a5e;--soft:#4f5a7a;--rule:#d6d9e2;--ease:cubic-bezier(.2,.8,.2,1)}
+:root{--red:#d6214b;--red-dk:#b0173c;--blue:#1b2a5e;--blue-dk:#121d45;--cheese:#f6c445;--flour:#f1f2f4;--ink:#1b2a5e;--soft:#4f5a7a;--rule:#d6d9e2;--ease:cubic-bezier(.2,.8,.2,1)}
 *{box-sizing:border-box;min-width:0}
 html{-webkit-text-size-adjust:100%;scroll-padding-top:84px}
 body{margin:0;background:#fff;color:var(--ink);font:400 19px/1.55 "Sofia Sans",Arial,sans-serif;font-variant-numeric:tabular-nums;overflow-x:clip}
@@ -53,6 +53,7 @@ p{margin:0 0 14px;max-width:62ch}
 /* Kopf */
 .top{position:sticky;top:0;z-index:20;background:#fff;border-bottom:2px solid var(--red)}
 .top .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:72px}
+.logo-img img{height:50px;width:auto}
 .logo{text-decoration:none;color:var(--red);font:800 italic 44px/1 "Sofia XC","Arial Narrow",sans-serif;padding-right:.1em}
 nav ul{display:flex;gap:4px;list-style:none;margin:0;padding:0}
 nav a{display:block;padding:12px 14px;text-decoration:none;font:700 18px/1 "Sofia Sans",sans-serif}
@@ -84,6 +85,7 @@ nav a[aria-current]{color:var(--red)}
 .tel small{display:block;font:700 17px/1.2 "Sofia Sans",sans-serif;color:var(--soft)}
 .tel b{display:block;font:800 italic clamp(46px,5.2vw,68px)/1 "Sofia XC","Arial Narrow",sans-serif;color:var(--blue)}
 @media (hover:hover) and (pointer:fine){.tel a:hover b{color:var(--red)}}
+.is-open{color:#16794a;font-weight:700}.is-open::before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:#1f9d55;margin-right:7px;vertical-align:1px}
 .online{font-size:17px;color:var(--soft);margin-top:14px}
 .online a{font-weight:700;color:var(--blue)}
 @media (max-width:860px){
@@ -100,7 +102,7 @@ nav a[aria-current]{color:var(--red)}
 
 /* Größen maßstabsgetreu */
 .sizes{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,80px);align-items:end}
-.plates{display:flex;align-items:flex-end;gap:clamp(12px,2.4vw,32px);--d:min(38vw,440px);border-bottom:2px solid var(--blue);padding-bottom:18px}
+.plates{display:flex;align-items:flex-end;gap:clamp(12px,2.4vw,32px);--d:min(25vw,300px);border-bottom:2px solid var(--blue);padding-bottom:18px}
 .plates figure{margin:0;flex:none;width:calc(var(--d) * var(--s));display:flex;flex-direction:column;align-items:center;gap:12px}
 .plates img{border-radius:50%;width:calc(var(--d) * var(--s));aspect-ratio:1;object-fit:cover}
 .plates figcaption{text-align:center;font-size:16px;line-height:1.3;color:var(--soft)}
@@ -178,13 +180,39 @@ footer .fine{border-top:1px solid #34437a;margin-top:34px;padding-top:18px;font-
 .legal{max-width:820px}
 .legal h3{margin:30px 0 8px;font-size:34px}
 .legal p{font-size:18px}
+/* Runde 3: echtes Material */
+.story{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(32px,5vw,80px);align-items:center}
+.story .pics{position:relative;padding-bottom:18%}
+.story .p1{width:88%;aspect-ratio:4/3;object-fit:cover}
+.story .p2{position:absolute;right:0;bottom:0;width:52%;aspect-ratio:4/3;object-fit:cover;border:8px solid #fff}
+.sign{font:800 italic 30px/1 "Sofia XC",sans-serif;color:var(--red);margin-top:22px}
+@media (max-width:860px){.story{grid-template-columns:1fr}}
+.dark{background:var(--blue);color:#e4e8f3}
+.dark h2{color:#fff}
+.dark a{color:#fff;font-weight:700}
+.dark-head{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,4vw,64px);align-items:end;margin-bottom:clamp(28px,4vw,48px)}
+.dark-head h2{margin:0}
+.dark-head p{margin:0}
+@media (max-width:860px){.dark-head{grid-template-columns:1fr}}
+.dishes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(10px,1.6vw,20px)}
+.dishes figure{margin:0}
+.dishes img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.dishes figcaption{font:800 italic 28px/1.05 "Sofia XC",sans-serif;color:#fff;margin-top:12px}
+.dishes figure:nth-child(even){margin-top:clamp(0px,4vw,56px)}
+@media (max-width:860px){.dishes{grid-template-columns:1fr 1fr}.dishes figure:nth-child(even){margin-top:0}}
+.dark-note{font-size:16px;color:#aab3cf;margin-top:28px}
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:clamp(10px,1.6vw,20px)}
+.gallery img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.gallery img:last-child{grid-column:1/-1;aspect-ratio:21/9}
+.banner{width:100%;height:auto;aspect-ratio:5/1;object-fit:cover}
+@media (max-width:760px){.banner{aspect-ratio:3/1}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
 <body>
 <header class="top">
  <div class="wrap">
-  <a class="logo" href="#start" aria-label="Pizzeria Verona, zur Startseite">Verona</a>
+  <a class="logo logo-img" href="#start"><img src="img/logo-verona.jpg" width="600" height="191" alt="Pizzeria Verona, zur Startseite"></a>
   <nav id="menu" aria-label="Hauptmenü">
    <ul>
     <li><a href="#karte" data-sec="karte">Speisekarte</a></li>
@@ -207,8 +235,8 @@ footer .fine{border-top:1px solid #34437a;margin-top:34px;padding-top:18px;font-
     <h1 class="wordmark">Verona</h1>
     <p class="lead">Pizzeria in Weseke und Borken. Seit über 30 Jahren am Schlückersring, dazu das zweite Haus an der Burloer Straße.</p>
     <div class="tel">
-     <a href="tel:+4928623724"><small>Weseke, Di bis So ab dem Abend</small><b>02862 3724</b></a>
-     <a href="tel:+4928616899929"><small>Borken, Di bis Fr auch mittags</small><b>02861 6899929</b></a>
+     <a href="tel:+4928623724"><small>Weseke<span data-status="weseke">, Di bis So ab dem Abend</span></small><b>02862 3724</b></a>
+     <a href="tel:+4928616899929"><small>Borken<span data-status="borken">, Di bis Fr auch mittags</span></small><b>02861 6899929</b></a>
     </div>
     <p class="online">Lieber online? Bestellen in <a href="https://verona1.pizzeria-verona.de" rel="noopener noreferrer">Weseke</a> oder <a href="https://verona2.pizzeria-verona.de" rel="noopener noreferrer">Borken</a>. Montags ist Ruhetag.</p>
    </div>
@@ -222,6 +250,20 @@ footer .fine{border-top:1px solid #34437a;margin-top:34px;padding-top:18px;font-
   </div>
  </div>
 
+ <div class="sec">
+  <div class="wrap story">
+   <div class="pics">
+    <img class="p1" src="img/echt-gastraum-1.jpg" width="1600" height="1200" alt="Gastraum der Pizzeria Verona mit Holztischen und Backsteinwand" loading="lazy">
+    <img class="p2" src="img/echt-gastraum-tafel.jpg" width="1600" height="1200" alt="Gastraum mit Kreidetafel und Verona-Schriftzug an der Wand" loading="lazy">
+   </div>
+   <div>
+    <h2>Angefangen hat es mit einer Stehpizzeria</h2>
+    <p>Vor über 30 Jahren haben wir in Weseke eine kleine Stehpizzeria übernommen und sie seitdem Stück für Stück ausgebaut. Heute ist daraus ein gemütliches, inhabergeführtes Restaurant mit 42 Plätzen geworden. Im Sommer kommen 20 Plätze auf der Terrasse dazu.</p>
+    <p>Dazu gehören der Abhol- und Lieferservice und unser zweites Haus an der Burloer Straße in Borken. In der Küche treffen traditionelle italienische Gerichte auf saisonale Ideen, gekocht wird mit frischen Zutaten.</p>
+    <p class="sign">Marek Kaminski, Inhaber</p>
+   </div>
+  </div>
+ </div>
  <div class="sec">
   <div class="wrap sizes">
    <div>
@@ -254,17 +296,33 @@ footer .fine{border-top:1px solid #34437a;margin-top:34px;padding-top:18px;font-
     </ul>
     <div class="row"><a class="btn blue" href="#karte">Ganze Speisekarte</a></div>
    </div>
-   <img class="photo" src="img/teig.jpg" width="1100" height="1956" alt="Hände ziehen einen Pizzateig auseinander" loading="lazy">
+   <img class="photo" src="img/echt-pizza-speck.jpg" width="768" height="1024" alt="Pizza mit Speck und Kirschtomaten im Restaurant der Pizzeria Verona" loading="lazy">
   </div>
  </div>
 
+ <div class="sec dark">
+  <div class="wrap">
+   <div class="dark-head">
+    <h2>Im Restaurant gibt es mehr als Pizza</h2>
+    <p>Neben Pizza und Pasta steht im Restaurant eine wechselnde Karte mit saisonalen Gerichten. Weil sie wechselt und die Plätze begrenzt sind, reservieren Sie am besten vorher unter <a href="tel:+4928623724">02862 3724</a>.</p>
+   </div>
+   <div class="dishes">
+    <figure><img src="img/echt-carpaccio.jpg" width="1200" height="900" alt="Rindercarpaccio mit Parmesan und Rucola" loading="lazy"><figcaption>Rindercarpaccio</figcaption></figure>
+    <figure><img src="img/echt-bruschetta.jpg" width="1200" height="675" alt="Bruschetta mit Tomaten" loading="lazy"><figcaption>Bruschetta</figcaption></figure>
+    <figure><img src="img/echt-tagliatelle.jpg" width="1200" height="901" alt="Tagliatelle mit Tomaten und Parmesan, dazu ein Glas Rotwein" loading="lazy"><figcaption>Tagliatelle</figcaption></figure>
+    <figure><img src="img/echt-steak.jpg" width="1200" height="900" alt="Steak auf heißem Stein mit Pommes" loading="lazy"><figcaption>Steak vom heißen Stein</figcaption></figure>
+   </div>
+   <p class="dark-note">Fotos aus dem Restaurant. Was gerade auf der Karte steht, erfahren Sie vor Ort oder am Telefon.</p>
+  </div>
+ </div>
  <div class="sec">
   <div class="wrap">
    <h2>Zwei Häuser</h2>
    <div class="haeuser">
     <div class="haus">
      <h3>Weseke</h3>
-     <address>Schlückersring 13, 46325 Borken-Weseke<br>Restaurant mit gut 40 Plätzen und Terrasse</address>
+     <address>Schlückersring 13, 46325 Borken-Weseke<br>Restaurant mit 42 Plätzen und Terrasse</address>
+     <p class="small"><span data-status-line="weseke"></span></p>
      <table class="zeiten">
       <tr><th>Montag</th><td>Ruhetag</td></tr>
       <tr><th>Di bis Sa</th><td>17 bis 22 Uhr</td></tr>
@@ -275,7 +333,8 @@ footer .fine{border-top:1px solid #34437a;margin-top:34px;padding-top:18px;font-
     </div>
     <div class="haus">
      <h3>Borken</h3>
-     <address>Burloer Straße 2, 46325 Borken<br>Dienstag bis Freitag auch mittags</address>
+     <address>Burloer Straße 2, 46325 Borken<br>Restaurant, Dienstag bis Freitag auch mittags</address>
+     <p class="small"><span data-status-line="borken"></span></p>
      <table class="zeiten">
       <tr><th>Montag</th><td>Ruhetag</td></tr>
       <tr><th>Di bis Fr</th><td>11.30 bis 14 Uhr, 17 bis 22 Uhr</td></tr>
@@ -289,7 +348,7 @@ footer .fine{border-top:1px solid #34437a;margin-top:34px;padding-top:18px;font-
   </div>
  </div>
 
- <img class="wide" src="img/restaurant.jpg" width="1200" height="1799" alt="Gedeckte Holztische in einem Restaurant" loading="lazy">
+ <img class="wide" src="img/echt-terrasse.jpg" width="2000" height="1008" alt="Terrasse der Pizzeria Verona mit Sonnenschirmen und Pflanzkübeln" loading="lazy">
 
  <div class="sec">
   <div class="wrap split">
@@ -299,7 +358,7 @@ footer .fine{border-top:1px solid #34437a;margin-top:34px;padding-top:18px;font-
     <p>Liefern lassen geht ab 25 € Bestellwert. Ab 35 € kostet die Anfahrt nichts.</p>
     <div class="row"><a class="btn ghost" href="#lieferung">Liefergebiete und Zeiten</a></div>
    </div>
-   <img class="ph" src="img/pizza-geschnitten.jpg" width="1400" height="1750" alt="Geschnittene Pizza Margherita auf einem Holzbrett" loading="lazy">
+   <img class="ph" src="img/echt-wrap.jpg" width="1200" height="900" alt="Wrap mit Schinken und Salat auf einem Teller" loading="lazy">
   </div>
  </div>
 </section>
@@ -383,7 +442,8 @@ footer .fine{border-top:1px solid #34437a;margin-top:34px;padding-top:18px;font-
   <div class="wrap split">
    <div>
     <h1>Verona in Weseke</h1>
-    <p class="lead">Das Stammhaus am Schlückersring. Restaurant mit gut 40 Plätzen und Terrasse, dazu Abholung und Lieferung.</p>
+    <p class="lead">Das Stammhaus am Schlückersring. 42 Plätze drinnen, 20 auf der Terrasse, dazu Abholung und Lieferung.</p>
+    <p class="small"><span data-status-line="weseke"></span></p>
     <p>Schlückersring 13<br>46325 Borken-Weseke</p>
     <div class="row">
      <a class="btn" href="tel:+4928623724">02862 3724 anrufen</a>
@@ -391,7 +451,17 @@ footer .fine{border-top:1px solid #34437a;margin-top:34px;padding-top:18px;font-
      <a class="btn ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Schl%C3%BCckersring+13%2C+46325+Borken" rel="noopener noreferrer" target="_blank">Route planen</a>
     </div>
    </div>
-   <img class="ph" src="img/tische.jpg" width="1400" height="933" alt="Gedeckte Tische mit weißen Tischdecken in einem Restaurant" loading="lazy">
+   <img class="ph" src="img/echt-gastraum-tafel.jpg" width="1600" height="1200" alt="Gastraum mit Kreidetafel und Verona-Schriftzug an der Wand" loading="lazy">
+  </div>
+ </div>
+ <div class="sec" style="padding-top:0">
+  <div class="wrap">
+   <div class="gallery">
+    <img src="img/echt-gastraum-1.jpg" width="1600" height="1200" alt="Gastraum mit Holztischen und Backsteinwand" loading="lazy">
+    <img src="img/echt-gastraum-2.jpg" width="1600" height="1200" alt="Gastraum mit Holzwand, Bildern und Weinregal" loading="lazy">
+    <img src="img/echt-terrasse.jpg" width="2000" height="1008" alt="Terrasse vor dem Restaurant" loading="lazy">
+   </div>
+   <p class="note">Die Restaurantkarte wechselt mit der Saison. Einen Tisch reservieren Sie telefonisch unter <a href="tel:+4928623724">02862 3724</a>.</p>
   </div>
  </div>
  <div class="sec flour">
@@ -424,7 +494,8 @@ footer .fine{border-top:1px solid #34437a;margin-top:34px;padding-top:18px;font-
   <div class="wrap split">
    <div>
     <h1>Verona in Borken</h1>
-    <p class="lead">Das zweite Haus an der Burloer Straße. Dienstag bis Freitag auch mittags geöffnet.</p>
+    <p class="lead">Das zweite Haus an der Burloer Straße, mit eigenem Restaurant. Dienstag bis Freitag auch mittags geöffnet.</p>
+    <p class="small"><span data-status-line="borken"></span></p>
     <p>Burloer Straße 2<br>46325 Borken</p>
     <div class="row">
      <a class="btn blue" href="tel:+4928616899929">02861 6899929 anrufen</a>
@@ -435,6 +506,7 @@ footer .fine{border-top:1px solid #34437a;margin-top:34px;padding-top:18px;font-
    <img class="ph" src="img/pizza-geschnitten.jpg" width="1400" height="1750" alt="Geschnittene Pizza Margherita auf einem Holzbrett" loading="lazy">
   </div>
  </div>
+ <img class="banner" src="img/echt-tafel-borken.jpg" width="2400" height="480" alt="Werbetafel der Pizzeria Verona Borken mit Pizza, Salat, Wraps, Pasta und Antipasti" loading="lazy">
  <div class="sec flour">
   <div class="wrap split" style="align-items:start">
    <div>
@@ -511,7 +583,7 @@ footer .fine{border-top:1px solid #34437a;margin-top:34px;padding-top:18px;font-
    <h3 id="datenschutz">Datenschutz</h3>
    <p>Diese Website setzt keine Cookies, verwendet kein Tracking und lädt keine Inhalte von fremden Servern. Schriften und Bilder liegen auf diesem Server. Für Online-Bestellungen gilt die Datenschutzerklärung des Bestellshops. [Vollständige Datenschutzerklärung wird vor Veröffentlichung ergänzt.]</p>
    <h3>Bildnachweis</h3>
-   <p>Fotos: Pexels (Pexels-Lizenz). Symbolbilder, keine Aufnahmen aus der Pizzeria Verona.</p>
+   <p>Fotos aus dem Restaurant und Logo: Pizzeria Verona. Pizza von oben, geschnittene Pizza: Pexels (Pexels-Lizenz), Symbolbilder.</p>
   </div>
  </div>
 </section>

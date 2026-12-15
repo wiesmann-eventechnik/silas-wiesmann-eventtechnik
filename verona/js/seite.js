@@ -45,6 +45,47 @@
     else window.scrollTo(0, 0);
   }
 
+  // Geöffnet oder geschlossen, nach deutscher Zeit. Feiertage sind nicht hinterlegt.
+  // Zeiten in Minuten ab Mitternacht, Index 0 = Sonntag.
+  var HOURS = {
+    weseke: [[[960, 1320]], [], [[1020, 1320]], [[1020, 1320]], [[1020, 1320]], [[1020, 1320]], [[1020, 1320]]],
+    borken: [[[960, 1320]], [], [[690, 840], [1020, 1320]], [[690, 840], [1020, 1320]], [[690, 840], [1020, 1320]], [[690, 840], [1020, 1320]], [[1020, 1320]]]
+  };
+  function fmt(m) {
+    var h = Math.floor(m / 60), mi = m % 60;
+    return h + (mi ? '.' + (mi < 10 ? '0' : '') + mi : '') + ' Uhr';
+  }
+  function berlinNow() {
+    try {
+      var parts = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Berlin', weekday: 'short', hour: '2-digit', minute: '2-digit', hour12: false }).formatToParts(new Date());
+      var get = function (t) { for (var i = 0; i < parts.length; i++) if (parts[i].type === t) return parts[i].value; return ''; };
+      var day = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'].indexOf(get('weekday'));
+      return { day: day, min: (parseInt(get('hour'), 10) % 24) * 60 + parseInt(get('minute'), 10) };
+    } catch (e) { return null; }
+  }
+  function status(house) {
+    var now = berlinNow();
+    if (!now || now.day < 0) return null;
+    var slots = HOURS[house][now.day];
+    if (!slots.length) return { open: false, text: 'heute Ruhetag' };
+    for (var i = 0; i < slots.length; i++) {
+      if (now.min >= slots[i][0] && now.min < slots[i][1]) return { open: true, text: 'jetzt geöffnet bis ' + fmt(slots[i][1]) };
+      if (now.min < slots[i][0]) return { open: false, text: 'öffnet heute um ' + fmt(slots[i][0]) };
+    }
+    return { open: false, text: 'heute geschlossen' };
+  }
+  ['weseke', 'borken'].forEach(function (house) {
+    var st = status(house);
+    if (!st) return;
+    document.querySelectorAll('[data-status="' + house + '"]').forEach(function (el) {
+      el.textContent = ', ' + st.text;
+    });
+    document.querySelectorAll('[data-status-line="' + house + '"]').forEach(function (el) {
+      el.textContent = st.text.charAt(0).toUpperCase() + st.text.slice(1) + '.';
+      el.classList.toggle('is-open', st.open);
+    });
+  });
+
   window.addEventListener('hashchange', show);
   show();
   burger.addEventListener('click', function () {
