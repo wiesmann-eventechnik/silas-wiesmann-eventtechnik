@@ -69,9 +69,9 @@ nav a[aria-current]{color:var(--red);text-decoration:underline;text-decoration-t
 }
 
 /* Start */
-.hero{display:grid;grid-template-columns:1fr 1fr;min-height:min(82vh,760px)}
-.hero .txt{padding:clamp(40px,6vw,80px) max(4vw,18px) clamp(40px,5vw,64px);display:flex;flex-direction:column;justify-content:center}
-.hero .txt>*{max-width:560px;margin-left:auto;margin-right:0;width:100%}
+.hero{display:grid;grid-template-columns:1.2fr 1fr;min-height:min(78vh,720px)}
+.hero .txt{padding:clamp(40px,6vw,80px) clamp(24px,4vw,56px) clamp(40px,5vw,64px) max(max(4vw,18px),calc((100vw - 1200px)/2 + max(4vw,18px)));display:flex;flex-direction:column;justify-content:center}
+.hero .txt>*{max-width:560px;width:100%}
 .hero h1{margin-bottom:18px}
 .hero img{width:100%;height:100%;object-fit:cover}
 @media (max-width:900px){.hero{grid-template-columns:1fr}.hero img{height:320px;order:-1}.hero .txt>*{margin:0}}
@@ -110,6 +110,7 @@ nav a[aria-current]{color:var(--red);text-decoration:underline;text-decoration-t
 @media (max-width:860px){.split{grid-template-columns:1fr}}
 .ph{width:100%;aspect-ratio:4/3;object-fit:cover}
 .tall{aspect-ratio:4/5}
+@media (max-width:860px){.tall{aspect-ratio:4/3}}
 .hinweis{background:var(--green);color:#f7f0e3;padding:clamp(28px,4vw,44px)}
 .hinweis h2{color:#fff}
 .hinweis p{color:#e5eadf}
@@ -144,9 +145,32 @@ footer .fine{border-top:1px solid #3d352c;margin-top:30px;padding-top:18px;font-
 .legal h3{margin-top:26px}
 .legal p{font-size:17px}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* Kontaktzeile, Abschlussband, Footer-Navigation (Runde 2) */
+.util{background:#231d17;color:#d8cfbf;font-size:14px;line-height:1.3}
+.util .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:38px}
+.util a{color:#fff;text-decoration:none}
+@media (hover:hover) and (pointer:fine){.util a:hover{text-decoration:underline}}
+.util span+span:before,.util a+span:before{content:"";display:inline-block;width:1px;height:12px;background:currentColor;opacity:.35;margin:0 12px;vertical-align:-1px}
+@media (max-width:980px){.util{display:none}}
+.cta{background:var(--red);color:#fff;padding:clamp(44px,6vw,72px) 0}
+.cta .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:20px 40px}
+.cta h2{color:#fff;margin:0 0 6px}
+.cta p{color:#f6dcd6;margin:0;max-width:56ch}
+.cta .acts{display:flex;flex-wrap:wrap;gap:10px}
+.cta .btn.m{background:#fff;color:var(--red)}
+.cta .btn.o{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.85)}
+@media (hover:hover) and (pointer:fine){.cta .btn.m:hover{filter:brightness(.94)}.cta .btn.o:hover{background:rgba(255,255,255,.12)}}
+body[data-p=kontakt] .cta{display:none}
+footer nav.fnav ul{display:block}
+footer nav.fnav a{padding:3px 0;font-weight:400;font-size:16px;box-shadow:none}
+footer .cols{grid-template-columns:1.6fr 1fr 1fr 1fr!important}
+@media (max-width:900px){footer .cols{grid-template-columns:1fr 1fr!important}}
+@media (max-width:520px){footer .cols{grid-template-columns:1fr!important}}
 </style>
 </head>
 <body>
+<div class="util"><div class="wrap"><div><span>Montag Ruhetag</span><span>Abholung: 5 % Rabatt</span></div><div><span>Weseke <a href="tel:+4928623724">02862 3724</a></span><span>Borken <a href="tel:+4928616899929">02861 6899929</a></span></div></div></div>
 <header class="top">
  <div class="wrap">
   <a class="logo" href="#start" aria-label="Pizzeria Verona, zur Startseite"><b>Verona</b><span>Pizzeria</span></a>
@@ -195,7 +219,7 @@ footer .fine{border-top:1px solid #3d352c;margin-top:30px;padding-top:18px;font-
  <div class="sec">
   <div class="wrap cols2">
    <div>
-    <h2>Was oft bestellt wird</h2>
+    <h2>Ein paar Klassiker</h2>
     <ul class="grossen" aria-label="Pizzagrößen">
      <li><i style="width:14px;height:14px"></i>Klein, ca. 20 cm</li>
      <li><i style="width:19px;height:19px"></i>Groß, ca. 26 cm</li>
@@ -452,11 +476,19 @@ footer .fine{border-top:1px solid #3d352c;margin-top:30px;padding-top:18px;font-
  </div>
 </section>
 </main>
+<section class="cta" aria-label="Kontakt aufnehmen">
+ <div class="wrap">
+  <div><h2>Hunger?</h2><p>Rufen Sie das Haus in Ihrer Nähe an oder bestellen Sie online. Ab 35 € liefern wir frei Haus.</p></div>
+  <div class="acts"><a class="btn m" href="tel:+4928623724">Weseke anrufen</a><a class="btn o" href="tel:+4928616899929">Borken anrufen</a></div>
+ </div>
+</section>
+
 
 <footer>
  <div class="wrap">
   <div class="cols">
    <div><h3>Pizzeria Verona</h3><p>Pizza, Pasta, Salate und Wraps. Montag Ruhetag.</p><p><a href="mailto:info@pizzeria-verona.de">info@pizzeria-verona.de</a></p></div>
+   <div><h3>Seiten</h3><nav class="fnav" aria-label="Fußzeile"><ul style="list-style:none;margin:0;padding:0"><li><a href="#start">Start</a></li><li><a href="#karte">Speisekarte</a></li><li><a href="#weseke">Weseke</a></li><li><a href="#borken">Borken</a></li><li><a href="#lieferung">Lieferung</a></li><li><a href="#impressum">Impressum</a></li></ul></nav></div>
    <div><h3>Weseke</h3><p>Schlückersring 13<br><a href="tel:+4928623724">02862 3724</a></p></div>
    <div><h3>Borken</h3><p>Burloer Straße 2<br><a href="tel:+4928616899929">02861 6899929</a></p></div>
   </div>
@@ -483,7 +515,7 @@ function show(){
  let h=location.hash.slice(1)||'start';const anchor=h==='datenschutz'?h:null;
  if(h==='datenschutz')h='impressum';
  if(!pages.some(p=>p.dataset.page===h))h='start';
- pages.forEach(p=>p.hidden=p.dataset.page!==h);
+ pages.forEach(p=>p.hidden=p.dataset.page!==h);document.body.dataset.p=h;
  menu.querySelectorAll('a[data-sec]').forEach(a=>a.dataset.sec===h?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
  document.title=NAME+' · '+TITLE[h];md.setAttribute('content',DESC[h]);
  menu.classList.remove('open');burger.setAttribute('aria-expanded','false');

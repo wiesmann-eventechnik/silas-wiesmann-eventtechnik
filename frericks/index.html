@@ -77,7 +77,7 @@ nav a[aria-current]{box-shadow:inset 0 -3px 0 var(--red)}
 /* Startbild mit Bauschild */
 .hero{position:relative;background:var(--ink)}
 .hero img{width:100%;height:min(78vh,760px);min-height:520px;object-fit:cover}
-.schild{position:absolute;left:max(4vw,18px);bottom:clamp(24px,5vw,56px);width:min(620px,calc(100% - 36px));background:#fff;border-top:10px solid var(--red);padding:clamp(22px,3vw,34px)}
+.schild{position:absolute;left:max(max(4vw,18px),calc((100% - 1240px)/2 + max(4vw,18px)));bottom:clamp(24px,5vw,56px);width:min(620px,calc(100% - 36px));background:#fff;border-top:10px solid var(--red);padding:clamp(22px,3vw,34px)}
 .schild h1{margin-bottom:14px}
 .schild dl{display:grid;grid-template-columns:auto 1fr;gap:8px 18px;margin:0 0 22px;font-size:17px}
 .schild dt{font:600 15px/1.5 "Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:.06em;color:var(--grey)}
@@ -93,8 +93,7 @@ nav a[aria-current]{box-shadow:inset 0 -3px 0 var(--red)}
 /* Gewerke */
 .gew{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,72px);align-items:start}
 .gew ol{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
-.gew ol li{display:grid;grid-template-columns:52px 1fr;gap:12px;padding:16px 0;border-bottom:1px solid var(--line)}
-.gew ol li b{font:700 20px/1.3 "Barlow Condensed",sans-serif;color:var(--red)}
+.gew ol li{padding:16px 0;border-bottom:1px solid var(--line)}
 .gew ol li span{font-weight:600}
 .gew ol li em{display:block;font-style:normal;color:var(--soft);font-weight:400}
 .ph{aspect-ratio:4/3;object-fit:cover;width:100%}
@@ -139,7 +138,7 @@ textarea{min-height:150px;resize:vertical}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 @media (max-width:560px){.two{grid-template-columns:1fr}}
 .err{color:var(--red);font-size:15px;margin-top:4px}
-.okmsg{padding:18px;background:var(--sand);border-left:6px solid var(--red)}
+.okmsg{padding:18px 20px;background:var(--sand);border:1px solid var(--red)}
 .note{font-size:15px;color:var(--soft)}
 
 /* Fuß */
@@ -158,9 +157,32 @@ footer .fine{border-top:1px solid #3a3a37;margin-top:30px;padding-top:18px;font-
 .legal h3{margin-top:26px}
 .legal p{font-size:17px}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+/* Kontaktzeile, Abschlussband, Footer-Navigation (Runde 2) */
+.util{background:#1b1b19;color:#d9d5cc;font-size:14px;line-height:1.3}
+.util .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:38px}
+.util a{color:#fff;text-decoration:none}
+@media (hover:hover) and (pointer:fine){.util a:hover{text-decoration:underline}}
+.util span+span:before,.util a+span:before{content:"";display:inline-block;width:1px;height:12px;background:currentColor;opacity:.35;margin:0 12px;vertical-align:-1px}
+@media (max-width:980px){.util{display:none}}
+.cta{background:var(--red);color:#fff;padding:clamp(44px,6vw,72px) 0}
+.cta .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:20px 40px}
+.cta h2{color:#fff;margin:0 0 6px}
+.cta p{color:#f6dcd9;margin:0;max-width:56ch}
+.cta .acts{display:flex;flex-wrap:wrap;gap:10px}
+.cta .btn.m{background:#fff;color:var(--red)}
+.cta .btn.o{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.85)}
+@media (hover:hover) and (pointer:fine){.cta .btn.m:hover{filter:brightness(.94)}.cta .btn.o:hover{background:rgba(255,255,255,.12)}}
+body[data-p=kontakt] .cta{display:none}
+footer nav.fnav ul{display:block}
+footer nav.fnav a{padding:3px 0;font-weight:400;font-size:16px;box-shadow:none}
+footer .cols{grid-template-columns:1.6fr 1fr 1fr 1fr!important}
+@media (max-width:900px){footer .cols{grid-template-columns:1fr 1fr!important}}
+@media (max-width:520px){footer .cols{grid-template-columns:1fr!important}}
 </style>
 </head>
 <body>
+<div class="util"><div class="wrap"><div><span>Boumannstraße 28, 46325 Borken</span><span>Rohbau seit 1956</span></div><div><a href="mailto:roling@frericks-bau.de">roling@frericks-bau.de</a><span><a href="tel:+4928612869">02861 2869</a></span></div></div></div>
 <header class="top">
  <div class="wrap">
   <a class="logo" href="#start" aria-label="Frericks Bauunternehmen, zur Startseite"><b>F</b><span>Frericks<small>Bauunternehmen GmbH · Borken</small></span></a>
@@ -208,11 +230,11 @@ footer .fine{border-top:1px solid #3a3a37;margin-top:30px;padding-top:18px;font-
     <ul class="facts"><li>Meisterbetrieb seit 1956</li><li>Familie Roling seit 1982 im Betrieb</li><li>Mitglied der Kreishandwerkerschaft Borken</li></ul>
    </div>
    <ol>
-    <li><b>01</b><span>Erdarbeiten<em>Baugrube, Fundamente, Verfüllen</em></span></li>
-    <li><b>02</b><span>Entwässerung<em>Grundleitungen und Anschlüsse</em></span></li>
-    <li><b>03</b><span>Mauerarbeiten<em>Kalksandstein, Ziegel, Verblender</em></span></li>
-    <li><b>04</b><span>Beton und Stahlbeton<em>Bodenplatten, Decken, Stützen, Wände</em></span></li>
-    <li><b>05</b><span>Umbau und Sanierung<em>Abbruch, Durchbrüche, Erweiterungen</em></span></li>
+    <li><span>Erdarbeiten<em>Baugrube, Fundamente, Verfüllen</em></span></li>
+    <li><span>Entwässerung<em>Grundleitungen und Anschlüsse</em></span></li>
+    <li><span>Mauerarbeiten<em>Kalksandstein, Ziegel, Verblender</em></span></li>
+    <li><span>Beton und Stahlbeton<em>Bodenplatten, Decken, Stützen, Wände</em></span></li>
+    <li><span>Umbau und Sanierung<em>Abbruch, Durchbrüche, Erweiterungen</em></span></li>
    </ol>
   </div>
  </div>
@@ -397,11 +419,19 @@ footer .fine{border-top:1px solid #3a3a37;margin-top:30px;padding-top:18px;font-
  </div>
 </section>
 </main>
+<section class="cta" aria-label="Kontakt aufnehmen">
+ <div class="wrap">
+  <div><h2>Bauvorhaben in Planung?</h2><p>Rufen Sie an oder schicken Sie uns Pläne und Leistungsverzeichnis. Wir melden uns mit einem Angebot.</p></div>
+  <div class="acts"><a class="btn m" href="tel:+4928612869">02861 2869 anrufen</a><a class="btn o" href="#kontakt">Anfrage schreiben</a></div>
+ </div>
+</section>
+
 
 <footer>
  <div class="wrap">
   <div class="cols">
    <div><h3>Frericks Bauunternehmen</h3><p>Rohbau, Umbau und Sanierung aus Borken. Seit 1956.</p></div>
+   <div><h3>Seiten</h3><nav class="fnav" aria-label="Fußzeile"><ul style="list-style:none;margin:0;padding:0"><li><a href="#start">Start</a></li><li><a href="#leistungen">Leistungen</a></li><li><a href="#referenzen">Referenzen</a></li><li><a href="#betrieb">Betrieb</a></li><li><a href="#kontakt">Kontakt</a></li><li><a href="#impressum">Impressum</a></li></ul></nav></div>
    <div><h3>Adresse</h3><p>Boumannstraße 28<br>46325 Borken</p></div>
    <div><h3>Telefon</h3><p><a href="tel:+4928612869">02861 2869</a><br><a href="mailto:roling@frericks-bau.de">roling@frericks-bau.de</a></p></div>
   </div>
@@ -431,7 +461,7 @@ function show(){
  let h=location.hash.slice(1)||'start';const anchor=h==='datenschutz'?h:null;
  if(h==='datenschutz')h='impressum';
  if(!pages.some(p=>p.dataset.page===h))h='start';
- pages.forEach(p=>p.hidden=p.dataset.page!==h);
+ pages.forEach(p=>p.hidden=p.dataset.page!==h);document.body.dataset.p=h;
  menu.querySelectorAll('a[data-sec]').forEach(a=>a.dataset.sec===h?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
  document.title=NAME+' · '+TITLE[h];md.setAttribute('content',DESC[h]);
  menu.classList.remove('open');burger.setAttribute('aria-expanded','false');

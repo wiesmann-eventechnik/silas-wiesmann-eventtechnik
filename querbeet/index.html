@@ -58,7 +58,7 @@ nav a[aria-current]{color:var(--green);box-shadow:inset 0 -3px 0 var(--orange)}
 .burger[aria-expanded=true] span:nth-child(2){opacity:0}
 .burger[aria-expanded=true] span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
 .tel-m{display:none}
-@media (max-width:980px){
+@media (max-width:1100px){
  .burger{display:block}
  .top .tel{display:none}
  nav{position:absolute;left:0;right:0;top:100%;background:var(--paper);border-bottom:1px solid var(--line);display:none}
@@ -82,7 +82,9 @@ nav a[aria-current]{color:var(--green);box-shadow:inset 0 -3px 0 var(--orange)}
 .vier{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(18px,3vw,36px)}
 @media (max-width:440px){.logo span{display:none}}
 .vier a{text-decoration:none;display:block}
-.vier img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:4px;margin-bottom:14px}
+.vier img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:4px;margin-bottom:14px;transition:transform 220ms var(--ease)}
+
+@media (hover:hover) and (pointer:fine){.vier a:hover img{transform:translateY(-2px)}}
 .vier h3{display:inline;background:linear-gradient(transparent 62%,rgba(224,123,36,.35) 0)}
 .vier p{margin-top:10px;font-size:17px;color:var(--soft)}
 @media (max-width:900px){.vier{grid-template-columns:1fr 1fr}}
@@ -131,7 +133,7 @@ textarea{min-height:150px;resize:vertical}
 .check{display:flex;gap:10px;align-items:flex-start;font-weight:400}
 .check input{width:22px;height:22px;flex:none;margin-top:2px}
 .err{color:#a8321c;font-size:15px;margin-top:4px}
-.okmsg{padding:18px;background:var(--paper2);border-left:6px solid var(--green)}
+.okmsg{padding:18px 20px;background:var(--paper2);border:1px solid var(--green)}
 .note{font-size:15px;color:var(--soft)}
 
 footer{background:var(--ink);color:#d6cfc2;padding:48px 0 30px;font-size:16px}
@@ -148,9 +150,32 @@ footer .fine{border-top:1px solid #443b30;margin-top:30px;padding-top:18px;font-
 .legal h3{margin-top:26px}
 .legal p{font-size:17px}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* Kontaktzeile, Abschlussband, Footer-Navigation (Runde 2) */
+.util{background:#2a241d;color:#d6cfc2;font-size:14px;line-height:1.3}
+.util .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:38px}
+.util a{color:#fff;text-decoration:none}
+@media (hover:hover) and (pointer:fine){.util a:hover{text-decoration:underline}}
+.util span+span:before,.util a+span:before{content:"";display:inline-block;width:1px;height:12px;background:currentColor;opacity:.35;margin:0 12px;vertical-align:-1px}
+@media (max-width:980px){.util{display:none}}
+.cta{background:var(--green);color:#fff;padding:clamp(44px,6vw,72px) 0}
+.cta .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:20px 40px}
+.cta h2{color:#fff;margin:0 0 6px}
+.cta p{color:#dbe4d4;margin:0;max-width:56ch}
+.cta .acts{display:flex;flex-wrap:wrap;gap:10px}
+.cta .btn.m{background:#fff;color:var(--green)}
+.cta .btn.o{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.85)}
+@media (hover:hover) and (pointer:fine){.cta .btn.m:hover{filter:brightness(.94)}.cta .btn.o:hover{background:rgba(255,255,255,.12)}}
+body[data-p=kontakt] .cta,body[data-p=mitmachen] .cta{display:none}
+footer nav.fnav ul{display:block}
+footer nav.fnav a{padding:3px 0;font-weight:400;font-size:16px;box-shadow:none}
+footer .cols{grid-template-columns:1.6fr 1fr 1fr 1fr!important}
+@media (max-width:900px){footer .cols{grid-template-columns:1fr 1fr!important}}
+@media (max-width:520px){footer .cols{grid-template-columns:1fr!important}}
 </style>
 </head>
 <body>
+<div class="util"><div class="wrap"><div><span>Lise-Meitner-Straße 10, 46414 Rhede</span><span>Gärtnermeister und Gartenbautechniker</span></div><div><a href="mailto:info@querbeetonline.de">info@querbeetonline.de</a><span><a href="tel:+492872997430">02872 9974-30</a></span></div></div></div>
 <header class="top">
  <div class="wrap">
   <a class="logo" href="#start" aria-label="Querbeet, zur Startseite"><b>querbeet</b><span>Kleinkes &amp; Wiesmann<br>Gartengestaltung, Rhede</span></a>
@@ -177,7 +202,7 @@ footer .fine{border-top:1px solid #443b30;margin-top:30px;padding-top:18px;font-
   <div class="wrap grid">
    <div>
     <h1 class="verben"><span>planen,</span><span>pflanzen,</span><span>pflastern,</span><span>pflegen</span></h1>
-    <p class="lead">Wir gestalten Privatgärten in Rhede und Umgebung, neu oder um. Mit individueller Beratung, einem durchdachten Plan und sauberer Handarbeit.</p>
+    <p class="lead">Wir gestalten Privatgärten in Rhede und Umgebung, neu oder um. Mit Beratung bei Ihnen vor Ort, einem Entwurf mit genauem Angebot und eigener Ausführung.</p>
     <p>Ihre Gärtnermeister und Gartenbautechniker Franz-Josef Kleinkes und Christian Wiesmann.</p>
     <div class="row">
      <a class="btn" href="tel:+492872997430">02872 9974-30 anrufen</a>
@@ -405,11 +430,19 @@ footer .fine{border-top:1px solid #443b30;margin-top:30px;padding-top:18px;font-
  </div>
 </section>
 </main>
+<section class="cta" aria-label="Kontakt aufnehmen">
+ <div class="wrap">
+  <div><h2>Ihr Garten soll anders werden?</h2><p>Rufen Sie uns an. Wir kommen vorbei, schauen uns den Garten an und machen einen Entwurf.</p></div>
+  <div class="acts"><a class="btn m" href="tel:+492872997430">02872 9974-30 anrufen</a><a class="btn o" href="#kontakt">Anfrage schreiben</a></div>
+ </div>
+</section>
+
 
 <footer>
  <div class="wrap">
   <div class="cols">
    <div><h3>querbeet</h3><p>Wir gestalten Gärten. Planen, pflanzen, pflastern, pflegen.</p></div>
+   <div><h3>Seiten</h3><nav class="fnav" aria-label="Fußzeile"><ul style="list-style:none;margin:0;padding:0"><li><a href="#start">Start</a></li><li><a href="#leistungen">Leistungen</a></li><li><a href="#mitmachen">Mitmachen</a></li><li><a href="#referenzen">Referenzen</a></li><li><a href="#ueber">Über uns</a></li><li><a href="#kontakt">Kontakt</a></li><li><a href="#impressum">Impressum</a></li></ul></nav></div>
    <div><h3>Adresse</h3><p>Lise-Meitner-Straße 10<br>46414 Rhede</p></div>
    <div><h3>Telefon</h3><p><a href="tel:+492872997430">02872 9974-30</a><br><a href="mailto:info@querbeetonline.de">info@querbeetonline.de</a></p></div>
   </div>
@@ -438,7 +471,7 @@ function show(){
  let h=location.hash.slice(1)||'start';const anchor=h==='datenschutz'?h:null;
  if(h==='datenschutz')h='impressum';
  if(!pages.some(p=>p.dataset.page===h))h='start';
- pages.forEach(p=>p.hidden=p.dataset.page!==h);
+ pages.forEach(p=>p.hidden=p.dataset.page!==h);document.body.dataset.p=h;
  menu.querySelectorAll('a[data-sec]').forEach(a=>a.dataset.sec===h?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
  document.title=NAME+' · '+TITLE[h];md.setAttribute('content',DESC[h]);
  menu.classList.remove('open');burger.setAttribute('aria-expanded','false');
