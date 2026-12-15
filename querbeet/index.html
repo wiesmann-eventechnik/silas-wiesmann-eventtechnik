@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Querbeet · Gartengestaltung aus Rhede</title>
+<meta name="description" content="Querbeet Kleinkes &amp; Wiesmann aus Rhede: Gärten planen, pflanzen, pflastern und pflegen. Neugestaltung und Umgestaltung von Privatgärten, auch zum Mitmachen. Tel. 02872 9974-30.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Querbeet · Wir gestalten Gärten">
+<meta property="og:description" content="Planen, pflanzen, pflastern, pflegen. Gartengestaltung aus Rhede, auch zum Mitmachen.">
+<meta property="og:image" content="img/pexels-30498806.jpg">
+<meta property="og:locale" content="de_DE">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%233d6b35'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-weight='700' font-size='38' text-anchor='middle' fill='%23fbf8f1'%3Eq%3C/text%3E%3C/svg%3E">
+<style>
+/* VOICE   Zwei Gärtnermeister aus Rhede: persönlich, praktisch, ein bisschen bodenständig-humorvoll
+   IDEA    Die vier Verben der Firma (planen, pflanzen, pflastern, pflegen) tragen die Seite. Referenzen als Materialliste mit Etiketten wie Pflanzschilder
+   PICTURE Natursteintreppen, Klinkerwege, Beete, Hände in Erde. Private Hausgärten, keine Parks
+   COLOUR  Papier #fbf8f1, Blattgrün #3d6b35, Ringelblume #e07b24 (sparsam), Erde #2a241d
+   TYPE    Fraunces (Überschriften) + Public Sans (Text), beide lokal
+   LAYOUT  Großer Satz mit den vier Verben, dann vier Abschnitte, die je ein Verb ausführen */
+@font-face{font-family:Fraunces;src:url(fonts/fraunces-500-700.woff2) format("woff2");font-weight:500 700;font-display:swap}
+@font-face{font-family:"Public Sans";src:url(fonts/public-sans-400-700.woff2) format("woff2");font-weight:400 700;font-display:swap}
+:root{--ease:cubic-bezier(0.23,1,0.32,1);--paper:#fbf8f1;--paper2:#f1ecdf;--green:#3d6b35;--green2:#2f5528;--orange:#e07b24;--ink:#2a241d;--soft:#5d564c;--line:#ddd5c3}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 18px/1.62 "Public Sans",Arial,sans-serif;overflow-x:clip}
+::selection{background:var(--green);color:#fff}
+a{color:inherit;text-underline-offset:3px}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(40px,5.2vw,72px)}
+h2{font-size:clamp(30px,3.4vw,46px);margin-bottom:16px}
+h3{font-size:24px;margin-bottom:8px}
+p{margin:0 0 14px;max-width:64ch}
+.wrap{max-width:1200px;margin:0 auto;padding:0 max(4vw,18px)}
+.sec{padding:clamp(56px,8vw,100px) 0}
+.alt{background:var(--paper2)}
+.lead{font-size:21px;color:var(--soft)}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:12px 22px;background:var(--green);color:#fff;text-decoration:none;font:600 17px/1 "Public Sans",sans-serif;border:0;border-radius:6px;cursor:pointer;transition:transform 140ms var(--ease),background-color 140ms var(--ease)}
+.btn:active{transform:scale(.97)}
+.btn.line{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+@media (hover:hover) and (pointer:fine){.btn:hover{background:var(--green2)}.btn.line:hover{background:var(--ink);color:#fff}}
+
+.top{position:sticky;top:0;z-index:20;background:var(--paper);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:74px}
+.logo{text-decoration:none;display:flex;align-items:center;gap:12px}
+.logo b{font:700 30px/1 Fraunces,serif;color:var(--green);letter-spacing:-.01em}
+.logo span{font-size:14px;line-height:1.25;color:var(--soft)}
+nav ul{display:flex;gap:2px;list-style:none;margin:0;padding:0}
+nav a{display:block;padding:12px 12px;text-decoration:none;font-weight:600;font-size:17px}
+nav a[aria-current]{color:var(--green);box-shadow:inset 0 -3px 0 var(--orange)}
+.tel{font-weight:700;text-decoration:none;white-space:nowrap}
+.burger{display:none;width:48px;height:48px;border:0;background:none;cursor:pointer;padding:12px}
+.burger span{display:block;height:2px;background:var(--ink);margin:6px 0;transition:transform 200ms var(--ease),opacity 200ms var(--ease)}
+.burger[aria-expanded=true] span:nth-child(1){transform:translateY(8px) rotate(45deg)}
+.burger[aria-expanded=true] span:nth-child(2){opacity:0}
+.burger[aria-expanded=true] span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
+.tel-m{display:none}
+@media (max-width:980px){
+ .burger{display:block}
+ .top .tel{display:none}
+ nav{position:absolute;left:0;right:0;top:100%;background:var(--paper);border-bottom:1px solid var(--line);display:none}
+ nav.open{display:block}
+ nav ul{flex-direction:column;padding:6px max(4vw,18px) 18px}
+ nav a{padding:15px 0;font-size:20px;border-bottom:1px solid var(--line)}
+ nav a[aria-current]{box-shadow:none}
+ .tel-m{display:block}
+}
+
+.hero{padding:clamp(40px,6vw,80px) 0 clamp(40px,6vw,72px)}
+.hero .grid{display:grid;grid-template-columns:7fr 5fr;gap:clamp(28px,5vw,64px);align-items:end}
+.verben{font:600 clamp(44px,6.4vw,92px)/1.02 Fraunces,serif;margin:0 0 22px;letter-spacing:-.015em}
+.verben span{display:block}
+.verben span:nth-child(odd){color:var(--green)}
+.verben span:last-child:after{content:".";color:var(--orange)}
+.hero img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:4px}
+.hero .row{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+@media (max-width:860px){.hero .grid{grid-template-columns:1fr}.hero img{aspect-ratio:4/3;order:-1}}
+
+.vier{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(18px,3vw,36px)}
+@media (max-width:440px){.logo span{display:none}}
+.vier a{text-decoration:none;display:block}
+.vier img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:4px;margin-bottom:14px}
+.vier h3{display:inline;background:linear-gradient(transparent 62%,rgba(224,123,36,.35) 0)}
+.vier p{margin-top:10px;font-size:17px;color:var(--soft)}
+@media (max-width:900px){.vier{grid-template-columns:1fr 1fr}}
+@media (max-width:480px){.vier{grid-template-columns:1fr}.vier img{aspect-ratio:4/3}}
+
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,72px);align-items:center}
+.split.rev .txt{order:2}
+@media (max-width:860px){.split{grid-template-columns:1fr}.split.rev .txt{order:0}}
+.ph{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:4px}
+.mit{background:var(--green);color:#eef2e8}
+.mit h2{color:#fff}
+.mit p{color:#dbe4d4}
+.mit ol{margin:18px 0 0;padding-left:22px}
+.mit li{margin-bottom:8px}
+.mit li::marker{color:#f3b27a;font-weight:700}
+
+/* Leistungen */
+.verb{padding:clamp(48px,7vw,88px) 0;border-top:1px solid var(--line)}
+.verb h2 span{color:var(--orange)}
+
+/* Referenzen */
+.refs{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:0 clamp(24px,4vw,56px)}
+.refs li{padding:18px 0;border-bottom:1px solid var(--line)}
+.refs b{display:block;font:600 22px/1.3 Fraunces,serif;margin-bottom:8px}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tags span{font-size:14px;line-height:1.2;padding:6px 10px 6px 14px;background:#fff;border:1px solid var(--line);border-radius:2px 14px 14px 2px;position:relative}
+.tags span:before{content:"";position:absolute;left:5px;top:50%;width:4px;height:4px;margin-top:-2px;border-radius:50%;background:var(--green)}
+.tags i{font-style:normal;color:var(--soft)}
+@media (max-width:760px){.refs{grid-template-columns:1fr}}
+.orte{columns:3 220px;margin:0;padding:0;list-style:none}
+.orte li{padding:4px 0;break-inside:avoid}
+.partner{list-style:none;margin:0;padding:0}
+.partner li{padding:14px 0;border-bottom:1px solid var(--line)}
+.partner b{display:block;font-weight:700}
+
+.kontakt{display:grid;grid-template-columns:5fr 6fr;gap:clamp(28px,5vw,72px)}
+@media (max-width:860px){.kontakt{grid-template-columns:1fr}}
+.adr{font-size:19px;line-height:1.7}
+.adr a{font-weight:700}
+form{display:grid;gap:14px}
+label{font-weight:600;font-size:16px;display:block;margin-bottom:4px}
+input,textarea,select{width:100%;font:inherit;font-size:17px;padding:12px 14px;border:2px solid var(--line);background:#fff;color:var(--ink);border-radius:6px}
+textarea{min-height:150px;resize:vertical}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media (max-width:560px){.two{grid-template-columns:1fr}}
+.check{display:flex;gap:10px;align-items:flex-start;font-weight:400}
+.check input{width:22px;height:22px;flex:none;margin-top:2px}
+.err{color:#a8321c;font-size:15px;margin-top:4px}
+.okmsg{padding:18px;background:var(--paper2);border-left:6px solid var(--green)}
+.note{font-size:15px;color:var(--soft)}
+
+footer{background:var(--ink);color:#d6cfc2;padding:48px 0 30px;font-size:16px}
+footer .cols{display:grid;grid-template-columns:2fr 1fr 1fr;gap:28px}
+footer h3{color:#fff;font-size:22px}
+footer a{color:#fff}
+footer .fine{border-top:1px solid #443b30;margin-top:30px;padding-top:18px;font-size:14px;color:#a69d8e}
+@media (max-width:760px){footer .cols{grid-template-columns:1fr}}
+.callbar{display:none}
+@media (max-width:700px){
+ .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--green);color:#fff;justify-content:center;align-items:center;min-height:56px;font-weight:700;font-size:18px;text-decoration:none}
+ body{padding-bottom:56px}
+}
+.legal h3{margin-top:26px}
+.legal p{font-size:17px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="top">
+ <div class="wrap">
+  <a class="logo" href="#start" aria-label="Querbeet, zur Startseite"><b>querbeet</b><span>Kleinkes &amp; Wiesmann<br>Gartengestaltung, Rhede</span></a>
+  <nav id="menu" aria-label="Hauptmenü">
+   <ul>
+    <li><a href="#start" data-sec="start">Start</a></li>
+    <li><a href="#leistungen" data-sec="leistungen">Leistungen</a></li>
+    <li><a href="#mitmachen" data-sec="mitmachen">Mitmachen</a></li>
+    <li><a href="#referenzen" data-sec="referenzen">Referenzen</a></li>
+    <li><a href="#ueber" data-sec="ueber">Über uns</a></li>
+    <li><a href="#kontakt" data-sec="kontakt">Kontakt</a></li>
+    <li class="tel-m"><a href="tel:+492872997430">Anrufen: 02872 9974-30</a></li>
+   </ul>
+  </nav>
+  <a class="tel" href="tel:+492872997430">02872 9974-30</a>
+  <button class="burger" aria-label="Menü" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+ </div>
+</header>
+
+<main>
+<!-- START -->
+<section data-page="start">
+ <div class="hero">
+  <div class="wrap grid">
+   <div>
+    <h1 class="verben"><span>planen,</span><span>pflanzen,</span><span>pflastern,</span><span>pflegen</span></h1>
+    <p class="lead">Wir gestalten Privatgärten in Rhede und Umgebung, neu oder um. Mit individueller Beratung, einem durchdachten Plan und sauberer Handarbeit.</p>
+    <p>Ihre Gärtnermeister und Gartenbautechniker Franz-Josef Kleinkes und Christian Wiesmann.</p>
+    <div class="row">
+     <a class="btn" href="tel:+492872997430">02872 9974-30 anrufen</a>
+     <a class="btn line" href="#referenzen">Gärten ansehen</a>
+    </div>
+   </div>
+   <img src="img/pexels-30498806.jpg" width="2000" height="1333" alt="Natursteintreppe mit roten Begonien in gemauerten Pflanzkästen" fetchpriority="high">
+  </div>
+ </div>
+
+ <div class="sec alt">
+  <div class="wrap">
+   <h2>Was wir machen</h2>
+   <div class="vier">
+    <a href="#leistungen"><img src="img/pexels-34861784.jpg" width="1200" height="1800" alt="Geschwungener Weg aus Steinplatten zwischen Hecken" loading="lazy"><h3>planen</h3><p>Gespräch bei Ihnen vor Ort, Entwurf, genaues Angebot in nachvollziehbaren Einzelschritten.</p></a>
+    <a href="#leistungen"><img src="img/pexels-7728921.jpg" width="1400" height="933" alt="Hände setzen junge Pflanzen in die Erde" loading="lazy"><h3>pflanzen</h3><p>Stauden, Gehölze und Hecken, passend zum Standort. Pflegeleicht oder üppig blühend, wie Sie möchten.</p></a>
+    <a href="#leistungen"><img src="img/pexels-33446093.jpg" width="1200" height="1800" alt="Geschwungene Natursteintreppe im Garten" loading="lazy"><h3>pflastern</h3><p>Wege, Treppen und Mauern aus Naturstein, Betonstein und Klinker.</p></a>
+    <a href="#leistungen"><img src="img/pexels-38936347.jpg" width="1400" height="934" alt="Hecke wird mit der Gartenschere geschnitten" loading="lazy"><h3>pflegen</h3><p>Einzelne Arbeiten wie der Gehölzschnitt oder die komplette Pflege Ihres Gartens.</p></a>
+   </div>
+  </div>
+ </div>
+
+ <div class="sec mit">
+  <div class="wrap split">
+   <div class="txt">
+    <h2>Wir planen, Sie sparen aktiv</h2>
+    <p>Gartengestaltung zum Mitmachen: Unter fachlicher Anleitung helfen Sie bei Ihrem Garten selbst mit und sparen so Lohnkosten. Pflaster aufnehmen, Sträucher entfernen, Material in den Garten bringen. Vielleicht helfen Freunde oder Nachbarn mit.</p>
+    <a class="btn line" style="color:#fff;box-shadow:inset 0 0 0 2px #fff" href="#mitmachen">So funktioniert es</a>
+   </div>
+   <img class="ph" src="img/pexels-27176061.jpg" width="1400" height="933" alt="Hände in Gartenhandschuhen pflanzen in ein Beet" loading="lazy">
+  </div>
+ </div>
+
+ <div class="sec">
+  <div class="wrap split rev">
+   <div class="txt">
+    <h2>Zum Beispiel</h2>
+    <p>Ein Vor- und Hausgarten in Borken mit Stufen aus Ruhrsandstein, Felsen aus Trendelburger Sandstein und einem Zaun mit Tor aus Kastanienholz. Dazu viele Hausgärten in Rhede, Bocholt, Burlo, Raesfeld und Dorsten.</p>
+    <a class="btn line" href="#referenzen">Alle Referenzen</a>
+   </div>
+   <img class="ph" src="img/pexels-10831661.jpg" width="1200" height="1500" alt="Treppe aus Natursteinplatten zwischen Pflanzen und Blumen" loading="lazy">
+  </div>
+ </div>
+</section>
+
+<!-- LEISTUNGEN -->
+<section data-page="leistungen" hidden>
+ <div class="sec" style="padding-bottom:30px">
+  <div class="wrap">
+   <h1 style="margin-bottom:14px">Leistungen</h1>
+   <p class="lead">Als Fachbetrieb für Garten- und Landschaftsbau gestalten wir Privatgärten neu oder um. Vier Schritte, die Sie einzeln oder zusammen bei uns bekommen.</p>
+  </div>
+ </div>
+ <div class="verb">
+  <div class="wrap split">
+   <div class="txt">
+    <h2>planen<span>.</span></h2>
+    <p>In einem ausführlichen Gespräch bei Ihnen vor Ort klären wir, welcher Gartenstil zu Ihnen und Ihrem Haus passt. Daraus entsteht ein Entwurf, der unsere Ideen zur Umsetzung zeigt.</p>
+    <p>Zum Entwurf bekommen Sie ein genaues Angebot. Alle Bauabläufe sind in einzelne Leistungsschritte aufgeteilt, damit Sie nachvollziehen können, was was kostet.</p>
+   </div>
+   <img class="ph" src="img/pexels-36866669.jpg" width="1200" height="1800" alt="Gartenweg aus Betonplatten mit Kieselrand am Holzzaun" loading="lazy">
+  </div>
+ </div>
+ <div class="verb">
+  <div class="wrap split rev">
+   <div class="txt">
+    <h2>pflanzen<span>.</span></h2>
+    <p>Pflanzen beleben den Garten und verändern ihn mit den Jahreszeiten. Stauden, Gehölze und Heckenpflanzen wählen wir passend zum Standort und in Pflanzengemeinschaften, die zusammenpassen.</p>
+    <p>Ihre Wünsche fließen ein, zum Beispiel besonders pflegeleicht oder mit auffälliger Blüte. Erst eine gut geplante Bepflanzung verbindet Wege, Mauern und Rasen zu einem Garten.</p>
+   </div>
+   <img class="ph" src="img/pexels-27176056.jpg" width="1400" height="933" alt="Junge Pflanze wird in ein Beet gesetzt" loading="lazy">
+  </div>
+ </div>
+ <div class="verb">
+  <div class="wrap split">
+   <div class="txt">
+    <h2>pflastern<span>.</span></h2>
+    <p>Steine geben dem Garten Form. Wir verarbeiten ausgesuchte Natursteine, hochwertige Betonsteine und Klinker zu Wegen, Treppen und Mauern.</p>
+    <p>Welches Material es wird, entscheiden wir gemeinsam mit Ihnen bei der Planung: nach Aussehen, Gebrauch und Budget.</p>
+   </div>
+   <img class="ph" src="img/pexels-37305278.jpg" width="1200" height="1689" alt="Trittsteine aus Naturstein in einer Wiese" loading="lazy">
+  </div>
+ </div>
+ <div class="verb">
+  <div class="wrap split rev">
+   <div class="txt">
+    <h2>pflegen<span>.</span></h2>
+    <p>Regelmäßige Pflege hält den Garten in Form und erhält seinen Wert. Wir übernehmen einzelne Arbeiten wie den Rückschnitt der Gehölze oder die komplette Gartenpflege.</p>
+    <p>Nach einem gemeinsamen Rundgang durch Ihren Garten bekommen Sie ein Pflegeangebot. Die Arbeit machen unsere ausgebildeten Fachkräfte.</p>
+    <a class="btn" href="#kontakt">Termin vereinbaren</a>
+   </div>
+   <img class="ph" src="img/pexels-38936347.jpg" width="1400" height="934" alt="Hecke wird mit der Gartenschere geschnitten" loading="lazy">
+  </div>
+ </div>
+</section>
+
+<!-- MITMACHEN -->
+<section data-page="mitmachen" hidden>
+ <div class="sec">
+  <div class="wrap split">
+   <div class="txt">
+    <h1 style="margin-bottom:14px">Wir planen, Sie sparen aktiv</h1>
+    <p class="lead">Gartengestaltung zum Mitmachen. Sie helfen unter fachlicher Anleitung mit und sparen dadurch Geld.</p>
+    <p>Eigenleistung lohnt sich vor allem bei den Arbeiten, die sonst viel Lohn kosten. Dabei lernen Sie nebenbei Tricks und Kniffe und merken, wie viel Spaß es macht, den eigenen Garten zu gestalten.</p>
+   </div>
+   <img class="ph" src="img/pexels-27176061.jpg" width="1400" height="933" alt="Hände in Gartenhandschuhen pflanzen in ein Beet" loading="lazy">
+  </div>
+ </div>
+ <div class="sec mit">
+  <div class="wrap" style="max-width:860px">
+   <h2>So läuft es ab</h2>
+   <ol>
+    <li>Wir schauen uns Ihren Garten an.</li>
+    <li>Sie bekommen ein Konzept, in dem Ihre Mitarbeit schon eingeplant ist.</li>
+    <li>Vor Baubeginn erledigen Sie zum Beispiel: altes Pflaster aufnehmen, Sträucher entfernen, Material in den Garten bringen. Gern mit Hilfe aus dem Freundeskreis oder der Nachbarschaft.</li>
+    <li>Unsere Fachleute bringen Material und packen mit an, wo es Fachwissen braucht.</li>
+   </ol>
+   <p style="margin-top:22px"><a class="btn line" style="color:#fff;box-shadow:inset 0 0 0 2px #fff" href="#kontakt">Garten zum Mitmachen anfragen</a></p>
+  </div>
+ </div>
+</section>
+
+<!-- REFERENZEN -->
+<section data-page="referenzen" hidden>
+ <div class="sec">
+  <div class="wrap">
+   <h1 style="margin-bottom:14px">Referenzen</h1>
+   <p class="lead">Eine Auswahl unserer Gärten. Dazu die Materialien, die wir dort verbaut haben.</p>
+   <ul class="refs" style="margin-top:28px">
+    <li><b>Vor- und Hausgarten in Borken</b><div class="tags"><span><i>Flächen:</i> wassergebundene Decke, Sandstein-Kleinpflaster, Klinker Waalformat</span><span><i>Stufen:</i> Ruhrsandstein</span><span><i>Felsen:</i> Trendelburger Sandstein</span><span><i>Zaun mit Tor:</i> Kastanienholz</span></div></li>
+    <li><b>Hausgarten in Rhede</b><div class="tags"><span><i>Flächen:</i> Klinker Waalformat, Sandsteinplatten und -kleinpflaster</span><span><i>Mauern:</i> Ibbenbürener Sandstein, Auflage aus Thermoholz</span></div></li>
+    <li><b>Hausgarten in Bocholt</b><div class="tags"><span><i>Flächen:</i> Keramikplatten</span><span><i>Stufen und Mauern:</i> Luserna-Gneis</span></div></li>
+    <li><b>Vorgarten in Rhede</b><div class="tags"><span><i>Flächen:</i> Rinn Hydropor Altstadtpflaster</span><span><i>Stufe:</i> Basalt</span><span><i>Felsen:</i> Kalkstein</span></div></li>
+    <li><b>Hausgarten in Rhede</b><div class="tags"><span><i>Flächen:</i> Klinker Waalformat, Ruhrsandsteinplatten</span><span><i>Mauern und Stufen:</i> Ruhrsandstein</span><span><i>Felsen:</i> Wesersandstein</span></div></li>
+    <li><b>Hausgarten in Rhede</b><div class="tags"><span><i>Flächen:</i> Basalt-Kleinpflaster, Klinker Waalformat</span><span><i>Stufenanlage:</i> Klinker Waalformat</span></div></li>
+    <li><b>Vorgarten in Rhede</b><div class="tags"><span><i>Flächen:</i> Sandstein-Kleinpflaster, Klinker Waalformat</span><span><i>Stufen und Mauern:</i> Ruhrsandstein</span></div></li>
+    <li><b>Hausgarten in Rhede</b><div class="tags"><span><i>Flächen:</i> Keramikplatten</span><span><i>Mauern:</i> Ruhrsandstein</span></div></li>
+    <li><b>Hausgarten in Rhede</b><div class="tags"><span><i>Flächen:</i> Klinker</span><span><i>Mauern:</i> Ruhrsandstein</span><span><i>Stufen:</i> Sandstein</span></div></li>
+    <li><b>Terrasse in Rhede</b><div class="tags"><span><i>Fläche:</i> Keramikplatten</span></div></li>
+   </ul>
+  </div>
+ </div>
+ <div class="sec alt">
+  <div class="wrap">
+   <h2>Außerdem</h2>
+   <ul class="orte">
+    <li>Hausgärten in Rhede</li><li>Hausgärten in Bocholt</li><li>Haus- und Vorgarten in Bocholt</li><li>Hausgärten in Burlo</li><li>Hausgarten in Raesfeld</li><li>Hausgarten in Dorsten</li><li>Schreinereimuseum in Gescher</li><li>Ausstellungen zum Maien- und Klumpensonntag in Rhede</li>
+   </ul>
+  </div>
+ </div>
+</section>
+
+<!-- UEBER -->
+<section data-page="ueber" hidden>
+ <div class="sec">
+  <div class="wrap split">
+   <div class="txt">
+    <h1 style="margin-bottom:14px">Über uns</h1>
+    <p class="lead">Querbeet, das sind Franz-Josef Kleinkes und Christian Wiesmann, Gärtnermeister und Gartenbautechniker, mit ihrem Team in Rhede-Vardingholt.</p>
+    <p>Unser Schwerpunkt sind Privatgärten: Neugestaltung und Umgestaltung, von der ersten Idee bis zur Pflege. Rufen Sie uns einfach an, wir beraten Sie gern.</p>
+   </div>
+   <img class="ph" src="img/pexels-38810751.jpg" width="1400" height="1050" alt="Hauswand aus Naturstein mit Blumenkübel und Stauden" loading="lazy">
+  </div>
+ </div>
+ <div class="sec alt">
+  <div class="wrap" style="max-width:860px">
+   <h2>Mit wem wir arbeiten</h2>
+   <ul class="partner">
+    <li><b>Rinn Beton- und Naturstein</b>Betonsteine und Natursteine</li>
+    <li><b>Natursteine Giesing, Rhedebrügge</b>Natur- und Tonpflastersteine, Betonartikel</li>
+    <li><b>Holz Schröer GmbH, Dingden</b>Holz für drinnen und draußen</li>
+    <li><b>Driesen GmbH</b>Sonnensegel, Markisen, Terrassendächer und Glashäuser</li>
+    <li><b>ID Bausanierung, Bocholt</b>Betonsanierung</li>
+   </ul>
+  </div>
+ </div>
+</section>
+
+<!-- KONTAKT -->
+<section data-page="kontakt" hidden>
+ <div class="sec">
+  <div class="wrap kontakt">
+   <div>
+    <h1 style="margin-bottom:16px">Kontakt</h1>
+    <p class="adr">Querbeet Kleinkes &amp; Wiesmann GbR<br>Lise-Meitner-Straße 10<br>46414 Rhede<br><br>
+    Telefon <a href="tel:+492872997430">02872 9974-30</a><br>
+    E-Mail <a href="mailto:info@querbeetonline.de">info@querbeetonline.de</a></p>
+    <p><a class="btn line" href="https://www.google.com/maps/search/?api=1&query=Lise-Meitner-Stra%C3%9Fe+10%2C+46414+Rhede" rel="noopener" target="_blank">Route planen</a></p>
+   </div>
+   <div>
+    <h2>Erzählen Sie uns von Ihrem Garten</h2>
+    <form id="anfrage" novalidate>
+     <div class="two">
+      <div><label for="f-name">Name</label><input id="f-name" name="name" autocomplete="name" required></div>
+      <div><label for="f-tel">Telefon</label><input id="f-tel" name="tel" type="tel" autocomplete="tel"></div>
+     </div>
+     <div class="two">
+      <div><label for="f-art">Worum geht es?</label>
+       <select id="f-art" name="art"><option>Neuer Garten</option><option>Garten umgestalten</option><option>Weg, Terrasse, Treppe</option><option>Bepflanzung</option><option>Gartenpflege</option><option>Sonstiges</option></select></div>
+      <div><label for="f-ort">Ort</label><input id="f-ort" name="ort"></div>
+     </div>
+     <div><label for="f-text">Ihre Nachricht</label><textarea id="f-text" name="text" required></textarea></div>
+     <label class="check"><input type="checkbox" name="mit"> Ich hätte Interesse, selbst mitzuhelfen.</label>
+     <div><button class="btn" type="submit">Per E-Mail senden</button></div>
+     <p class="note">Das Formular öffnet Ihr E-Mail-Programm. Es werden keine Daten auf dieser Website gespeichert.</p>
+    </form>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- IMPRESSUM -->
+<section data-page="impressum" hidden>
+ <div class="sec">
+  <div class="wrap legal" style="max-width:860px">
+   <h1 style="margin-bottom:16px">Impressum</h1>
+   <p>Querbeet Kleinkes &amp; Wiesmann GbR<br>Lise-Meitner-Straße 10, 46414 Rhede<br>Telefon 02872 9974-30<br>E-Mail info@querbeetonline.de</p>
+   <p>Gesellschafter: Franz-Josef Kleinkes, Christian Wiesmann<br>[USt-IdNr. und Kammer von der bisherigen Seite übernehmen]</p>
+   <p>Inhaltlich verantwortlich gemäß § 18 Abs. 2 MStV: [Name], Anschrift wie oben</p>
+   <h3 id="datenschutz">Datenschutz</h3>
+   <p>Diese Website setzt keine Cookies, verwendet kein Tracking und lädt keine Inhalte von fremden Servern. Schriften und Bilder liegen auf diesem Server. Wenn Sie uns per E-Mail schreiben, verwenden wir Ihre Angaben nur, um Ihre Anfrage zu beantworten. [Datenschutzerklärung der bisherigen Seite anpassen und hier einsetzen.]</p>
+   <h3>Bildnachweis</h3>
+   <p>Fotos: Pexels (Pexels-Lizenz). Symbolbilder, keine Gärten von Querbeet.</p>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div class="cols">
+   <div><h3>querbeet</h3><p>Wir gestalten Gärten. Planen, pflanzen, pflastern, pflegen.</p></div>
+   <div><h3>Adresse</h3><p>Lise-Meitner-Straße 10<br>46414 Rhede</p></div>
+   <div><h3>Telefon</h3><p><a href="tel:+492872997430">02872 9974-30</a><br><a href="mailto:info@querbeetonline.de">info@querbeetonline.de</a></p></div>
+  </div>
+  <div class="fine">© <span data-year>2026</span> Querbeet Kleinkes &amp; Wiesmann GbR · <a href="#impressum">Impressum</a> · <a href="#datenschutz">Datenschutz</a></div>
+ </div>
+</footer>
+<a class="callbar" href="tel:+492872997430">02872 9974-30 anrufen</a>
+
+<script>
+{
+document.querySelectorAll('[data-year]').forEach(s=>s.textContent=new Date().getFullYear());
+const NAME='Querbeet';
+const MAIL='info@querbeetonline.de',TEL='02872 9974-30';
+const TITLE={start:'Gartengestaltung aus Rhede',leistungen:'Leistungen',mitmachen:'Gartengestaltung zum Mitmachen',referenzen:'Referenzen',ueber:'Über uns und Partner',kontakt:'Kontakt',impressum:'Impressum und Datenschutz'};
+const DESC={start:'Querbeet Kleinkes & Wiesmann aus Rhede: Gärten planen, pflanzen, pflastern und pflegen. Neugestaltung und Umgestaltung von Privatgärten, auch zum Mitmachen. Tel. 02872 9974-30.',
+leistungen:'Planen, pflanzen, pflastern, pflegen: Gartenplanung mit transparentem Angebot, standortgerechte Bepflanzung, Wege, Treppen und Mauern, Gartenpflege.',
+mitmachen:'Wir planen, Sie sparen aktiv: Gartengestaltung zum Mitmachen mit fachlicher Anleitung. Querbeet, Rhede.',
+referenzen:'Referenzen von Querbeet: Haus- und Vorgärten in Rhede, Bocholt, Borken, Burlo, Raesfeld und Dorsten mit Ruhrsandstein, Klinker, Basalt und mehr.',
+ueber:'Querbeet: Gärtnermeister und Gartenbautechniker Franz-Josef Kleinkes und Christian Wiesmann, Rhede. Partner Rinn, Giesing, Holz Schröer.',
+kontakt:'Kontakt: Querbeet Kleinkes & Wiesmann GbR, Lise-Meitner-Straße 10, 46414 Rhede, Telefon 02872 9974-30.',
+impressum:'Impressum und Datenschutz der Querbeet Kleinkes & Wiesmann GbR, Rhede.'};
+const md=document.querySelector('meta[name=description]');
+const pages=[...document.querySelectorAll('[data-page]')];
+const menu=document.getElementById('menu'),burger=document.querySelector('.burger');
+function show(){
+ let h=location.hash.slice(1)||'start';const anchor=h==='datenschutz'?h:null;
+ if(h==='datenschutz')h='impressum';
+ if(!pages.some(p=>p.dataset.page===h))h='start';
+ pages.forEach(p=>p.hidden=p.dataset.page!==h);
+ menu.querySelectorAll('a[data-sec]').forEach(a=>a.dataset.sec===h?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+ document.title=NAME+' · '+TITLE[h];md.setAttribute('content',DESC[h]);
+ menu.classList.remove('open');burger.setAttribute('aria-expanded','false');
+ if(anchor){document.getElementById(anchor).scrollIntoView()}else window.scrollTo(0,0);
+}
+window.addEventListener('hashchange',show);show();
+burger.addEventListener('click',()=>{const o=menu.classList.toggle('open');burger.setAttribute('aria-expanded',o)});
+const f=document.getElementById('anfrage');
+f.addEventListener('submit',e=>{
+ e.preventDefault();
+ f.querySelectorAll('.err').forEach(x=>x.remove());
+ let bad=null;
+ f.querySelectorAll('[required]').forEach(el=>{if(!el.value.trim()){const m=document.createElement('p');m.className='err';m.textContent='Bitte ausfüllen.';el.after(m);el.setAttribute('aria-invalid','true');bad=bad||el}else el.removeAttribute('aria-invalid')});
+ if(bad){bad.focus();return}
+ const v=n=>f.elements[n].value.trim();
+ const body='Name: '+v('name')+'\nTelefon: '+v('tel')+'\nThema: '+v('art')+'\nOrt: '+v('ort')+(f.elements.mit.checked?'\nInteresse am Mitmachen: ja':'')+'\n\n'+v('text');
+ location.href='mailto:'+MAIL+'?subject='+encodeURIComponent('Anfrage: '+v('art'))+'&body='+encodeURIComponent(body);
+ const ok=document.createElement('p');ok.className='okmsg';ok.textContent='Danke. Ihr E-Mail-Programm sollte sich jetzt öffnen. Falls nicht, rufen Sie uns an: '+TEL+'.';
+ f.replaceWith(ok);
+});
+}
+</script>
+</body>
+</html>

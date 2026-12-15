@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Verweyen Garten- und Landschaftsbau · Ahaus</title>
+<meta name="description" content="Garten- und Landschaftsbau Klaus Verweyen aus Ahaus: Planung, Pflasterarbeiten, Pflanzungen, Teiche, Gartenpflege und Winterdienst. Seit 1992. Tel. 02561 1839.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Verweyen Garten- und Landschaftsbau · Ahaus">
+<meta property="og:description" content="Gärten planen, bauen und pflegen. Pflaster, Pflanzungen, Teiche, Winterdienst. Seit 1992 in Ahaus.">
+<meta property="og:image" content="img/pexels-40098551.jpg">
+<meta property="og:locale" content="de_DE">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%231f3d2b'/%3E%3Ctext x='32' y='46' font-family='Georgia,serif' font-weight='700' font-size='40' text-anchor='middle' fill='%23efe9dc'%3EV%3C/text%3E%3C/svg%3E">
+<style>
+/* VOICE   Gärtnermeister mit eigenem Betrieb: ruhig, sachkundig, bodenständig
+   IDEA    Das Gartenjahr: was im Frühjahr, Sommer, Herbst und Winter bei uns passiert
+   PICTURE Naturstein, Pflaster, Stauden, Wasser, Maschinen im Einsatz. Keine Luxusvillen
+   COLOUR  Tannengrün #1f3d2b, Sand #efe9dc, Moos #6b7f3a, Erde #3a2f24
+   TYPE    Gelasio (Überschriften) + Figtree (Text), beide lokal
+   LAYOUT  Großes Gartenfoto, darunter das Gartenjahr als vier Spalten mit Strich, Leistungen als ruhige Zeilen */
+@font-face{font-family:Gelasio;src:url(fonts/gelasio-500-700.woff2) format("woff2");font-weight:500 700;font-display:swap}
+@font-face{font-family:Figtree;src:url(fonts/figtree-400-700.woff2) format("woff2");font-weight:400 700;font-display:swap}
+:root{--ease:cubic-bezier(0.23,1,0.32,1);--green:#1f3d2b;--green2:#16301f;--moss:#6b7f3a;--sand:#efe9dc;--ink:#1d211c;--soft:#545a50;--line:#d8d0bd}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#fbf9f4;color:var(--ink);font:400 18px/1.62 Figtree,Arial,sans-serif;overflow-x:clip}
+::selection{background:var(--green);color:#fff}
+a{color:inherit;text-underline-offset:3px}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid var(--moss);outline-offset:3px}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:Gelasio,Georgia,serif;font-weight:600;line-height:1.12;margin:0;text-wrap:balance}
+h1{font-size:clamp(40px,5vw,68px)}
+h2{font-size:clamp(30px,3.4vw,44px);margin-bottom:16px}
+h3{font-size:24px;margin-bottom:8px}
+p{margin:0 0 14px;max-width:64ch}
+.wrap{max-width:1220px;margin:0 auto;padding:0 max(4vw,18px)}
+.sec{padding:clamp(56px,8vw,100px) 0}
+.sand{background:var(--sand)}
+.lead{font-size:21px;color:var(--soft)}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:12px 22px;background:var(--green);color:#fff;text-decoration:none;font:600 17px/1 Figtree,sans-serif;border:0;border-radius:4px;cursor:pointer;transition:transform 140ms var(--ease),background-color 140ms var(--ease)}
+.btn:active{transform:scale(.97)}
+.btn.line{background:transparent;color:var(--green);box-shadow:inset 0 0 0 2px var(--green)}
+.btn.light{background:var(--sand);color:var(--green)}
+@media (hover:hover) and (pointer:fine){.btn:hover{background:var(--green2)}.btn.line:hover{background:var(--green);color:#fff}.btn.light:hover{background:#fff}}
+
+.top{position:sticky;top:0;z-index:20;background:var(--green);color:#fff}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:76px}
+.logo{text-decoration:none;line-height:1.1}
+.logo b{display:block;font:700 26px/1 Gelasio,serif}
+.logo span{font-size:14px;color:#c9d3c3}
+nav ul{display:flex;gap:2px;list-style:none;margin:0;padding:0}
+nav a{display:block;padding:12px 12px;text-decoration:none;font-weight:600;font-size:17px}
+nav a[aria-current]{box-shadow:inset 0 -3px 0 #b9c98a}
+.tel{font-weight:700;text-decoration:none;white-space:nowrap;font-size:18px}
+.burger{display:none;width:48px;height:48px;border:0;background:none;cursor:pointer;padding:12px}
+.burger span{display:block;height:2px;background:#fff;margin:6px 0;transition:transform 200ms var(--ease),opacity 200ms var(--ease)}
+.burger[aria-expanded=true] span:nth-child(1){transform:translateY(8px) rotate(45deg)}
+.burger[aria-expanded=true] span:nth-child(2){opacity:0}
+.burger[aria-expanded=true] span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
+.tel-m{display:none}
+@media (max-width:1020px){
+ .burger{display:block}
+ .top .tel{display:none}
+ nav{position:absolute;left:0;right:0;top:100%;background:var(--green);display:none;border-top:1px solid #335240}
+ nav.open{display:block}
+ nav ul{flex-direction:column;padding:6px max(4vw,18px) 18px}
+ nav a{padding:15px 0;font-size:20px;border-bottom:1px solid #335240}
+ nav a[aria-current]{box-shadow:none;color:#d4e2a8}
+ .tel-m{display:block}
+}
+
+.hero{position:relative}
+.hero img{width:100%;height:min(74vh,700px);min-height:440px;object-fit:cover}
+.hero .wrap{position:relative;margin-top:-140px}
+.hero .box{background:#fbf9f4;padding:clamp(24px,4vw,44px) clamp(22px,4vw,48px) 0 0;max-width:760px}
+.hero h1{margin-bottom:16px}
+.hero .row{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+@media (max-width:700px){.hero img{height:300px;min-height:0}.hero .wrap{margin-top:0}.hero .box{padding:26px 0 0}}
+
+.jahr{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:3px solid var(--green);margin-top:10px}
+.jahr div{padding:20px 22px 6px 0}
+.jahr div+div{padding-left:22px;border-left:1px solid var(--line)}
+.jahr b{display:block;font:600 22px/1.2 Gelasio,serif;margin-bottom:6px;color:var(--green)}
+.jahr p{font-size:17px;color:var(--soft)}
+@media (max-width:860px){.jahr{grid-template-columns:1fr 1fr}.jahr div:nth-child(3){padding-left:0;border-left:0}.jahr div:nth-child(n+3){border-top:1px solid var(--line)}}
+@media (max-width:520px){.jahr{grid-template-columns:1fr}.jahr div,.jahr div+div{padding:16px 0 4px;border-left:0;border-top:1px solid var(--line)}.jahr div:first-child{border-top:0}}
+
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,72px);align-items:center}
+.split.rev .txt{order:2}
+@media (max-width:860px){.split{grid-template-columns:1fr}.split.rev .txt{order:0}}
+.ph{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:3px}
+.zeilen{list-style:none;margin:0;padding:0}
+.zeilen li{display:grid;grid-template-columns:240px 1fr;gap:20px;padding:18px 0;border-bottom:1px solid var(--line)}
+.zeilen li:first-child{border-top:1px solid var(--line)}
+.zeilen b{font:600 21px/1.3 Gelasio,serif;color:var(--green)}
+.zeilen p{margin:0}
+@media (max-width:700px){.zeilen li{grid-template-columns:1fr;gap:4px}}
+.facts{display:flex;flex-wrap:wrap;gap:10px 26px;margin:18px 0 0;padding:0;list-style:none;font-weight:600}
+.facts li{padding-left:18px;position:relative}
+.facts li:before{content:"";position:absolute;left:0;top:.55em;width:9px;height:9px;border-radius:50%;background:var(--moss)}
+.grun{background:var(--green);color:#eef1e6}
+.grun h2{color:#fff}
+.grun p{color:#d2dacb}
+.chronik{list-style:none;margin:0;padding:0}
+.chronik li{display:grid;grid-template-columns:110px 1fr;gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
+.chronik b{font:600 22px/1.3 Gelasio,serif;color:var(--green)}
+@media (max-width:520px){.chronik li{grid-template-columns:1fr;gap:2px}}
+.jobs{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.jobs li{background:#fff;border:1px solid var(--line);border-left:5px solid var(--moss);padding:18px 20px}
+.jobs b{display:block;font:600 22px/1.3 Gelasio,serif}
+
+.kontakt{display:grid;grid-template-columns:5fr 6fr;gap:clamp(28px,5vw,72px)}
+@media (max-width:860px){.kontakt{grid-template-columns:1fr}}
+.adr{font-size:19px;line-height:1.7}
+.adr a{font-weight:700}
+form{display:grid;gap:14px}
+label{font-weight:600;font-size:16px;display:block;margin-bottom:4px}
+input,textarea,select{width:100%;font:inherit;font-size:17px;padding:12px 14px;border:2px solid var(--line);background:#fff;color:var(--ink);border-radius:3px}
+textarea{min-height:150px;resize:vertical}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media (max-width:560px){.two{grid-template-columns:1fr}}
+.err{color:#a1281c;font-size:15px;margin-top:4px}
+.okmsg{padding:18px;background:var(--sand);border-left:6px solid var(--green)}
+.note{font-size:15px;color:var(--soft)}
+
+footer{background:#17251b;color:#c9d0c3;padding:48px 0 30px;font-size:16px}
+footer .cols{display:grid;grid-template-columns:2fr 1fr 1fr;gap:28px}
+footer h3{color:#fff;font-size:22px}
+footer a{color:#fff}
+footer .fine{border-top:1px solid #2f3e33;margin-top:30px;padding-top:18px;font-size:14px;color:#98a293}
+@media (max-width:760px){footer .cols{grid-template-columns:1fr}}
+.callbar{display:none}
+@media (max-width:700px){
+ .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--green);color:#fff;justify-content:center;align-items:center;min-height:56px;font-weight:700;font-size:18px;text-decoration:none}
+ body{padding-bottom:56px}
+}
+.legal h3{margin-top:26px}
+.legal p{font-size:17px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="top">
+ <div class="wrap">
+  <a class="logo" href="#start" aria-label="Verweyen Garten- und Landschaftsbau, zur Startseite"><b>Verweyen</b><span>Garten- und Landschaftsbau · Ahaus</span></a>
+  <nav id="menu" aria-label="Hauptmenü">
+   <ul>
+    <li><a href="#start" data-sec="start">Start</a></li>
+    <li><a href="#hausgarten" data-sec="hausgarten">Hausgärten</a></li>
+    <li><a href="#gewerbe" data-sec="gewerbe">Pflege und Gewerbe</a></li>
+    <li><a href="#betrieb" data-sec="betrieb">Betrieb</a></li>
+    <li><a href="#karriere" data-sec="karriere">Jobs</a></li>
+    <li><a href="#kontakt" data-sec="kontakt">Kontakt</a></li>
+    <li class="tel-m"><a href="tel:+4925611839">Anrufen: 02561 1839</a></li>
+   </ul>
+  </nav>
+  <a class="tel" href="tel:+4925611839">02561 1839</a>
+  <button class="burger" aria-label="Menü" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+ </div>
+</header>
+
+<main>
+<!-- START -->
+<section data-page="start">
+ <div class="hero">
+  <img src="img/pexels-40098551.jpg" width="2000" height="1333" alt="Trockenmauer aus Naturstein mit Stauden und Gräsern davor" fetchpriority="high">
+  <div class="wrap">
+   <div class="box">
+    <h1>Gärten planen, bauen und pflegen</h1>
+    <p class="lead">Wir sind ein Garten- und Landschaftsbaubetrieb aus Ahaus. Seit 1992 legen wir Gärten an, pflastern Wege und Einfahrten, bauen Teiche und kümmern uns um die Pflege, auch im Winter.</p>
+    <div class="row">
+     <a class="btn" href="tel:+4925611839">02561 1839 anrufen</a>
+     <a class="btn line" href="#kontakt">Anfrage schreiben</a>
+    </div>
+   </div>
+  </div>
+ </div>
+
+ <div class="sec">
+  <div class="wrap">
+   <h2>Unser Gartenjahr</h2>
+   <div class="jahr">
+    <div><b>Frühjahr</b><p>Pflanzungen, von der Staude bis zum Großbaum. Rasen, Hecken, neue Beete.</p></div>
+    <div><b>Sommer</b><p>Pflaster und Natursteinarbeiten, Bachläufe, Zier- und Schwimmteiche, Bewässerung.</p></div>
+    <div><b>Herbst</b><p>Gartenpflege, Rückschnitt, Planung für das nächste Jahr.</p></div>
+    <div><b>Winter</b><p>Winterdienst für Firmen und Privatleute, auch am Wochenende.</p></div>
+   </div>
+  </div>
+ </div>
+
+ <div class="sec sand">
+  <div class="wrap split">
+   <img class="ph" src="img/pexels-37785078.jpg" width="1400" height="1050" alt="Sitzplatz aus Natursteinplatten unter Bäumen mit zwei Steinbänken" loading="lazy">
+   <div class="txt">
+    <h2>Erst reden, dann planen</h2>
+    <p>Am Anfang steht ein Gespräch bei Ihnen im Garten. Danach entsteht ein Plan, der zu Ihrem Grundstück und Ihrem Budget passt. Für größere Planungen arbeiten wir mit Freiraum Architektur Georg Ubbenhorst zusammen.</p>
+    <a class="btn line" href="#hausgarten">Was wir im Hausgarten machen</a>
+   </div>
+  </div>
+ </div>
+
+ <div class="sec">
+  <div class="wrap split rev">
+   <div class="txt">
+    <h2>Rund 23 Leute, ein Hof in Ahaus</h2>
+    <p>Klaus Verweyen hat den Betrieb 1992 als Gärtnermeister mit drei Mitarbeitern gegründet. Heute sind wir rund 23 Leute auf einem 6.250 m² großen Betriebsgelände am Nackenstroetken. Jedes Jahr bilden wir aus.</p>
+    <ul class="facts"><li>Verband GaLaBau NRW</li><li>Anerkannter Ausbildungsbetrieb</li><li>GARDENA Competence Partner</li></ul>
+    <p style="margin-top:20px"><a class="btn line" href="#betrieb">Über den Betrieb</a></p>
+   </div>
+   <img class="ph" src="img/pexels-16239805.jpg" width="1400" height="933" alt="Gärtner verlegt Pflastersteine auf einer Fläche" loading="lazy">
+  </div>
+ </div>
+</section>
+
+<!-- HAUSGARTEN -->
+<section data-page="hausgarten" hidden>
+ <div class="sec">
+  <div class="wrap">
+   <h1 style="margin-bottom:14px">Hausgärten</h1>
+   <p class="lead">Vom ersten Entwurf bis zur letzten Pflanze. Sie bekommen alles aus einer Hand oder nur den Teil, den Sie brauchen.</p>
+   <ul class="zeilen" style="margin-top:30px">
+    <li><b>Beratung und Planung</b><p>Wir schauen uns Ihr Grundstück an, hören zu und zeichnen einen Plan. Größere Gartenplanungen gemeinsam mit Freiraum Architektur Georg Ubbenhorst.</p></li>
+    <li><b>Pflaster und Naturstein</b><p>Terrassen, Wege, Einfahrten und Sitzplätze aus Naturstein oder Betonstein.</p></li>
+    <li><b>Pflanzungen</b><p>Von der Staude bis zum Großbaum. Hecken, Beete, Rasenflächen.</p></li>
+    <li><b>Wasser im Garten</b><p>Bachläufe, Zierteiche und Schwimmteiche.</p></li>
+    <li><b>Bewässerung</b><p>Als GARDENA Competence Partner planen und bauen wir automatische Bewässerungsanlagen.</p></li>
+   </ul>
+  </div>
+ </div>
+ <div class="sec sand">
+  <div class="wrap split">
+   <img class="ph" src="img/pexels-38122194.jpg" width="1200" height="1600" alt="Teich mit Wasserpflanzen, eingefasst von blühenden Beeten" loading="lazy">
+   <div class="txt">
+    <h2>Teiche und Bachläufe</h2>
+    <p>Ein Teich ist schnell gegraben, aber nur mit dem richtigen Aufbau bleibt das Wasser klar. Wir bauen Zierteiche, Bachläufe und Schwimmteiche und bepflanzen sie passend.</p>
+    <a class="btn" href="#kontakt">Teich anfragen</a>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- GEWERBE -->
+<section data-page="gewerbe" hidden>
+ <div class="sec">
+  <div class="wrap split">
+   <div class="txt">
+    <h1 style="margin-bottom:14px">Pflege, Gewerbe und Winterdienst</h1>
+    <p class="lead">Nicht nur private Gärten: Wir bauen und pflegen auch Außenanlagen für Firmen, Kindergärten und Kommunen.</p>
+    <h3 style="margin-top:24px">Zum Beispiel</h3>
+    <ul class="zeilen">
+     <li><b>Kindergarten</b><p>Außenanlage eines Kindergartens in Ahaus</p></li>
+     <li><b>Parkplatz</b><p>Parkplatz am Stadtwall in Ahaus</p></li>
+     <li><b>Pflasterung</b><p>Pflasterarbeiten am Textilmuseum Bocholt</p></li>
+    </ul>
+   </div>
+   <img class="ph" src="img/pexels-14846286.jpg" width="1400" height="933" alt="Minibagger auf einer Baustelle an einem Gebäude" loading="lazy">
+  </div>
+ </div>
+ <div class="sec sand">
+  <div class="wrap split rev">
+   <div class="txt">
+    <h2>Gartenpflege</h2>
+    <p>Rasen, Hecken, Beete und Gehölze. Regelmäßig oder einmalig, für Privatgärten und Firmengelände.</p>
+    <a class="btn line" href="#kontakt">Pflege anfragen</a>
+   </div>
+   <img class="ph" src="img/pexels-24595769.jpg" width="1400" height="933" alt="Mann schneidet eine Hecke mit der Heckenschere" loading="lazy">
+  </div>
+ </div>
+ <div class="sec grun">
+  <div class="wrap split">
+   <img class="ph" src="img/pexels-35860022.jpg" width="1400" height="933" alt="Räumfahrzeug räumt einen verschneiten Weg" loading="lazy">
+   <div class="txt">
+    <h2>Winterdienst</h2>
+    <p>Wir räumen und streuen Parkplätze, Zufahrten und Gehwege. Auch am Wochenende.</p>
+    <a class="btn light" href="#kontakt">Winterdienst anfragen</a>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- BETRIEB -->
+<section data-page="betrieb" hidden>
+ <div class="sec">
+  <div class="wrap split">
+   <div class="txt">
+    <h1 style="margin-bottom:14px">Der Betrieb</h1>
+    <p class="lead">Garten- und Landschaftsbau Klaus Verweyen, Nackenstroetken 24 in Ahaus.</p>
+    <p>Rund 23 Mitarbeiter, ein Betriebsgelände von 6.250 m². Wir sind Mitglied im Verband Garten-, Landschafts- und Sportplatzbau NRW und anerkannter Ausbildungsbetrieb.</p>
+   </div>
+   <img class="ph" src="img/pexels-37093541.jpg" width="1400" height="933" alt="Roter Minibagger auf einer Wiese" loading="lazy">
+  </div>
+ </div>
+ <div class="sec sand">
+  <div class="wrap" style="max-width:860px">
+   <h2>Wie es angefangen hat</h2>
+   <ol class="chronik">
+    <li><b>1992</b><span>Gärtnermeister Klaus Verweyen gründet den Betrieb mit drei Mitarbeitern.</span></li>
+    <li><b>1996</b><span>Umzug auf das heutige Gelände am Nackenstroetken.</span></li>
+    <li><b>Heute</b><span>Rund 23 Mitarbeiter, jedes Jahr neue Auszubildende.</span></li>
+   </ol>
+  </div>
+ </div>
+</section>
+
+<!-- KARRIERE -->
+<section data-page="karriere" hidden>
+ <div class="sec">
+  <div class="wrap split">
+   <div class="txt">
+    <h1 style="margin-bottom:14px">Jobs und Ausbildung</h1>
+    <p class="lead">Wir bilden jedes Jahr aus und suchen erfahrene Leute für unser Team.</p>
+    <ul class="jobs" style="margin-top:24px">
+     <li><b>Ausbildung zum Gärtner (m/w/d)</b>Fachrichtung Garten- und Landschaftsbau, Ausbildungsstart 2027</li>
+     <li><b>Vorarbeiter (m/w/d)</b>Garten- und Landschaftsbau</li>
+     <li><b>Meister oder Techniker (m/w/d)</b>Garten- und Landschaftsbau</li>
+    </ul>
+    <p style="margin-top:22px">Bewerbung am liebsten per E-Mail an <a href="mailto:info@verweyen-gartenbau.de">info@verweyen-gartenbau.de</a> oder einfach anrufen: <a href="tel:+4925611839">02561 1839</a>.</p>
+   </div>
+   <img class="ph" src="img/pexels-16239805.jpg" width="1400" height="933" alt="Gärtner verlegt Pflastersteine" loading="lazy">
+  </div>
+ </div>
+</section>
+
+<!-- KONTAKT -->
+<section data-page="kontakt" hidden>
+ <div class="sec">
+  <div class="wrap kontakt">
+   <div>
+    <h1 style="margin-bottom:16px">Kontakt</h1>
+    <p class="adr">Garten- und Landschaftsbau<br>Klaus Verweyen<br>Nackenstroetken 24<br>48683 Ahaus<br><br>
+    Telefon <a href="tel:+4925611839">02561 1839</a><br>
+    Fax 02561 40383<br>
+    E-Mail <a href="mailto:info@verweyen-gartenbau.de">info@verweyen-gartenbau.de</a></p>
+    <p><a class="btn line" href="https://www.google.com/maps/search/?api=1&query=Nackenstroetken+24%2C+48683+Ahaus" rel="noopener" target="_blank">Route planen</a></p>
+   </div>
+   <div>
+    <h2>Anfrage schreiben</h2>
+    <form id="anfrage" novalidate>
+     <div class="two">
+      <div><label for="f-name">Name</label><input id="f-name" name="name" autocomplete="name" required></div>
+      <div><label for="f-tel">Telefon</label><input id="f-tel" name="tel" type="tel" autocomplete="tel"></div>
+     </div>
+     <div class="two">
+      <div><label for="f-art">Worum geht es?</label>
+       <select id="f-art" name="art"><option>Neuer Garten oder Umgestaltung</option><option>Pflaster, Terrasse, Einfahrt</option><option>Teich oder Bachlauf</option><option>Bewässerung</option><option>Gartenpflege</option><option>Winterdienst</option><option>Bewerbung</option><option>Sonstiges</option></select></div>
+      <div><label for="f-ort">Ort</label><input id="f-ort" name="ort"></div>
+     </div>
+     <div><label for="f-text">Ihre Nachricht</label><textarea id="f-text" name="text" required></textarea></div>
+     <div><button class="btn" type="submit">Per E-Mail senden</button></div>
+     <p class="note">Das Formular öffnet Ihr E-Mail-Programm. Es werden keine Daten auf dieser Website gespeichert.</p>
+    </form>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- IMPRESSUM -->
+<section data-page="impressum" hidden>
+ <div class="sec">
+  <div class="wrap legal" style="max-width:860px">
+   <h1 style="margin-bottom:16px">Impressum</h1>
+   <p>Garten- und Landschaftsbau Klaus Verweyen<br>Nackenstroetken 24, 48683 Ahaus<br>Telefon 02561 1839 · Fax 02561 40383<br>E-Mail info@verweyen-gartenbau.de</p>
+   <p>Inhaber: Klaus Verweyen<br>[USt-IdNr. und Kammer von der bisherigen Seite übernehmen]</p>
+   <p>Inhaltlich verantwortlich gemäß § 18 Abs. 2 MStV: Klaus Verweyen, Anschrift wie oben</p>
+   <h3 id="datenschutz">Datenschutz</h3>
+   <p>Diese Website setzt keine Cookies, verwendet kein Tracking und lädt keine Inhalte von fremden Servern. Schriften und Bilder liegen auf diesem Server. Wenn Sie uns per E-Mail schreiben, verwenden wir Ihre Angaben nur, um Ihre Anfrage zu beantworten. [Vollständige Datenschutzerklärung wird vor Veröffentlichung ergänzt.]</p>
+   <h3>Bildnachweis</h3>
+   <p>Fotos: Pexels (Pexels-Lizenz). Symbolbilder, keine Projekte der Firma Verweyen.</p>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div class="cols">
+   <div><h3>Verweyen</h3><p>Garten- und Landschaftsbau aus Ahaus. Seit 1992.</p></div>
+   <div><h3>Adresse</h3><p>Nackenstroetken 24<br>48683 Ahaus</p></div>
+   <div><h3>Telefon</h3><p><a href="tel:+4925611839">02561 1839</a><br><a href="mailto:info@verweyen-gartenbau.de">info@verweyen-gartenbau.de</a></p></div>
+  </div>
+  <div class="fine">© <span data-year>2026</span> Garten- und Landschaftsbau Klaus Verweyen · <a href="#impressum">Impressum</a> · <a href="#datenschutz">Datenschutz</a></div>
+ </div>
+</footer>
+<a class="callbar" href="tel:+4925611839">02561 1839 anrufen</a>
+
+<script>
+{
+document.querySelectorAll('[data-year]').forEach(s=>s.textContent=new Date().getFullYear());
+const NAME='Verweyen Garten- und Landschaftsbau';
+const MAIL='info@verweyen-gartenbau.de',TEL='02561 1839';
+const TITLE={start:'Ahaus',hausgarten:'Hausgärten',gewerbe:'Pflege, Gewerbe und Winterdienst',betrieb:'Der Betrieb',karriere:'Jobs und Ausbildung',kontakt:'Kontakt',impressum:'Impressum und Datenschutz'};
+const DESC={start:'Garten- und Landschaftsbau Klaus Verweyen aus Ahaus: Planung, Pflasterarbeiten, Pflanzungen, Teiche, Gartenpflege und Winterdienst. Seit 1992. Tel. 02561 1839.',
+hausgarten:'Hausgärten von Verweyen: Planung, Pflaster und Naturstein, Pflanzungen, Bachläufe, Zier- und Schwimmteiche, Bewässerung.',
+gewerbe:'Außenanlagen für Firmen, Kindergärten und Kommunen, Gartenpflege und Winterdienst auch am Wochenende. Verweyen, Ahaus.',
+betrieb:'Garten- und Landschaftsbau Klaus Verweyen: gegründet 1992, rund 23 Mitarbeiter, 6.250 m² Betriebsgelände in Ahaus.',
+karriere:'Ausbildung zum Gärtner im Garten- und Landschaftsbau sowie Jobs für Vorarbeiter, Meister und Techniker in Ahaus.',
+kontakt:'Kontakt: Garten- und Landschaftsbau Klaus Verweyen, Nackenstroetken 24, 48683 Ahaus, Telefon 02561 1839.',
+impressum:'Impressum und Datenschutz von Garten- und Landschaftsbau Klaus Verweyen, Ahaus.'};
+const md=document.querySelector('meta[name=description]');
+const pages=[...document.querySelectorAll('[data-page]')];
+const menu=document.getElementById('menu'),burger=document.querySelector('.burger');
+function show(){
+ let h=location.hash.slice(1)||'start';const anchor=h==='datenschutz'?h:null;
+ if(h==='datenschutz')h='impressum';
+ if(!pages.some(p=>p.dataset.page===h))h='start';
+ pages.forEach(p=>p.hidden=p.dataset.page!==h);
+ menu.querySelectorAll('a[data-sec]').forEach(a=>a.dataset.sec===h?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+ document.title=NAME+' · '+TITLE[h];md.setAttribute('content',DESC[h]);
+ menu.classList.remove('open');burger.setAttribute('aria-expanded','false');
+ if(anchor){document.getElementById(anchor).scrollIntoView()}else window.scrollTo(0,0);
+}
+window.addEventListener('hashchange',show);show();
+burger.addEventListener('click',()=>{const o=menu.classList.toggle('open');burger.setAttribute('aria-expanded',o)});
+const f=document.getElementById('anfrage');
+f.addEventListener('submit',e=>{
+ e.preventDefault();
+ f.querySelectorAll('.err').forEach(x=>x.remove());
+ let bad=null;
+ f.querySelectorAll('[required]').forEach(el=>{if(!el.value.trim()){const m=document.createElement('p');m.className='err';m.textContent='Bitte ausfüllen.';el.after(m);el.setAttribute('aria-invalid','true');bad=bad||el}else el.removeAttribute('aria-invalid')});
+ if(bad){bad.focus();return}
+ const v=n=>f.elements[n].value.trim();
+ const body='Name: '+v('name')+'\nTelefon: '+v('tel')+'\nThema: '+v('art')+'\nOrt: '+v('ort')+'\n\n'+v('text');
+ location.href='mailto:'+MAIL+'?subject='+encodeURIComponent('Anfrage: '+v('art'))+'&body='+encodeURIComponent(body);
+ const ok=document.createElement('p');ok.className='okmsg';ok.textContent='Danke. Ihr E-Mail-Programm sollte sich jetzt öffnen. Falls nicht, rufen Sie uns an: '+TEL+'.';
+ f.replaceWith(ok);
+});
+}
+</script>
+</body>
+</html>
