@@ -2,190 +2,198 @@
 <html lang="de">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; upgrade-insecure-requests">
-<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; font-src 'self'; script-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="robots" content="noindex, nofollow">
-<title>Pizzeria Verona · Pizza und Pasta in Weseke und Borken</title>
-<meta name="description" content="Pizzeria Verona in Borken-Weseke und Borken: Pizza, Pasta, Salate und Wraps. Im Restaurant essen, abholen oder liefern lassen. Weseke 02862 3724, Borken 02861 6899929.">
+<title>Pizzeria Verona – Pizza und Pasta in Weseke und Borken</title>
+<meta name="description" content="Pizzeria Verona in Borken-Weseke und Borken: Pizza in drei Größen bis 50 cm, Pasta, Salate und Wraps. Im Restaurant essen, abholen oder liefern lassen.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Pizzeria Verona · Weseke und Borken">
+<meta property="og:title" content="Pizzeria Verona in Weseke und Borken">
 <meta property="og:description" content="Pizza, Pasta, Salate und Wraps. Restaurant, Abholung und Lieferung in Weseke und Borken.">
-<meta property="og:image" content="img/pexels-905847.jpg">
+<meta property="og:image" content="img/pizza-oben.jpg">
 <meta property="og:locale" content="de_DE">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23b8321f'/%3E%3Ctext x='32' y='46' font-family='Georgia,serif' font-size='40' text-anchor='middle' fill='%23f7f0e3'%3EV%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#d3291b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23d3291b'/%3E%3Ctext x='34' y='50' font-family='Arial Narrow,Arial,sans-serif' font-style='italic' font-weight='900' font-size='50' text-anchor='middle' fill='%23fff'%3EV%3C/text%3E%3C/svg%3E">
+<link rel="preload" href="fonts/sofia-sans-extra-condensed.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-/* VOICE   Familien-Pizzeria im Dorf: freundlich, direkt, wie am Telefon bei der Bestellung
-   IDEA    Die Speisekarte auf dem Tresen: Papierton, Punktlinien bis zum Preis, zwei Häuser nebeneinander
-   PICTURE Pizza, Pasta, gedeckte Tische. Kein Fine Dining
-   COLOUR  Papier #f7f0e3, Tomate #b8321f, Basilikum #2f5d3a, Tinte #231d17
-   TYPE    DM Serif Display (Überschriften, Preise) + Karla (Text), beide lokal
-   LAYOUT  Start mit zwei Bestellzetteln (Weseke, Borken). Karte als Preisliste mit Punktlinien, nicht als Kacheln */
-@font-face{font-family:"DM Serif Display";src:url(fonts/dm-serif-display-400.woff2) format("woff2");font-weight:400;font-display:swap}
-@font-face{font-family:Karla;src:url(fonts/karla-400-700.woff2) format("woff2");font-weight:400 700;font-display:swap}
-:root{--ease:cubic-bezier(0.23,1,0.32,1);--paper:#f7f0e3;--paper2:#efe4cf;--ink:#231d17;--soft:#5c5247;--line:#d9cbb0;--red:#b8321f;--red2:#962717;--green:#2f5d3a}
+/* IDEE    Der Pizzakarton und die Telefonnummer am Kühlschrank. Weißer Grund, roter Druck,
+           Kugelschreiber-Blau. Ein großes Element pro Seite, der Rest ruhig.
+   FARBE   Weiß #ffffff, Tomate #d3291b, Kuli #1b2a5e, Käse #f6c445 (nur sparsam), Mehl #f1f2f4
+   SCHRIFT Sofia Sans Extra Condensed 800 kursiv (Schriftzug, Überschriften, Nummern)
+           + Sofia Sans 400 bis 800 (Text). Eine Familie, beide lokal, SIL OFL.
+   ECHT    Die Bestellnummern aus der Karte bleiben sichtbar, weil am Telefon danach bestellt wird.
+           Die drei Pizzagrößen sind maßstabsgetreu (20, 26, 50 cm). */
+@font-face{font-family:"Sofia XC";src:url(fonts/sofia-sans-extra-condensed.woff2) format("woff2");font-weight:800;font-style:italic;font-display:swap}
+@font-face{font-family:"Sofia Sans";src:url(fonts/sofia-sans.woff2) format("woff2");font-weight:400 800;font-style:normal;font-display:swap}
+:root{--red:#d3291b;--red-dk:#ad1f13;--blue:#1b2a5e;--blue-dk:#121d45;--cheese:#f6c445;--flour:#f1f2f4;--ink:#1b2a5e;--soft:#4f5a7a;--rule:#d6d9e2;--ease:cubic-bezier(.2,.8,.2,1)}
 *{box-sizing:border-box;min-width:0}
-html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--paper);color:var(--ink);font:400 18px/1.6 Karla,Arial,sans-serif;overflow-x:clip}
-::selection{background:var(--red);color:#fff}
-a{color:inherit;text-underline-offset:3px}
-a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid var(--green);outline-offset:3px}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:84px}
+body{margin:0;background:#fff;color:var(--ink);font:400 19px/1.55 "Sofia Sans",Arial,sans-serif;font-variant-numeric:tabular-nums;overflow-x:clip}
+::selection{background:var(--cheese);color:var(--blue)}
+a{color:inherit;text-underline-offset:.18em;text-decoration-thickness:1.5px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--cheese);outline-offset:3px;box-shadow:0 0 0 6px var(--blue)}
 img{display:block;max-width:100%;height:auto}
-h1,h2,h3{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
-h1{font-size:clamp(42px,5.4vw,74px)}
-h2{font-size:clamp(32px,3.6vw,48px);margin-bottom:16px}
-h3{font-size:27px;margin-bottom:8px}
-p{margin:0 0 14px;max-width:64ch}
-.wrap{max-width:1200px;margin:0 auto;padding:0 max(4vw,18px)}
-.sec{padding:clamp(56px,8vw,100px) 0}
-.alt{background:var(--paper2)}
-.lead{font-size:21px;color:var(--soft)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:12px 20px;background:var(--red);color:#fff;text-decoration:none;font:700 17px/1 Karla,sans-serif;border:0;border-radius:999px;cursor:pointer;transition:transform 140ms var(--ease),background-color 140ms var(--ease)}
-.btn:active{transform:scale(.97)}
-.btn.line{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
-.btn.green{background:var(--green)}
-@media (hover:hover) and (pointer:fine){.btn:hover{background:var(--red2)}.btn.line:hover{background:var(--ink);color:#fff}.btn.green:hover{background:#244a2d}}
-.btn svg{width:18px;height:18px;flex:none}
+h1,h2,h3,.xc{font-family:"Sofia XC","Arial Narrow",Arial,sans-serif;font-style:italic;font-weight:800;line-height:.92;letter-spacing:-.005em;margin:0;text-wrap:balance}
+h1{font-size:clamp(56px,8vw,112px)}
+h2{font-size:clamp(44px,5.4vw,76px);margin-bottom:18px}
+h3{font-size:32px;line-height:1}
+p{margin:0 0 14px;max-width:62ch}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(18px,4vw,48px)}
+.sec{padding:clamp(64px,9vw,120px) 0}
+.lead{font-size:clamp(20px,1.7vw,23px);line-height:1.45}
+.soft{color:var(--soft)}
+.small{font-size:16px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:12px 22px;background:var(--red);color:#fff;text-decoration:none;font:800 18px/1 "Sofia Sans",Arial,sans-serif;border:0;border-radius:3px;cursor:pointer;transition:background-color 160ms var(--ease)}
+.btn.blue{background:var(--blue)}
+.btn.ghost{background:transparent;color:var(--blue);box-shadow:inset 0 0 0 2px var(--blue)}
+@media (hover:hover) and (pointer:fine){.btn:hover{background:var(--red-dk)}.btn.blue:hover{background:var(--blue-dk)}.btn.ghost:hover{background:var(--blue);color:#fff}}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
 
 /* Kopf */
-.top{position:sticky;top:0;z-index:20;background:var(--paper);border-bottom:1px solid var(--line)}
-.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:74px}
-.logo{text-decoration:none;display:flex;align-items:baseline;gap:10px}
-.logo b{font:400 34px/1 "DM Serif Display",serif;color:var(--red)}
-.logo span{font:700 13px/1.2 Karla,sans-serif;text-transform:uppercase;letter-spacing:.12em;color:var(--soft)}
-nav ul{display:flex;gap:2px;list-style:none;margin:0;padding:0}
-nav a{display:block;padding:12px 13px;text-decoration:none;font:700 17px/1 Karla,sans-serif}
-nav a[aria-current]{color:var(--red);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:8px}
-.burger{display:none;width:48px;height:48px;border:0;background:none;cursor:pointer;padding:12px}
-.burger span{display:block;height:2px;background:var(--ink);margin:6px 0;transition:transform 200ms var(--ease),opacity 200ms var(--ease)}
+.top{position:sticky;top:0;z-index:20;background:#fff;border-bottom:2px solid var(--red)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:72px}
+.logo{text-decoration:none;color:var(--red);font:800 italic 44px/1 "Sofia XC","Arial Narrow",sans-serif;padding-right:.1em}
+nav ul{display:flex;gap:4px;list-style:none;margin:0;padding:0}
+nav a{display:block;padding:12px 14px;text-decoration:none;font:700 18px/1 "Sofia Sans",sans-serif}
+nav a[aria-current]{color:var(--red)}
+@media (hover:hover) and (pointer:fine){nav a:hover{color:var(--red)}}
+.burger{display:none;width:48px;height:48px;border:0;background:none;cursor:pointer;padding:12px;color:var(--blue)}
+.burger span{display:block;height:3px;background:currentColor;margin:5px 0;transition:transform 200ms var(--ease),opacity 200ms var(--ease)}
 .burger[aria-expanded=true] span:nth-child(1){transform:translateY(8px) rotate(45deg)}
 .burger[aria-expanded=true] span:nth-child(2){opacity:0}
 .burger[aria-expanded=true] span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
-@media (max-width:900px){
+@media (max-width:860px){
  .burger{display:block}
- nav{position:absolute;left:0;right:0;top:100%;background:var(--paper);border-bottom:1px solid var(--line);display:none}
+ nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:2px solid var(--red);display:none}
  nav.open{display:block}
- nav ul{flex-direction:column;padding:8px max(4vw,18px) 18px}
- nav a{padding:15px 0;font-size:20px;border-bottom:1px solid var(--line)}
- nav a[aria-current]{text-decoration:none}
+ nav ul{flex-direction:column;padding:6px clamp(18px,4vw,48px) 20px}
+ nav a{padding:16px 0;font:800 italic 34px/1 "Sofia XC",sans-serif;border-bottom:1px solid var(--rule)}
 }
 
-/* Start */
-.hero{display:grid;grid-template-columns:1.2fr 1fr;min-height:min(78vh,720px)}
-.hero .txt{padding:clamp(40px,6vw,80px) clamp(24px,4vw,56px) clamp(40px,5vw,64px) max(max(4vw,18px),calc((100vw - 1200px)/2 + max(4vw,18px)));display:flex;flex-direction:column;justify-content:center}
-.hero .txt>*{max-width:560px;width:100%}
-.hero h1{margin-bottom:18px}
-.hero img{width:100%;height:100%;object-fit:cover}
-@media (max-width:900px){.hero{grid-template-columns:1fr}.hero img{height:320px;order:-1}.hero .txt>*{margin:0}}
-.zettel{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:24px}
-.zettel article{background:#fffaf0;border:1px solid var(--line);padding:18px 18px 16px;border-top:5px solid var(--red)}
-.zettel article+article{border-top-color:var(--green)}
-.zettel h3{font-size:25px;margin-bottom:2px}
-.zettel p{font-size:16px;margin-bottom:12px;color:var(--soft)}
-.zettel .acts{display:grid;gap:8px}
-.zettel .btn{min-height:44px;font-size:16px;padding:10px 14px}
-@media (max-width:520px){.zettel{grid-template-columns:1fr}}
+/* Start: Schriftzug und Pizza */
+.hero{position:relative;overflow:hidden;padding:clamp(36px,5vw,72px) 0 clamp(56px,7vw,96px);min-height:calc(min(56vw,780px) + 64px);display:flex;align-items:center}
+.hero>.wrap{width:100%}
+.hero .pizza{position:absolute;width:min(56vw,780px);aspect-ratio:1;border-radius:50%;right:max(-14vw,-200px);top:50%;transform:translateY(-50%);object-fit:cover}
+.hero .txt{position:relative;max-width:640px}
+.wordmark{display:block;color:var(--red);font:800 italic clamp(120px,19vw,276px)/.78 "Sofia XC","Arial Narrow",sans-serif;letter-spacing:-.02em;margin:0 0 18px -.04em;padding-right:.08em}
+.hero .lead{max-width:30ch;margin-bottom:30px}
+.tel{display:grid;gap:4px;margin:0 0 8px}
+.tel a{display:block;text-decoration:none;padding:10px 0;border-top:2px solid var(--blue)}
+.tel a:last-child{border-bottom:2px solid var(--blue)}
+.tel small{display:block;font:700 17px/1.2 "Sofia Sans",sans-serif;color:var(--soft)}
+.tel b{display:block;font:800 italic clamp(46px,5.2vw,68px)/1 "Sofia XC","Arial Narrow",sans-serif;color:var(--blue)}
+@media (hover:hover) and (pointer:fine){.tel a:hover b{color:var(--red)}}
+.online{font-size:17px;color:var(--soft);margin-top:14px}
+.online a{font-weight:700;color:var(--blue)}
+@media (max-width:860px){
+ .hero{padding-top:0;display:block;min-height:0}
+ .hero .pizza{position:relative;width:118vw;max-width:none;right:auto;top:auto;transform:none;margin:-34vw 0 -6vw 16vw}
+ .wordmark{font-size:31vw;margin-top:-4vw}
+}
 
-/* Preisliste */
-.karte{list-style:none;margin:0;padding:0}
-.karte li{padding:12px 0;border-bottom:1px dotted var(--line)}
-.karte .z{display:flex;align-items:baseline;gap:10px}
-.karte .n{font:400 22px/1.2 "DM Serif Display",serif}
-.karte .nr{font-size:14px;color:var(--soft);min-width:2.4em}
-.karte .dots{flex:1;border-bottom:2px dotted #b9a888;transform:translateY(-5px)}
-.karte .p{font:400 21px/1 "DM Serif Display",serif;white-space:nowrap}
-.karte .p small{font:400 13px/1 Karla,sans-serif;color:var(--soft);margin:0 4px 0 10px}
-.karte .p small:first-child{margin-left:0}
-.karte em{display:block;font-style:normal;color:var(--soft);font-size:16px;padding-left:calc(2.4em + 10px)}
+/* rotes Band */
+.band{background:var(--red);color:#fff;padding:clamp(40px,6vw,72px) 0}
+.band p{font:800 italic clamp(40px,5.4vw,78px)/.95 "Sofia XC","Arial Narrow",sans-serif;margin:0;max-width:20ch}
+.band p span{color:var(--cheese)}
+.band .small{font:400 18px/1.5 "Sofia Sans",sans-serif;max-width:52ch;margin-top:18px;color:#ffe3df}
+
+/* Größen maßstabsgetreu */
+.sizes{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,80px);align-items:end}
+.plates{display:flex;align-items:flex-end;gap:clamp(12px,2.4vw,32px);--d:min(38vw,440px);border-bottom:2px solid var(--blue);padding-bottom:18px}
+.plates figure{margin:0;flex:none;width:calc(var(--d) * var(--s));display:flex;flex-direction:column;align-items:center;gap:12px}
+.plates img{border-radius:50%;width:calc(var(--d) * var(--s));aspect-ratio:1;object-fit:cover}
+.plates figcaption{text-align:center;font-size:16px;line-height:1.3;color:var(--soft)}
+.plates figcaption b{display:block;font:800 italic 30px/1 "Sofia XC",sans-serif;color:var(--blue)}
+@media (max-width:860px){.sizes{grid-template-columns:1fr}.plates{--d:min(calc((100vw - 2 * clamp(18px,4vw,48px) - 2 * clamp(12px,2.4vw,32px)) / 1.92),440px)}}
+
+/* Speisekarte als Preisliste mit Bestellnummern */
+.karte{list-style:none;margin:0;padding:0;--cols:3}
+.karte li,.karte .head{display:grid;grid-template-columns:2.6em minmax(0,1fr) repeat(var(--cols),4.4em);column-gap:12px;align-items:baseline;padding:13px 0;border-bottom:1px solid var(--rule)}
+.karte .head{border-bottom:2px solid var(--blue);padding:0 0 8px;font-size:15px;font-weight:700;color:var(--soft)}
+.karte .head span{text-align:right}
+.karte .nr{font:800 italic 26px/1 "Sofia XC",sans-serif;color:var(--red)}
+.karte h3{font:700 20px/1.25 "Sofia Sans",sans-serif;letter-spacing:0}
+.karte p{margin:2px 0 0;font-size:16px;color:var(--soft)}
+.karte .prs{display:contents}
+.karte .pr{text-align:right;font-weight:700;font-size:19px}
+.karte.c1{--cols:1}.karte.c2{--cols:2}
 @media (max-width:560px){
- .karte .z{flex-wrap:wrap}
- .karte .dots{display:none}
- .karte .p{width:100%;padding-left:calc(2.4em + 10px);font-size:19px}
- .karte em{padding-left:calc(2.4em + 10px)}
+ .karte .head{display:none}
+ .karte li{grid-template-columns:2.4em minmax(0,1fr);column-gap:10px}
+ .karte .prs{display:flex;flex-wrap:wrap;gap:4px 18px;grid-column:2;margin-top:6px}
+ .karte .pr{font-size:17px;text-align:left}
+ .karte .pr:empty{display:none}
+ .karte .pr[data-l]::before{content:attr(data-l) " ";font-weight:400;color:var(--soft);font-size:15px}
 }
-.grossen{display:flex;flex-wrap:wrap;gap:8px 22px;margin:0 0 18px;padding:0;list-style:none;font-weight:700}
-.grossen li{display:flex;align-items:center;gap:8px}
-.grossen i{display:inline-block;border:2px solid var(--red);border-radius:50%}
-.cols2{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,72px)}
-@media (max-width:860px){.cols2{grid-template-columns:1fr}}
+.karte-grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(32px,5vw,80px);align-items:start}
+.karte-grid .photo{position:sticky;top:96px;width:100%;aspect-ratio:4/5;object-fit:cover}
+@media (max-width:860px){.karte-grid{grid-template-columns:1fr}.karte-grid .photo{position:static;aspect-ratio:1;object-position:50% 8%}}
+
+/* zwei Häuser */
+.haeuser{display:grid;grid-template-columns:1fr 1fr;gap:0;border-top:2px solid var(--blue)}
+.haus{padding:clamp(28px,4vw,48px) clamp(0px,3vw,40px) 0 0}
+.haus+.haus{border-left:2px solid var(--blue);padding-left:clamp(20px,3vw,40px)}
+.haus h3{font-size:clamp(48px,5vw,72px);color:var(--red);margin-bottom:12px}
+.haus address{font-style:normal;margin-bottom:12px}
+@media (max-width:760px){.haeuser{grid-template-columns:1fr}.haus+.haus{border-left:0;border-top:2px solid var(--blue);padding-left:0;margin-top:36px}}
+.zeiten{width:100%;border-collapse:collapse;margin:8px 0 6px;font-size:18px}
+.zeiten th{text-align:left;font-weight:700;padding:8px 14px 8px 0;border-bottom:1px solid var(--rule);vertical-align:top}
+.zeiten td{padding:8px 0;border-bottom:1px solid var(--rule)}
+dl.liefer{display:grid;grid-template-columns:auto 1fr;gap:8px 20px;margin:0}
+dl.liefer dt{font-weight:700}
+dl.liefer dd{margin:0}
+@media (max-width:520px){dl.liefer{grid-template-columns:1fr;gap:0}dl.liefer dd{margin-bottom:10px}}
+
+.wide{width:100%;aspect-ratio:21/8;object-fit:cover}
+@media (max-width:760px){.wide{aspect-ratio:4/3}}
 .split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,72px);align-items:center}
 @media (max-width:860px){.split{grid-template-columns:1fr}}
 .ph{width:100%;aspect-ratio:4/3;object-fit:cover}
-.tall{aspect-ratio:4/5}
-@media (max-width:860px){.tall{aspect-ratio:4/3}}
-.hinweis{background:var(--green);color:#f7f0e3;padding:clamp(28px,4vw,44px)}
-.hinweis h2{color:#fff}
-.hinweis p{color:#e5eadf}
-.note{font-size:15px;color:var(--soft)}
-.pdfs{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.flour{background:var(--flour)}
+.pagehead{padding:clamp(48px,7vw,96px) 0 clamp(28px,4vw,48px)}
+.pagehead h1{color:var(--red);margin-bottom:16px}
+.note{font-size:16px;color:var(--soft);margin-top:14px}
 
-/* Zeiten */
-.zeiten{width:100%;border-collapse:collapse;font-size:18px;margin-bottom:22px}
-.zeiten th{text-align:left;font-weight:700;padding:9px 16px 9px 0;border-bottom:1px solid var(--line);vertical-align:top;white-space:nowrap}
-.zeiten td{padding:9px 0;border-bottom:1px solid var(--line)}
-.adr{font-size:19px;line-height:1.7}
-.adr a{font-weight:700}
-.row{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}
-dl.liefer{display:grid;grid-template-columns:auto 1fr;gap:10px 22px;margin:0}
-dl.liefer dt{font-weight:700}
-dl.liefer dd{margin:0}
-@media (max-width:520px){dl.liefer{grid-template-columns:1fr;gap:2px}dl.liefer dd{margin-bottom:10px}}
-
-footer{background:var(--ink);color:#d8cfbf;padding:48px 0 30px;font-size:16px}
-footer .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:28px}
-footer h3{color:#fff;font-size:24px}
+footer{background:var(--blue);color:#d3d8e8;padding:clamp(48px,6vw,72px) 0 34px;font-size:17px}
+footer .logo{color:#fff;font-size:72px}
+footer .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:28px;margin-top:18px}
+footer h4{margin:0 0 6px;font:700 17px/1.3 "Sofia Sans",sans-serif;color:#fff}
 footer a{color:#fff}
-footer .fine{border-top:1px solid #3d352c;margin-top:30px;padding-top:18px;font-size:14px;color:#a89d8c}
-@media (max-width:760px){footer .cols{grid-template-columns:1fr}}
+footer ul{list-style:none;margin:0;padding:0}
+footer li a{display:inline-block;padding:3px 0;text-decoration:none}
+@media (hover:hover) and (pointer:fine){footer li a:hover{text-decoration:underline}}
+footer .fine{border-top:1px solid #34437a;margin-top:34px;padding-top:18px;font-size:15px;color:#aab3cf;display:flex;flex-wrap:wrap;gap:6px 22px}
+@media (max-width:900px){footer .cols{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){footer .cols{grid-template-columns:1fr}}
+
 .callbar{display:none}
 @media (max-width:700px){
- .callbar{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:30}
- .callbar a{display:flex;align-items:center;justify-content:center;gap:8px;min-height:56px;color:#fff;text-decoration:none;font:700 17px/1.1 Karla,sans-serif;background:var(--red)}
- .callbar a+a{background:var(--green)}
- body{padding-bottom:56px}
+ .callbar{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:30;border-top:2px solid #fff}
+ .callbar a{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:60px;color:#fff;text-decoration:none;font:700 15px/1.15 "Sofia Sans",sans-serif;background:var(--red)}
+ .callbar a b{font:800 italic 24px/1 "Sofia XC",sans-serif}
+ .callbar a+a{background:var(--blue)}
+ body{padding-bottom:60px}
 }
-.legal h3{margin-top:26px}
-.legal p{font-size:17px}
+.legal{max-width:820px}
+.legal h3{margin:30px 0 8px;font-size:34px}
+.legal p{font-size:18px}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
-
-/* Kontaktzeile, Abschlussband, Footer-Navigation (Runde 2) */
-.util{background:#231d17;color:#d8cfbf;font-size:14px;line-height:1.3}
-.util .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:38px}
-.util a{color:#fff;text-decoration:none}
-@media (hover:hover) and (pointer:fine){.util a:hover{text-decoration:underline}}
-.util span+span:before,.util a+span:before{content:"";display:inline-block;width:1px;height:12px;background:currentColor;opacity:.35;margin:0 12px;vertical-align:-1px}
-@media (max-width:980px){.util{display:none}}
-.cta{background:var(--red);color:#fff;padding:clamp(44px,6vw,72px) 0}
-.cta .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:20px 40px}
-.cta h2{color:#fff;margin:0 0 6px}
-.cta p{color:#f6dcd6;margin:0;max-width:56ch}
-.cta .acts{display:flex;flex-wrap:wrap;gap:10px}
-.cta .btn.m{background:#fff;color:var(--red)}
-.cta .btn.o{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.85)}
-@media (hover:hover) and (pointer:fine){.cta .btn.m:hover{filter:brightness(.94)}.cta .btn.o:hover{background:rgba(255,255,255,.12)}}
-body[data-p=kontakt] .cta{display:none}
-footer nav.fnav ul{display:block}
-footer nav.fnav a{padding:3px 0;font-weight:400;font-size:16px;box-shadow:none}
-footer .cols{grid-template-columns:1.6fr 1fr 1fr 1fr!important}
-@media (max-width:900px){footer .cols{grid-template-columns:1fr 1fr!important}}
-@media (max-width:520px){footer .cols{grid-template-columns:1fr!important}}
 </style>
 </head>
 <body>
-<div class="util"><div class="wrap"><div><span>Montag Ruhetag</span><span>Abholung: 5 % Rabatt</span></div><div><span>Weseke <a href="tel:+4928623724">02862 3724</a></span><span>Borken <a href="tel:+4928616899929">02861 6899929</a></span></div></div></div>
 <header class="top">
  <div class="wrap">
-  <a class="logo" href="#start" aria-label="Pizzeria Verona, zur Startseite"><b>Verona</b><span>Pizzeria</span></a>
+  <a class="logo" href="#start" aria-label="Pizzeria Verona, zur Startseite">Verona</a>
   <nav id="menu" aria-label="Hauptmenü">
    <ul>
-    <li><a href="#start" data-sec="start">Start</a></li>
     <li><a href="#karte" data-sec="karte">Speisekarte</a></li>
     <li><a href="#weseke" data-sec="weseke">Weseke</a></li>
     <li><a href="#borken" data-sec="borken">Borken</a></li>
     <li><a href="#lieferung" data-sec="lieferung">Lieferung</a></li>
    </ul>
   </nav>
-  <button class="burger" aria-label="Menü" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <button class="burger" type="button" aria-label="Menü öffnen" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
  </div>
 </header>
 
@@ -193,144 +201,176 @@ footer .cols{grid-template-columns:1.6fr 1fr 1fr 1fr!important}
 <!-- START -->
 <section data-page="start">
  <div class="hero">
-  <div class="txt">
-   <h1>Pizza und Pasta aus Weseke und Borken</h1>
-   <p class="lead">Seit über 30 Jahren am Schlückersring in Weseke, dazu unser zweites Haus an der Burloer Straße in Borken. Bei uns essen, abholen oder liefern lassen.</p>
-   <div class="zettel">
-    <article>
-     <h3>Weseke</h3>
-     <p>Schlückersring 13<br>Di bis Sa ab 17 Uhr, So ab 16 Uhr</p>
-     <div class="acts">
-      <a class="btn" href="tel:+4928623724">02862 3724</a>
-      <a class="btn line" href="https://verona1.pizzeria-verona.de" rel="noopener">Online bestellen</a>
-     </div>
-    </article>
-    <article>
-     <h3>Borken</h3>
-     <p>Burloer Straße 2<br>Di bis Fr auch mittags</p>
-     <div class="acts">
-      <a class="btn green" href="tel:+4928616899929">02861 6899929</a>
-      <a class="btn line" href="https://verona2.pizzeria-verona.de" rel="noopener">Online bestellen</a>
-     </div>
-    </article>
+  <img class="pizza" src="img/pizza-rund.jpg" width="1090" height="1090" alt="Pizza Margherita von oben" fetchpriority="high">
+  <div class="wrap">
+   <div class="txt">
+    <h1 class="wordmark">Verona</h1>
+    <p class="lead">Pizzeria in Weseke und Borken. Seit über 30 Jahren am Schlückersring, dazu das zweite Haus an der Burloer Straße.</p>
+    <div class="tel">
+     <a href="tel:+4928623724"><small>Weseke, Di bis So ab dem Abend</small><b>02862 3724</b></a>
+     <a href="tel:+4928616899929"><small>Borken, Di bis Fr auch mittags</small><b>02861 6899929</b></a>
+    </div>
+    <p class="online">Lieber online? Bestellen in <a href="https://verona1.pizzeria-verona.de" rel="noopener noreferrer">Weseke</a> oder <a href="https://verona2.pizzeria-verona.de" rel="noopener noreferrer">Borken</a>. Montags ist Ruhetag.</p>
    </div>
   </div>
-  <img src="img/pexels-905847.jpg" width="1400" height="935" alt="Frisch gebackene Pizza auf der Schaufel vor dem Ofen" fetchpriority="high">
+ </div>
+
+ <div class="band">
+  <div class="wrap">
+   <p>Selbst abholen, <span>5&nbsp;% sparen.</span></p>
+   <p class="small">Das gilt für jede Außer-Haus-Bestellung, die Sie selbst abholen. Anrufen oder online bestellen und zur genannten Zeit vorbeikommen.</p>
+  </div>
  </div>
 
  <div class="sec">
-  <div class="wrap cols2">
+  <div class="wrap sizes">
    <div>
-    <h2>Ein paar Klassiker</h2>
-    <ul class="grossen" aria-label="Pizzagrößen">
-     <li><i style="width:14px;height:14px"></i>Klein, ca. 20 cm</li>
-     <li><i style="width:19px;height:19px"></i>Groß, ca. 26 cm</li>
-     <li><i style="width:28px;height:28px"></i>Family, ca. 50 cm</li>
-    </ul>
+    <h2>Klein, groß oder richtig groß</h2>
+    <p>Jede Pizza gibt es in drei Größen. Die Family-Pizza misst 50 Zentimeter und ist damit fast viermal so viel Pizza wie die große.</p>
+    <p class="soft small">Die drei Kreise sind im richtigen Verhältnis zueinander gezeichnet. Die Preise gelten für die Margherita.</p>
+   </div>
+   <div class="plates" aria-hidden="false">
+    <figure style="--s:.4"><img src="img/pizza-rund.jpg" width="1090" height="1090" alt="" loading="lazy"><figcaption><b>20&nbsp;cm</b>Klein<br>4,80&nbsp;€</figcaption></figure>
+    <figure style="--s:.52"><img src="img/pizza-rund.jpg" width="1090" height="1090" alt="" loading="lazy"><figcaption><b>26&nbsp;cm</b>Groß<br>7,60&nbsp;€</figcaption></figure>
+    <figure style="--s:1"><img src="img/pizza-rund.jpg" width="1090" height="1090" alt="" loading="lazy"><figcaption><b>50&nbsp;cm</b>Family<br>29,40&nbsp;€</figcaption></figure>
+   </div>
+  </div>
+ </div>
+
+ <div class="sec flour">
+  <div class="wrap karte-grid">
+   <div>
+    <h2>Was oft auf dem Zettel steht</h2>
+    <p class="soft">Mit Bestellnummer aus unserer Karte. Außer-Haus-Preise in Euro, gültig ab Oktober 2026.</p>
+    <div class="karte">
+     <div class="head" aria-hidden="true"><span></span><span></span><span>klein</span><span>groß</span><span>Family</span></div>
+    </div>
     <ul class="karte">
-     <li><div class="z"><span class="nr">1</span><span class="n">Margherita</span><span class="dots"></span><span class="p"><small>kl.</small>4,80<small>gr.</small>7,60<small>Fam.</small>29,40</span></div><em>Käse</em></li>
-     <li><div class="z"><span class="nr">7</span><span class="n">Salami</span><span class="dots"></span><span class="p"><small>kl.</small>6,10<small>gr.</small>9,10<small>Fam.</small>36,30</span></div><em>Käse, Salami</em></li>
-     <li><div class="z"><span class="nr">11</span><span class="n">Hawaii</span><span class="dots"></span><span class="p"><small>kl.</small>6,70<small>gr.</small>9,80<small>Fam.</small>38,90</span></div><em>Käse, Kochschinken, Ananas</em></li>
-     <li><div class="z"><span class="nr">60</span><span class="n">Parma e Rucola</span><span class="dots"></span><span class="p"><small>kl.</small>8,60<small>gr.</small>12,90<small>Fam.</small>52,00</span></div><em>Mozzarella, Parmaschinken, Rucola, Parmesan</em></li>
+     <li><span class="nr">1</span><div><h3>Margherita</h3><p>Käse</p></div><span class="prs"><span class="pr" data-l="klein">4,80</span><span class="pr" data-l="groß">7,60</span><span class="pr" data-l="Family">29,40</span></span></li>
+     <li><span class="nr">7</span><div><h3>Salami</h3><p>Käse, Salami</p></div><span class="prs"><span class="pr" data-l="klein">6,10</span><span class="pr" data-l="groß">9,10</span><span class="pr" data-l="Family">36,30</span></span></li>
+     <li><span class="nr">11</span><div><h3>Hawaii</h3><p>Käse, Kochschinken, Ananas</p></div><span class="prs"><span class="pr" data-l="klein">6,70</span><span class="pr" data-l="groß">9,80</span><span class="pr" data-l="Family">38,90</span></span></li>
+     <li><span class="nr">49</span><div><h3>Gyros</h3><p>Käse, Gyros, Zwiebeln, Jalapeños, frische Tomaten, Knoblauchsauce</p></div><span class="prs"><span class="pr" data-l="klein">9,30</span><span class="pr" data-l="groß">12,90</span><span class="pr" data-l="Family">51,00</span></span></li>
+     <li><span class="nr">60</span><div><h3>Parma e Rucola</h3><p>Mozzarella, Parmaschinken, Rucola, Parmesan</p></div><span class="prs"><span class="pr" data-l="klein">8,60</span><span class="pr" data-l="groß">12,90</span><span class="pr" data-l="Family">52,00</span></span></li>
     </ul>
-    <p class="note" style="margin-top:14px">Außer-Haus-Preise in Euro, gültig ab Oktober 2026.</p>
-    <a class="btn line" href="#karte">Ganze Speisekarte</a>
+    <div class="row"><a class="btn blue" href="#karte">Ganze Speisekarte</a></div>
    </div>
-   <img class="ph tall" src="img/pexels-3343627.jpg" width="1200" height="1800" alt="Pizza im Ofen" loading="lazy">
-  </div>
- </div>
-
- <div class="sec alt">
-  <div class="wrap split">
-   <div class="hinweis">
-    <h2>Selbst abholen spart 5 %</h2>
-    <p>Auf jede selbst abgeholte Außer-Haus-Bestellung gibt es 5 % Rabatt. Einfach anrufen oder online bestellen und zur angegebenen Zeit vorbeikommen.</p>
-   </div>
-   <div>
-    <h2>Lieber liefern lassen?</h2>
-    <p>Von Weseke aus liefern wir nach Weseke, Ramsdorf, Südlohn, Burlo und Oeding. Von Borken aus nach Borken, Hoxfeld und Marbeck.</p>
-    <p>Mindestbestellwert 25 €, ab 35 € frei Haus.</p>
-    <a class="btn line" href="#lieferung">Liefergebiete und Zeiten</a>
-   </div>
+   <img class="photo" src="img/teig.jpg" width="1100" height="1956" alt="Hände ziehen einen Pizzateig auseinander" loading="lazy">
   </div>
  </div>
 
  <div class="sec">
-  <div class="wrap split">
-   <img class="ph" src="img/pexels-29775269.jpg" width="1200" height="1799" alt="Gedeckte Holztische in einem Restaurant" loading="lazy">
-   <div>
-    <h2>Im Restaurant essen</h2>
-    <p>In Weseke haben wir gut 40 Plätze, im Sommer kommt die Terrasse dazu. Einen Tisch reservieren Sie am besten telefonisch.</p>
-    <p>Auf Wunsch machen wir jedes Gericht mit Knoblauch, Chili oder Tabasco. Alle Pizzen gibt es gegen Aufpreis auch mit Dinkel-Vollkornteig, Rigatoni auch glutenfrei.</p>
-    <a class="btn line" href="#weseke">Zum Restaurant in Weseke</a>
+  <div class="wrap">
+   <h2>Zwei Häuser</h2>
+   <div class="haeuser">
+    <div class="haus">
+     <h3>Weseke</h3>
+     <address>Schlückersring 13, 46325 Borken-Weseke<br>Restaurant mit gut 40 Plätzen und Terrasse</address>
+     <table class="zeiten">
+      <tr><th>Montag</th><td>Ruhetag</td></tr>
+      <tr><th>Di bis Sa</th><td>17 bis 22 Uhr</td></tr>
+      <tr><th>So und Feiertag</th><td>16 bis 22 Uhr</td></tr>
+     </table>
+     <p class="small soft">Liefert nach Weseke, Ramsdorf, Südlohn, Burlo und Oeding.</p>
+     <div class="row"><a class="btn" href="tel:+4928623724">02862 3724 anrufen</a><a class="btn ghost" href="#weseke">Mehr zu Weseke</a></div>
+    </div>
+    <div class="haus">
+     <h3>Borken</h3>
+     <address>Burloer Straße 2, 46325 Borken<br>Dienstag bis Freitag auch mittags</address>
+     <table class="zeiten">
+      <tr><th>Montag</th><td>Ruhetag</td></tr>
+      <tr><th>Di bis Fr</th><td>11.30 bis 14 Uhr, 17 bis 22 Uhr</td></tr>
+      <tr><th>Sa</th><td>17 bis 22 Uhr</td></tr>
+      <tr><th>So und Feiertag</th><td>16 bis 22 Uhr</td></tr>
+     </table>
+     <p class="small soft">Liefert nach Borken, Hoxfeld und Marbeck.</p>
+     <div class="row"><a class="btn blue" href="tel:+4928616899929">02861 6899929 anrufen</a><a class="btn ghost" href="#borken">Mehr zu Borken</a></div>
+    </div>
    </div>
+  </div>
+ </div>
+
+ <img class="wide" src="img/restaurant.jpg" width="1200" height="1799" alt="Gedeckte Holztische in einem Restaurant" loading="lazy">
+
+ <div class="sec">
+  <div class="wrap split">
+   <div>
+    <h2>Wie Sie es mögen</h2>
+    <p>Auf Wunsch machen wir jedes Gericht mit Knoblauch, Chili oder Tabasco. Alle Pizzen gibt es gegen Aufpreis mit Dinkel-Vollkornteig, die Rigatoni auch glutenfrei.</p>
+    <p>Liefern lassen geht ab 25 € Bestellwert. Ab 35 € kostet die Anfahrt nichts.</p>
+    <div class="row"><a class="btn ghost" href="#lieferung">Liefergebiete und Zeiten</a></div>
+   </div>
+   <img class="ph" src="img/pizza-geschnitten.jpg" width="1400" height="1750" alt="Geschnittene Pizza Margherita auf einem Holzbrett" loading="lazy">
   </div>
  </div>
 </section>
 
 <!-- SPEISEKARTE -->
 <section data-page="karte" hidden>
- <div class="sec" style="padding-bottom:30px">
+ <div class="pagehead">
   <div class="wrap">
-   <h1 style="margin-bottom:14px">Speisekarte</h1>
+   <h1>Speisekarte</h1>
    <p class="lead">Ein Auszug. Die komplette Karte mit allen Pizzen, Wraps, Salaten und Getränken gibt es als PDF.</p>
-   <div class="pdfs">
+   <div class="row">
     <a class="btn" href="karte-weseke.pdf">Karte Weseke (PDF)</a>
-    <a class="btn green" href="karte-borken.pdf">Karte Borken (PDF)</a>
+    <a class="btn blue" href="karte-borken.pdf">Karte Borken (PDF)</a>
    </div>
-   <p class="note" style="margin-top:14px">Außer-Haus-Preise in Euro, gültig ab Oktober 2026. Die Preise für den Verzehr im Restaurant stehen in der Karte vor Ort. Zusatzstoffe und Allergene: Informationsmappe im Restaurant, auf Nachfrage.</p>
+   <p class="note">Außer-Haus-Preise in Euro, gültig ab Oktober 2026, in beiden Häusern gleich. Die Preise für den Verzehr im Restaurant stehen in der Karte vor Ort. Zusatzstoffe und Allergene: Informationsmappe im Restaurant, auf Nachfrage.</p>
   </div>
  </div>
 
- <div class="sec" style="padding-top:20px">
-  <div class="wrap cols2">
-   <div>
-    <h2>Pizza</h2>
-    <ul class="grossen" aria-label="Pizzagrößen">
-     <li><i style="width:14px;height:14px"></i>Klein, ca. 20 cm</li>
-     <li><i style="width:19px;height:19px"></i>Groß, ca. 26 cm</li>
-     <li><i style="width:28px;height:28px"></i>Family, ca. 50 cm</li>
-    </ul>
-    <ul class="karte">
-     <li><div class="z"><span class="nr">1</span><span class="n">Margherita</span><span class="dots"></span><span class="p">4,80 · 7,60 · 29,40</span></div><em>Käse</em></li>
-     <li><div class="z"><span class="nr">6</span><span class="n">Funghi</span><span class="dots"></span><span class="p">5,20 · 8,00 · 31,50</span></div><em>Käse, Champignons</em></li>
-     <li><div class="z"><span class="nr">7</span><span class="n">Salami</span><span class="dots"></span><span class="p">6,10 · 9,10 · 36,30</span></div><em>Käse, Salami</em></li>
-     <li><div class="z"><span class="nr">9</span><span class="n">Tonno</span><span class="dots"></span><span class="p">6,70 · 10,70 · 40,50</span></div><em>Käse, Thunfisch</em></li>
-     <li><div class="z"><span class="nr">17</span><span class="n">Quattro Stagioni</span><span class="dots"></span><span class="p">7,60 · 11,30 · 45,20</span></div><em>Käse, Kochschinken, Thunfisch, Champignons, Paprika</em></li>
-     <li><div class="z"><span class="nr">19</span><span class="n">Calzone</span><span class="dots"></span><span class="p">groß 11,40</span></div><em>Käse, Kochschinken, Champignons, Thunfisch, Artischocken</em></li>
-     <li><div class="z"><span class="nr">49</span><span class="n">Gyros</span><span class="dots"></span><span class="p">9,30 · 12,90 · 51,00</span></div><em>Käse, Gyros, Zwiebeln, Jalapeños, frische Tomaten, Knoblauchsauce</em></li>
-     <li><div class="z"><span class="nr">50</span><span class="n">Mozzarella</span><span class="dots"></span><span class="p">6,70 · 9,80 · 38,90</span></div><em>Käse, frische Tomaten, Mozzarella, Basilikum</em></li>
-     <li><div class="z"><span class="nr">53</span><span class="n">Quattro Formaggi</span><span class="dots"></span><span class="p">6,70 · 10,40 · 41,50</span></div><em>Vier verschiedene Käsesorten</em></li>
-     <li><div class="z"><span class="nr">60</span><span class="n">Parma e Rucola</span><span class="dots"></span><span class="p">8,60 · 12,90 · 52,00</span></div><em>Mozzarella, Parmaschinken, Rucola, Parmesan</em></li>
-     <li><div class="z"><span class="nr">63</span><span class="n">Salmone</span><span class="dots"></span><span class="p">10,90 · 13,90 · 56,20</span></div><em>Käse, Wildlachs, Spinat, Knoblauch</em></li>
-    </ul>
-    <p class="note" style="margin-top:12px">Jeder weitere Belag klein 1,40, groß 2,00. Dinkel-Vollkornteig gegen Aufpreis.</p>
-   </div>
+ <div class="sec flour" style="padding-top:clamp(48px,6vw,80px)">
+  <div class="wrap">
+   <h2>Pizza</h2>
+   <p class="soft">Klein ca. 20 cm, groß ca. 26 cm, Family ca. 50 cm. Jeder weitere Belag klein 1,40, groß 2,00. Dinkel-Vollkornteig gegen Aufpreis.</p>
+   <div class="karte"><div class="head" aria-hidden="true"><span></span><span></span><span>klein</span><span>groß</span><span>Family</span></div></div>
+   <ul class="karte">
+    <li><span class="nr">1</span><div><h3>Margherita</h3><p>Käse</p></div><span class="prs"><span class="pr" data-l="klein">4,80</span><span class="pr" data-l="groß">7,60</span><span class="pr" data-l="Family">29,40</span></span></li>
+    <li><span class="nr">6</span><div><h3>Funghi</h3><p>Käse, Champignons</p></div><span class="prs"><span class="pr" data-l="klein">5,20</span><span class="pr" data-l="groß">8,00</span><span class="pr" data-l="Family">31,50</span></span></li>
+    <li><span class="nr">7</span><div><h3>Salami</h3><p>Käse, Salami</p></div><span class="prs"><span class="pr" data-l="klein">6,10</span><span class="pr" data-l="groß">9,10</span><span class="pr" data-l="Family">36,30</span></span></li>
+    <li><span class="nr">9</span><div><h3>Tonno</h3><p>Käse, Thunfisch</p></div><span class="prs"><span class="pr" data-l="klein">6,70</span><span class="pr" data-l="groß">10,70</span><span class="pr" data-l="Family">40,50</span></span></li>
+    <li><span class="nr">11</span><div><h3>Hawaii</h3><p>Käse, Kochschinken, Ananas</p></div><span class="prs"><span class="pr" data-l="klein">6,70</span><span class="pr" data-l="groß">9,80</span><span class="pr" data-l="Family">38,90</span></span></li>
+    <li><span class="nr">17</span><div><h3>Quattro Stagioni</h3><p>Käse, Kochschinken, Thunfisch, Champignons, Paprika</p></div><span class="prs"><span class="pr" data-l="klein">7,60</span><span class="pr" data-l="groß">11,30</span><span class="pr" data-l="Family">45,20</span></span></li>
+    <li><span class="nr">19</span><div><h3>Calzone</h3><p>Käse, Kochschinken, Champignons, Thunfisch, Artischocken. Nur groß.</p></div><span class="prs"><span class="pr" data-l="klein"></span><span class="pr" data-l="groß">11,40</span><span class="pr" data-l="Family"></span></span></li>
+    <li><span class="nr">49</span><div><h3>Gyros</h3><p>Käse, Gyros, Zwiebeln, Jalapeños, frische Tomaten, Knoblauchsauce</p></div><span class="prs"><span class="pr" data-l="klein">9,30</span><span class="pr" data-l="groß">12,90</span><span class="pr" data-l="Family">51,00</span></span></li>
+    <li><span class="nr">50</span><div><h3>Mozzarella</h3><p>Käse, frische Tomaten, Mozzarella, Basilikum</p></div><span class="prs"><span class="pr" data-l="klein">6,70</span><span class="pr" data-l="groß">9,80</span><span class="pr" data-l="Family">38,90</span></span></li>
+    <li><span class="nr">53</span><div><h3>Quattro Formaggi</h3><p>Vier verschiedene Käsesorten</p></div><span class="prs"><span class="pr" data-l="klein">6,70</span><span class="pr" data-l="groß">10,40</span><span class="pr" data-l="Family">41,50</span></span></li>
+    <li><span class="nr">60</span><div><h3>Parma e Rucola</h3><p>Mozzarella, Parmaschinken, Rucola, Parmesan</p></div><span class="prs"><span class="pr" data-l="klein">8,60</span><span class="pr" data-l="groß">12,90</span><span class="pr" data-l="Family">52,00</span></span></li>
+    <li><span class="nr">63</span><div><h3>Salmone</h3><p>Käse, Wildlachs, Spinat, Knoblauch</p></div><span class="prs"><span class="pr" data-l="klein">10,90</span><span class="pr" data-l="groß">13,90</span><span class="pr" data-l="Family">56,20</span></span></li>
+   </ul>
+  </div>
+ </div>
+
+ <div class="sec">
+  <div class="wrap split" style="align-items:start">
    <div>
     <h2>Pasta</h2>
-    <ul class="karte">
-     <li><div class="z"><span class="nr">101</span><span class="n">Spaghetti Bolognese</span><span class="dots"></span><span class="p">7,80</span></div><em>mit Hackfleischsoße</em></li>
-     <li><div class="z"><span class="nr">103</span><span class="n">Spaghetti con Pesto</span><span class="dots"></span><span class="p">8,80</span></div><em>mit hausgemachtem Pesto und Parmesan</em></li>
-     <li><div class="z"><span class="nr">139</span><span class="n">Spaghetti Carbonara</span><span class="dots"></span><span class="p">11,10</span></div><em>mit Ei, Schinken, Sahnesoße, Parmesan</em></li>
-     <li><div class="z"><span class="nr">142</span><span class="n">Tortellini alla Gorgonzola</span><span class="dots"></span><span class="p">12,20</span></div><em>mit Schinken-Sahnesoße, mit vier Käsesorten überbacken</em></li>
-     <li><div class="z"><span class="nr">137</span><span class="n">Lasagne al Forno</span><span class="dots"></span><span class="p">11,60</span></div><em>Breitbandnudeln mit Fleischsoße, Schinken, Champignons</em></li>
-     <li><div class="z"><span class="nr">134</span><span class="n">Rigatoni al Forno</span><span class="dots"></span><span class="p">9,70</span></div><em>mit Fleischsoße, Schinken, Champignons</em></li>
+    <ul class="karte c1">
+     <li><span class="nr">101</span><div><h3>Spaghetti Bolognese</h3><p>mit Hackfleischsoße</p></div><span class="prs"><span class="pr">7,80</span></span></li>
+     <li><span class="nr">103</span><div><h3>Spaghetti con Pesto</h3><p>mit hausgemachtem Pesto und Parmesan</p></div><span class="prs"><span class="pr">8,80</span></span></li>
+     <li><span class="nr">134</span><div><h3>Rigatoni al Forno</h3><p>mit Fleischsoße, Schinken, Champignons</p></div><span class="prs"><span class="pr">9,70</span></span></li>
+     <li><span class="nr">137</span><div><h3>Lasagne al Forno</h3><p>Breitbandnudeln mit Fleischsoße, Schinken, Champignons</p></div><span class="prs"><span class="pr">11,60</span></span></li>
+     <li><span class="nr">139</span><div><h3>Spaghetti Carbonara</h3><p>mit Ei, Schinken, Sahnesoße, Parmesan</p></div><span class="prs"><span class="pr">11,10</span></span></li>
+     <li><span class="nr">142</span><div><h3>Tortellini alla Gorgonzola</h3><p>mit Schinken-Sahnesoße, mit vier Käsesorten überbacken</p></div><span class="prs"><span class="pr">12,20</span></span></li>
     </ul>
-    <p class="note" style="margin-top:12px">Rigatoni gibt es gegen Aufpreis auch glutenfrei.</p>
-
-    <h2 style="margin-top:40px">Wraps und Salate</h2>
-    <ul class="karte">
-     <li><div class="z"><span class="nr">601</span><span class="n">Hähnchen-Wrap</span><span class="dots"></span><span class="p">8,90</span></div><em>gegrillte Hähnchenbrust, Salat, Käse, Tomaten, Gurken, Knoblauchsauce</em></li>
-     <li><div class="z"><span class="nr">607</span><span class="n">Vegan-Wrap</span><span class="dots"></span><span class="p">9,50</span></div><em>Rucola, Basilikum-Pesto, Edamame, Granatapfelkerne, veganes Joghurt-Dressing</em></li>
-     <li><div class="z"><span class="nr">244</span><span class="n">Chefsalat</span><span class="dots"></span><span class="p">5,60 · 7,90</span></div><em>Mais, Zwiebeln, frische Paprika, Käse</em></li>
-     <li><div class="z"><span class="nr">249</span><span class="n">Fitness-Salat</span><span class="dots"></span><span class="p">8,70 · 11,60</span></div><em>Thunfisch, Ei, Paprika, gegrillte Hähnchenbrust, Joghurt-Dill-Sauce</em></li>
+    <p class="note">Rigatoni gibt es gegen Aufpreis auch glutenfrei.</p>
+   </div>
+   <div>
+    <h2>Wraps</h2>
+    <ul class="karte c1">
+     <li><span class="nr">601</span><div><h3>Hähnchen-Wrap</h3><p>gegrillte Hähnchenbrust, Salat, Käse, Tomaten, Gurken, Knoblauchsauce</p></div><span class="prs"><span class="pr">8,90</span></span></li>
+     <li><span class="nr">607</span><div><h3>Vegan-Wrap</h3><p>Rucola, Basilikum-Pesto, Edamame, Granatapfelkerne, veganes Joghurt-Dressing</p></div><span class="prs"><span class="pr">9,50</span></span></li>
     </ul>
-
-    <h2 style="margin-top:40px">Zum Schluss</h2>
-    <ul class="karte">
-     <li><div class="z"><span class="nr">400</span><span class="n">Tiramisu</span><span class="dots"></span><span class="p">5,30</span></div></li>
-     <li><div class="z"><span class="nr">401</span><span class="n">Cheesecake</span><span class="dots"></span><span class="p">5,30</span></div><em>mit Erdbeersauce</em></li>
-     <li><div class="z"><span class="nr">410</span><span class="n">Zimtis</span><span class="dots"></span><span class="p">4,80</span></div><em>gebackene Teigschnecken mit Zimt und Zucker</em></li>
+    <h2 style="margin-top:48px">Salate</h2>
+    <div class="karte c2"><div class="head" aria-hidden="true"><span></span><span></span><span>klein</span><span>groß</span></div></div>
+    <ul class="karte c2">
+     <li><span class="nr">244</span><div><h3>Chefsalat</h3><p>Mais, Zwiebeln, frische Paprika, Käse</p></div><span class="prs"><span class="pr" data-l="klein">5,60</span><span class="pr" data-l="groß">7,90</span></span></li>
+     <li><span class="nr">249</span><div><h3>Fitness-Salat</h3><p>Thunfisch, Ei, Paprika, gegrillte Hähnchenbrust, Joghurt-Dill-Sauce</p></div><span class="prs"><span class="pr" data-l="klein">8,70</span><span class="pr" data-l="groß">11,60</span></span></li>
+    </ul>
+    <h2 style="margin-top:48px">Zum Schluss</h2>
+    <ul class="karte c1">
+     <li><span class="nr">400</span><div><h3>Tiramisu</h3></div><span class="prs"><span class="pr">5,30</span></span></li>
+     <li><span class="nr">401</span><div><h3>Cheesecake</h3><p>mit Erdbeersauce</p></div><span class="prs"><span class="pr">5,30</span></span></li>
+     <li><span class="nr">410</span><div><h3>Zimtis</h3><p>gebackene Teigschnecken mit Zimt und Zucker</p></div><span class="prs"><span class="pr">4,80</span></span></li>
     </ul>
    </div>
   </div>
@@ -339,23 +379,23 @@ footer .cols{grid-template-columns:1.6fr 1fr 1fr 1fr!important}
 
 <!-- WESEKE -->
 <section data-page="weseke" hidden>
- <div class="sec">
+ <div class="pagehead">
   <div class="wrap split">
    <div>
-    <h1 style="margin-bottom:14px">Verona in Weseke</h1>
-    <p class="lead">Unser Stammhaus am Schlückersring. Restaurant mit gut 40 Plätzen und Terrasse, dazu Abholung und Lieferung.</p>
-    <p class="adr">Schlückersring 13<br>46325 Borken-Weseke<br>Telefon <a href="tel:+4928623724">02862 3724</a></p>
+    <h1>Verona in Weseke</h1>
+    <p class="lead">Das Stammhaus am Schlückersring. Restaurant mit gut 40 Plätzen und Terrasse, dazu Abholung und Lieferung.</p>
+    <p>Schlückersring 13<br>46325 Borken-Weseke</p>
     <div class="row">
-     <a class="btn" href="tel:+4928623724">Anrufen</a>
-     <a class="btn line" href="https://verona1.pizzeria-verona.de" rel="noopener">Online bestellen</a>
-     <a class="btn line" href="https://www.google.com/maps/search/?api=1&query=Schl%C3%BCckersring+13%2C+46325+Borken" rel="noopener" target="_blank">Route planen</a>
+     <a class="btn" href="tel:+4928623724">02862 3724 anrufen</a>
+     <a class="btn ghost" href="https://verona1.pizzeria-verona.de" rel="noopener noreferrer">Online bestellen</a>
+     <a class="btn ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Schl%C3%BCckersring+13%2C+46325+Borken" rel="noopener noreferrer" target="_blank">Route planen</a>
     </div>
    </div>
-   <img class="ph" src="img/pexels-36028724.jpg" width="1400" height="933" alt="Gedeckte Tische mit weißen Tischdecken in einem Restaurant" loading="lazy">
+   <img class="ph" src="img/tische.jpg" width="1400" height="933" alt="Gedeckte Tische mit weißen Tischdecken in einem Restaurant" loading="lazy">
   </div>
  </div>
- <div class="sec alt">
-  <div class="wrap cols2">
+ <div class="sec flour">
+  <div class="wrap split" style="align-items:start">
    <div>
     <h2>Öffnungszeiten</h2>
     <table class="zeiten">
@@ -363,6 +403,7 @@ footer .cols{grid-template-columns:1.6fr 1fr 1fr 1fr!important}
      <tr><th>Dienstag bis Samstag</th><td>17 bis 22 Uhr</td></tr>
      <tr><th>Sonntag und Feiertag</th><td>16 bis 22 Uhr</td></tr>
     </table>
+    <p class="small soft">Einen Tisch reservieren Sie am besten telefonisch.</p>
    </div>
    <div>
     <h2>Lieferung ab Weseke</h2>
@@ -379,23 +420,23 @@ footer .cols{grid-template-columns:1.6fr 1fr 1fr 1fr!important}
 
 <!-- BORKEN -->
 <section data-page="borken" hidden>
- <div class="sec">
+ <div class="pagehead">
   <div class="wrap split">
    <div>
-    <h1 style="margin-bottom:14px">Verona in Borken</h1>
-    <p class="lead">Unser zweites Haus an der Burloer Straße. Dienstag bis Freitag auch mittags geöffnet.</p>
-    <p class="adr">Burloer Straße 2<br>46325 Borken<br>Telefon <a href="tel:+4928616899929">02861 6899929</a></p>
+    <h1>Verona in Borken</h1>
+    <p class="lead">Das zweite Haus an der Burloer Straße. Dienstag bis Freitag auch mittags geöffnet.</p>
+    <p>Burloer Straße 2<br>46325 Borken</p>
     <div class="row">
-     <a class="btn green" href="tel:+4928616899929">Anrufen</a>
-     <a class="btn line" href="https://verona2.pizzeria-verona.de" rel="noopener">Online bestellen</a>
-     <a class="btn line" href="https://www.google.com/maps/search/?api=1&query=Burloer+Stra%C3%9Fe+2%2C+46325+Borken" rel="noopener" target="_blank">Route planen</a>
+     <a class="btn blue" href="tel:+4928616899929">02861 6899929 anrufen</a>
+     <a class="btn ghost" href="https://verona2.pizzeria-verona.de" rel="noopener noreferrer">Online bestellen</a>
+     <a class="btn ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Burloer+Stra%C3%9Fe+2%2C+46325+Borken" rel="noopener noreferrer" target="_blank">Route planen</a>
     </div>
    </div>
-   <img class="ph" src="img/pexels-2433978.jpg" width="1400" height="930" alt="Teller Pasta auf einem gedeckten Tisch" loading="lazy">
+   <img class="ph" src="img/pizza-geschnitten.jpg" width="1400" height="1750" alt="Geschnittene Pizza Margherita auf einem Holzbrett" loading="lazy">
   </div>
  </div>
- <div class="sec alt">
-  <div class="wrap cols2">
+ <div class="sec flour">
+  <div class="wrap split" style="align-items:start">
    <div>
     <h2>Öffnungszeiten</h2>
     <table class="zeiten">
@@ -420,52 +461,49 @@ footer .cols{grid-template-columns:1.6fr 1fr 1fr 1fr!important}
 
 <!-- LIEFERUNG -->
 <section data-page="lieferung" hidden>
- <div class="sec">
+ <div class="pagehead">
   <div class="wrap">
-   <h1 style="margin-bottom:14px">Lieferung und Abholung</h1>
-   <p class="lead">Bestellen Sie bei dem Haus, das für Ihren Ort zuständig ist. Telefonisch oder online.</p>
+   <h1>Lieferung und Abholung</h1>
+   <p class="lead">Bestellen Sie bei dem Haus, das für Ihren Ort zuständig ist, telefonisch oder online.</p>
   </div>
  </div>
- <div class="sec alt" style="padding-top:clamp(40px,5vw,64px)">
-  <div class="wrap cols2">
-   <div>
-    <h2>Aus Weseke</h2>
-    <p>Weseke, Ramsdorf, Südlohn, Burlo und Oeding</p>
-    <dl class="liefer">
-     <dt>Zeiten</dt><dd>Di bis Sa 17 bis 22 Uhr<br>So und Feiertag 16 bis 21.30 Uhr</dd>
-     <dt>Anfahrt</dt><dd>3,00 € in Weseke, 3,50 € außerhalb</dd>
-    </dl>
-    <div class="row"><a class="btn" href="tel:+4928623724">02862 3724</a><a class="btn line" href="https://verona1.pizzeria-verona.de" rel="noopener">Online bestellen</a></div>
-   </div>
-   <div>
-    <h2>Aus Borken</h2>
-    <p>Borken, Hoxfeld und Marbeck</p>
-    <dl class="liefer">
-     <dt>Zeiten</dt><dd>Di bis Fr 12 bis 13.45 Uhr und 17.30 bis 22 Uhr<br>Sa 17 bis 22 Uhr<br>So und Feiertag 16 bis 21.30 Uhr</dd>
-     <dt>Anfahrt</dt><dd>3,00 € in Borken, 3,50 € außerhalb</dd>
-    </dl>
-    <div class="row"><a class="btn green" href="tel:+4928616899929">02861 6899929</a><a class="btn line" href="https://verona2.pizzeria-verona.de" rel="noopener">Online bestellen</a></div>
+ <div class="sec flour" style="padding-top:clamp(40px,5vw,64px)">
+  <div class="wrap">
+   <div class="haeuser">
+    <div class="haus">
+     <h3>Aus Weseke</h3>
+     <p>Weseke, Ramsdorf, Südlohn, Burlo und Oeding</p>
+     <dl class="liefer">
+      <dt>Zeiten</dt><dd>Di bis Sa 17 bis 22 Uhr<br>So und Feiertag 16 bis 21.30 Uhr</dd>
+      <dt>Anfahrt</dt><dd>3,00 € in Weseke, 3,50 € außerhalb</dd>
+     </dl>
+     <div class="row"><a class="btn" href="tel:+4928623724">02862 3724 anrufen</a><a class="btn ghost" href="https://verona1.pizzeria-verona.de" rel="noopener noreferrer">Online bestellen</a></div>
+    </div>
+    <div class="haus">
+     <h3>Aus Borken</h3>
+     <p>Borken, Hoxfeld und Marbeck</p>
+     <dl class="liefer">
+      <dt>Zeiten</dt><dd>Di bis Fr 12 bis 13.45 Uhr und 17.30 bis 22 Uhr<br>Sa 17 bis 22 Uhr<br>So und Feiertag 16 bis 21.30 Uhr</dd>
+      <dt>Anfahrt</dt><dd>3,00 € in Borken, 3,50 € außerhalb</dd>
+     </dl>
+     <div class="row"><a class="btn blue" href="tel:+4928616899929">02861 6899929 anrufen</a><a class="btn ghost" href="https://verona2.pizzeria-verona.de" rel="noopener noreferrer">Online bestellen</a></div>
+    </div>
    </div>
   </div>
  </div>
- <div class="sec">
-  <div class="wrap split">
-   <div>
-    <h2>Für beide Häuser gilt</h2>
-    <p>Mindestbestellwert bei Lieferung 25 €. Ab 35 € liefern wir frei Haus.</p>
-    <p>Wer selbst abholt, bekommt 5 % Rabatt auf die Außer-Haus-Bestellung.</p>
-    <p>Montags haben beide Häuser Ruhetag.</p>
-   </div>
-   <img class="ph" src="img/pexels-1082342.jpg" width="2000" height="1333" alt="Pizza wird auf der Schaufel aus dem Ofen geholt" loading="lazy">
+ <div class="band">
+  <div class="wrap">
+   <p>Ab 35 € <span>frei Haus.</span></p>
+   <p class="small">Mindestbestellwert bei Lieferung 25 €. Wer selbst abholt, bekommt 5&nbsp;% Rabatt auf die Außer-Haus-Bestellung. Montags haben beide Häuser Ruhetag.</p>
   </div>
  </div>
 </section>
 
 <!-- IMPRESSUM -->
 <section data-page="impressum" hidden>
- <div class="sec">
-  <div class="wrap legal" style="max-width:860px">
-   <h1 style="margin-bottom:16px">Impressum</h1>
+ <div class="pagehead">
+  <div class="wrap legal">
+   <h1>Impressum</h1>
    <p>Pizzeria Verona<br>Inhaber: Marek Kaminski<br>Schlückersring 13, 46325 Borken-Weseke<br>Telefon 02862 3724<br>E-Mail <a href="mailto:info@pizzeria-verona.de">info@pizzeria-verona.de</a></p>
    <p>Zweites Haus: Burloer Straße 2, 46325 Borken, Telefon 02861 6899929</p>
    <p>USt-IdNr.: DE 157284978</p>
@@ -478,54 +516,21 @@ footer .cols{grid-template-columns:1.6fr 1fr 1fr 1fr!important}
  </div>
 </section>
 </main>
-<section class="cta" aria-label="Kontakt aufnehmen">
- <div class="wrap">
-  <div><h2>Hunger?</h2><p>Rufen Sie das Haus in Ihrer Nähe an oder bestellen Sie online. Ab 35 € liefern wir frei Haus.</p></div>
-  <div class="acts"><a class="btn m" href="tel:+4928623724">Weseke anrufen</a><a class="btn o" href="tel:+4928616899929">Borken anrufen</a></div>
- </div>
-</section>
-
 
 <footer>
  <div class="wrap">
+  <a class="logo" href="#start" aria-label="Pizzeria Verona, zur Startseite">Verona</a>
   <div class="cols">
-   <div><h3>Pizzeria Verona</h3><p>Pizza, Pasta, Salate und Wraps. Montag Ruhetag.</p><p><a href="mailto:info@pizzeria-verona.de">info@pizzeria-verona.de</a></p></div>
-   <div><h3>Seiten</h3><nav class="fnav" aria-label="Fußzeile"><ul style="list-style:none;margin:0;padding:0"><li><a href="#start">Start</a></li><li><a href="#karte">Speisekarte</a></li><li><a href="#weseke">Weseke</a></li><li><a href="#borken">Borken</a></li><li><a href="#lieferung">Lieferung</a></li><li><a href="#impressum">Impressum</a></li></ul></nav></div>
-   <div><h3>Weseke</h3><p>Schlückersring 13<br><a href="tel:+4928623724">02862 3724</a></p></div>
-   <div><h3>Borken</h3><p>Burloer Straße 2<br><a href="tel:+4928616899929">02861 6899929</a></p></div>
+   <div><p>Pizza, Pasta, Salate und Wraps in Weseke und Borken. Montag Ruhetag.</p><p><a href="mailto:info@pizzeria-verona.de">info@pizzeria-verona.de</a></p></div>
+   <div><h4>Seiten</h4><ul><li><a href="#karte">Speisekarte</a></li><li><a href="#weseke">Weseke</a></li><li><a href="#borken">Borken</a></li><li><a href="#lieferung">Lieferung</a></li></ul></div>
+   <div><h4>Weseke</h4><p>Schlückersring 13<br><a href="tel:+4928623724">02862 3724</a></p></div>
+   <div><h4>Borken</h4><p>Burloer Straße 2<br><a href="tel:+4928616899929">02861 6899929</a></p></div>
   </div>
-  <div class="fine">© <span data-year>2026</span> Pizzeria Verona · <a href="#impressum">Impressum</a> · <a href="#datenschutz">Datenschutz</a></div>
+  <div class="fine"><span>© <span data-year>2026</span> Pizzeria Verona</span><a href="#impressum">Impressum</a><a href="#datenschutz">Datenschutz</a></div>
  </div>
 </footer>
-<div class="callbar"><a href="tel:+4928623724">Weseke anrufen</a><a href="tel:+4928616899929">Borken anrufen</a></div>
+<div class="callbar"><a href="tel:+4928623724">Weseke anrufen<b>02862 3724</b></a><a href="tel:+4928616899929">Borken anrufen<b>02861 6899929</b></a></div>
 
-<script>
-{
-document.querySelectorAll('[data-year]').forEach(s=>s.textContent=new Date().getFullYear());
-const NAME='Pizzeria Verona';
-const TITLE={start:'Pizza und Pasta in Weseke und Borken',karte:'Speisekarte',weseke:'Restaurant in Weseke',borken:'Pizzeria in Borken',lieferung:'Lieferung und Abholung',impressum:'Impressum und Datenschutz'};
-const DESC={start:'Pizzeria Verona in Borken-Weseke und Borken: Pizza, Pasta, Salate und Wraps. Im Restaurant essen, abholen oder liefern lassen. Weseke 02862 3724, Borken 02861 6899929.',
-karte:'Speisekarte der Pizzeria Verona: Pizza in drei Größen bis 50 cm, Pasta, Wraps, Salate und Desserts. Komplette Karte als PDF.',
-weseke:'Pizzeria Verona Weseke, Schlückersring 13: Restaurant mit Terrasse, Abholung und Lieferung nach Weseke, Ramsdorf, Südlohn, Burlo und Oeding. Tel. 02862 3724.',
-borken:'Pizzeria Verona Borken, Burloer Straße 2: Dienstag bis Freitag auch mittags. Lieferung nach Borken, Hoxfeld und Marbeck. Tel. 02861 6899929.',
-lieferung:'Liefergebiete, Lieferzeiten und Preise der Pizzeria Verona. Mindestbestellwert 25 Euro, ab 35 Euro frei Haus, 5 Prozent Rabatt bei Abholung.',
-impressum:'Impressum und Datenschutz der Pizzeria Verona, Inhaber Marek Kaminski, Borken-Weseke.'};
-const md=document.querySelector('meta[name=description]');
-const pages=[...document.querySelectorAll('[data-page]')];
-const menu=document.getElementById('menu'),burger=document.querySelector('.burger');
-function show(){
- let h=location.hash.slice(1)||'start';const anchor=h==='datenschutz'?h:null;
- if(h==='datenschutz')h='impressum';
- if(!pages.some(p=>p.dataset.page===h))h='start';
- pages.forEach(p=>p.hidden=p.dataset.page!==h);document.body.dataset.p=h;
- menu.querySelectorAll('a[data-sec]').forEach(a=>a.dataset.sec===h?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
- document.title=NAME+' · '+TITLE[h];md.setAttribute('content',DESC[h]);
- menu.classList.remove('open');burger.setAttribute('aria-expanded','false');
- if(anchor){document.getElementById(anchor).scrollIntoView()}else window.scrollTo(0,0);
-}
-window.addEventListener('hashchange',show);show();
-burger.addEventListener('click',()=>{const o=menu.classList.toggle('open');burger.setAttribute('aria-expanded',o)});
-}
-</script>
+<script src="js/seite.js" defer></script>
 </body>
 </html>
