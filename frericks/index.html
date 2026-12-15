@@ -2,6 +2,8 @@
 <html lang="de">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>Frericks Bauunternehmen · Rohbau und Umbau aus Borken</title>
@@ -386,13 +388,13 @@ footer .cols{grid-template-columns:1.6fr 1fr 1fr 1fr!important}
     <h2>Bauvorhaben schildern</h2>
     <form id="anfrage" novalidate>
      <div class="two">
-      <div><label for="f-name">Name</label><input id="f-name" name="name" autocomplete="name" required></div>
-      <div><label for="f-tel">Telefon</label><input id="f-tel" name="tel" type="tel" autocomplete="tel"></div>
+      <div><label for="f-name">Name</label><input id="f-name" name="name" autocomplete="name" required maxlength="120"></div>
+      <div><label for="f-tel">Telefon</label><input id="f-tel" name="tel" type="tel" autocomplete="tel" maxlength="120"></div>
      </div>
      <div><label for="f-art">Art des Vorhabens</label>
       <select id="f-art" name="art"><option>Neubau Einfamilienhaus</option><option>Neubau Mehrfamilienhaus oder Gewerbe</option><option>Umbau oder Anbau</option><option>Sanierung oder Reparatur</option><option>Sonstiges</option></select></div>
-     <div><label for="f-ort">Ort der Baustelle</label><input id="f-ort" name="ort"></div>
-     <div><label for="f-text">Kurze Beschreibung</label><textarea id="f-text" name="text" required></textarea></div>
+     <div><label for="f-ort">Ort der Baustelle</label><input id="f-ort" name="ort" maxlength="120"></div>
+     <div><label for="f-text">Kurze Beschreibung</label><textarea id="f-text" name="text" required maxlength="2000"></textarea></div>
      <div><button class="btn" type="submit">Anfrage per E-Mail senden</button></div>
      <p class="note">Das Formular öffnet Ihr E-Mail-Programm. Es werden keine Daten auf dieser Website gespeichert.</p>
     </form>
@@ -443,7 +445,7 @@ footer .cols{grid-template-columns:1.6fr 1fr 1fr 1fr!important}
 <script>
 {
 document.querySelectorAll('img[data-id]').forEach(im=>{
- im.addEventListener('error',()=>{if(!im.dataset.f){im.dataset.f=1;im.src='https://images.unsplash.com/photo-'+im.dataset.id+'?w=1600&q=72&fm=jpg'}},{once:true});
+ im.addEventListener('error',()=>{if(!im.dataset.f){im.dataset.f=1}},{once:true});
 });
 document.querySelectorAll('[data-year]').forEach(s=>s.textContent=new Date().getFullYear());
 const NAME='Frericks Bauunternehmen';

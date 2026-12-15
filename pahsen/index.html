@@ -2,6 +2,8 @@
 <html lang="de">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>Pahsen · Dachdeckermeister in Schöppingen seit 1932</title>
@@ -546,13 +548,13 @@ footer .bottom{grid-column:1/-1;border-top:1px solid #353b3e;padding-top:22px;di
   <div>
    <h2>Worum geht es?</h2>
    <form id="anfrage" novalidate>
-    <div><label for="f-name">Name</label><input id="f-name" name="name" required autocomplete="name"><span class="err">Bitte geben Sie Ihren Namen an.</span></div>
-    <div><label for="f-tel">Telefon</label><input id="f-tel" name="tel" type="tel" autocomplete="tel"></div>
-    <div><label for="f-mail">E-Mail</label><input id="f-mail" name="email" type="email" autocomplete="email"><span class="err">Bitte prüfen Sie die E-Mail-Adresse.</span></div>
-    <div><label for="f-ort">Ort des Gebäudes</label><input id="f-ort" name="ort"></div>
+    <div><label for="f-name">Name</label><input id="f-name" name="name" required autocomplete="name" maxlength="120"><span class="err">Bitte geben Sie Ihren Namen an.</span></div>
+    <div><label for="f-tel">Telefon</label><input id="f-tel" name="tel" type="tel" autocomplete="tel" maxlength="120"></div>
+    <div><label for="f-mail">E-Mail</label><input id="f-mail" name="email" type="email" autocomplete="email" maxlength="120"><span class="err">Bitte prüfen Sie die E-Mail-Adresse.</span></div>
+    <div><label for="f-ort">Ort des Gebäudes</label><input id="f-ort" name="ort" maxlength="120"></div>
     <div class="full"><label for="f-thema">Thema</label>
      <select id="f-thema" name="thema"><option>Reparatur oder Sturmschaden</option><option>Neue Eindeckung</option><option>Industriedach</option><option>Dachrinne oder Blecharbeiten</option><option>Kraneinsatz</option><option>Sonstiges</option></select></div>
-    <div class="full"><label for="f-text">Nachricht</label><textarea id="f-text" name="text" required placeholder="Was ist zu tun? Gern mit Größe und Form des Daches."></textarea><span class="err">Bitte schreiben Sie kurz, worum es geht.</span></div>
+    <div class="full"><label for="f-text">Nachricht</label><textarea id="f-text" name="text" required placeholder="Was ist zu tun? Gern mit Größe und Form des Daches." maxlength="2000"></textarea><span class="err">Bitte schreiben Sie kurz, worum es geht.</span></div>
     <div class="full"><button class="btn" type="submit">Anfrage senden</button>
      <p class="note" style="margin-top:10px">Das Formular öffnet Ihr E-Mail-Programm. Ihre Angaben verwenden wir nur, um Ihre Anfrage zu beantworten.</p></div>
    </form>
@@ -593,7 +595,7 @@ footer .bottom{grid-column:1/-1;border-top:1px solid #353b3e;padding-top:22px;di
 <script>
 {
 const IMG=window.IMGDATA||{};
-const remote=id=>'https://images.unsplash.com/photo-'+id+'?w=1600&q=75&fm=jpg';
+const remote=id=>'img/photo-'+id+'.jpg';
 document.querySelectorAll('img[data-img]').forEach(el=>{
  const id=el.dataset.img;
  el.addEventListener('error',()=>{if(!el.dataset.r){el.dataset.r=1;el.src=remote(id)}});

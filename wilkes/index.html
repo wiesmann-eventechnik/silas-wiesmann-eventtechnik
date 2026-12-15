@@ -2,6 +2,8 @@
 <html lang="de">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>Wilkes Oberflächentechnik · Gronau-Epe</title>
@@ -520,12 +522,12 @@ footer .bottom{border-top:1px solid #2a2f3b;margin-top:50px;padding-top:22px;dis
   <div>
    <h2 style="font-size:32px;margin-bottom:24px">Anfrage senden</h2>
    <form id="anfrage">
-    <label>Name<input name="name" required autocomplete="name"><span class="err">Bitte Ihren Namen angeben.</span></label>
-    <label>Firma / Gemeinde<input name="firma" autocomplete="organization"></label>
-    <label>Telefon<input name="tel" type="tel" autocomplete="tel"></label>
-    <label>E-Mail<input name="email" type="email" required autocomplete="email"><span class="err">Bitte eine gültige E-Mail-Adresse angeben.</span></label>
+    <label>Name<input name="name" required autocomplete="name" maxlength="120"><span class="err">Bitte Ihren Namen angeben.</span></label>
+    <label>Firma / Gemeinde<input name="firma" autocomplete="organization" maxlength="120"></label>
+    <label>Telefon<input name="tel" type="tel" autocomplete="tel" maxlength="120"></label>
+    <label>E-Mail<input name="email" type="email" required autocomplete="email" maxlength="120"><span class="err">Bitte eine gültige E-Mail-Adresse angeben.</span></label>
     <label class="full">Leistung<select name="thema"><option>Korrosionsschutz</option><option>Malerarbeiten</option><option>Bautenschutz</option><option>Industriereinigung</option><option>Gerüstbau</option><option>Installationsboden</option><option>Sonstiges</option></select></label>
-    <label class="full">Ihr Anliegen<textarea name="text" required placeholder="Objekt, Ort, Fläche oder Umfang, gewünschter Zeitraum"></textarea><span class="err">Bitte beschreiben Sie kurz Ihr Anliegen.</span></label>
+    <label class="full">Ihr Anliegen<textarea name="text" required placeholder="Objekt, Ort, Fläche oder Umfang, gewünschter Zeitraum" maxlength="2000"></textarea><span class="err">Bitte beschreiben Sie kurz Ihr Anliegen.</span></label>
     <p class="small full">Das Formular öffnet Ihr E-Mail-Programm mit einer fertigen Nachricht an info@wilkes-ot.de. Es werden keine Daten auf dieser Website gespeichert.</p>
     <div class="full"><button class="btn" type="submit">Anfrage absenden</button></div>
    </form>
@@ -569,7 +571,7 @@ footer .bottom{border-top:1px solid #2a2f3b;margin-top:50px;padding-top:22px;dis
 {
 const IMG=window.IMGDATA||{};
 const src=id=>IMG[id]||('img/photo-'+id+'.jpg');
-const remote=id=>'https://images.unsplash.com/photo-'+id+'?w=1600&q=72&fm=jpg';
+const remote=id=>'img/photo-'+id+'.jpg';
 function loadImgs(root){root.querySelectorAll('[data-img]:not([data-ok])').forEach(el=>{
  el.dataset.ok=1;
  const id=el.dataset.img,u=src(id);

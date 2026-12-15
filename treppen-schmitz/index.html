@@ -2,6 +2,8 @@
 <html lang="de">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Treppen Schmitz · Schreinermeister Klaus-Ulrich Schmitz, Bocholt-Barlo</title>
 <meta name="description" content="Treppen Schmitz in Bocholt-Barlo: Holztreppen, individuell nach Ihren Wünschen gefertigt. Schreinermeister Klaus-Ulrich Schmitz, Barloer Ringstr. 78, Telefon 02871 37721.">
@@ -401,13 +403,13 @@ footer .base{grid-column:1/-1;border-top:1px solid #3a332b;padding-top:20px;marg
           <label><input type="radio" name="art" value="Prospekt" checked> einen Prospekt</label>
           <label><input type="radio" name="art" value="Rückruf"> einen Rückruf</label>
         </div></div>
-      <div class="full"><label for="f-name">Name</label><input id="f-name" name="Name" autocomplete="name" required></div>
-      <div class="full"><label for="f-adr">Adresse</label><input id="f-adr" name="Adresse" autocomplete="street-address"></div>
-      <div><label for="f-plz">Postleitzahl</label><input id="f-plz" name="PLZ" inputmode="numeric" autocomplete="postal-code"></div>
-      <div><label for="f-ort">Ort</label><input id="f-ort" name="Ort" autocomplete="address-level2"></div>
-      <div><label for="f-tel">Telefon</label><input id="f-tel" name="Telefon" type="tel" autocomplete="tel"></div>
-      <div><label for="f-mail">E-Mail</label><input id="f-mail" name="E-Mail" type="email" autocomplete="email"></div>
-      <div class="full"><label for="f-txt">Ihr Text</label><textarea id="f-txt" name="Text" placeholder="Zum Beispiel: Treppe ins Obergeschoss, Holzart, ungefähre Maße …"></textarea></div>
+      <div class="full"><label for="f-name">Name</label><input id="f-name" name="Name" autocomplete="name" required maxlength="120"></div>
+      <div class="full"><label for="f-adr">Adresse</label><input id="f-adr" name="Adresse" autocomplete="street-address" maxlength="120"></div>
+      <div><label for="f-plz">Postleitzahl</label><input id="f-plz" name="PLZ" inputmode="numeric" autocomplete="postal-code" maxlength="120"></div>
+      <div><label for="f-ort">Ort</label><input id="f-ort" name="Ort" autocomplete="address-level2" maxlength="120"></div>
+      <div><label for="f-tel">Telefon</label><input id="f-tel" name="Telefon" type="tel" autocomplete="tel" maxlength="120"></div>
+      <div><label for="f-mail">E-Mail</label><input id="f-mail" name="E-Mail" type="email" autocomplete="email" maxlength="120"></div>
+      <div class="full"><label for="f-txt">Ihr Text</label><textarea id="f-txt" name="Text" placeholder="Zum Beispiel: Treppe ins Obergeschoss, Holzart, ungefähre Maße …" maxlength="2000"></textarea></div>
       <div class="full"><button class="btn solid" type="submit" style="cursor:pointer">Anfrage per E-Mail senden</button>
       <p class="small" style="margin-top:12px">Ihr E-Mail-Programm öffnet sich mit der fertigen Nachricht an Schmitz@TreppenProfi.de. Es wird nichts auf dieser Website gespeichert.</p>
       <p class="small" id="f-msg" role="status"></p></div>
@@ -511,7 +513,7 @@ footer .base{grid-column:1/-1;border-top:1px solid #3a332b;padding-top:20px;marg
 <script>
 {
 /* Fehlt ein Foto in img/, wird es direkt von Unsplash geladen */
-document.querySelectorAll('img[src^="img/photo-"]').forEach(im=>{im.addEventListener('error',()=>{const id=im.getAttribute('src').slice(4,-4);if(!im.dataset.f){im.dataset.f=1;im.src=`https://images.unsplash.com/${id}?auto=format&fit=crop&w=1600&q=72`;}},{once:false});});
+document.querySelectorAll('img[src^="img/photo-"]').forEach(im=>{im.addEventListener('error',()=>{const id=im.getAttribute('src').slice(4,-4);if(!im.dataset.f){im.dataset.f=1;}},{once:false});});
 
 document.getElementById('credits').textContent='Designvorschlag. Beispielfotos von Unsplash (Unsplash-Lizenz), u. a. Zac Gudakov, Alex Shu, r t, Steven Ungermann, Marcela Miranda, Junar Eliang, Minh Đức, Craft Kitties.';
 

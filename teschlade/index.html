@@ -2,6 +2,8 @@
 <html lang="de">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>Teschlade · Sanitär, Heizung, Klima in Bocholt</title>
@@ -584,13 +586,13 @@ aside.box .tel,.stoer .num{padding:6px 0}
    <h2>Ihre Frage an uns</h2>
    <p>Das Formular öffnet Ihr E-Mail-Programm mit einer fertigen Nachricht an uns.</p>
    <div class="row">
-    <label>Ihr Name<input name="name" required autocomplete="name"><span class="err">Bitte geben Sie Ihren Namen an.</span></label>
-    <label>Telefon<input name="tel" type="tel" autocomplete="tel"></label>
+    <label>Ihr Name<input name="name" required autocomplete="name" maxlength="120"><span class="err">Bitte geben Sie Ihren Namen an.</span></label>
+    <label>Telefon<input name="tel" type="tel" autocomplete="tel" maxlength="120"></label>
    </div>
    <label>Worum geht es?
     <select name="thema"><option>Bad</option><option>Heizung</option><option>Lüftung / Klima</option><option>Bauklempnerei</option><option>Kundendienst / Wartung</option><option>Beratung &amp; Planung</option><option>Sonstiges</option></select>
    </label>
-   <label>Ihre Nachricht<textarea name="text" required></textarea><span class="err">Bitte schreiben Sie kurz, worum es geht.</span></label>
+   <label>Ihre Nachricht<textarea name="text" required maxlength="2000"></textarea><span class="err">Bitte schreiben Sie kurz, worum es geht.</span></label>
    <label class="ok"><input type="checkbox" required><span>Ich bin einverstanden, dass meine Angaben nur zur Beantwortung meiner Anfrage genutzt werden. Mehr in der <a href="#datenschutz">Datenschutzerklärung</a>.</span></label>
    <button class="btn" type="submit">Nachricht vorbereiten</button>
   </form>
@@ -638,7 +640,7 @@ aside.box .tel,.stoer .num{padding:6px 0}
 {
 const IMG=window.IMGDATA||{};
 const src=id=>IMG[id]||('img/photo-'+id+'.jpg');
-const remote=id=>'https://images.unsplash.com/photo-'+id+'?w=1600&q=72&fm=jpg';
+const remote=id=>'img/photo-'+id+'.jpg';
 document.querySelectorAll('img.ph[data-id]').forEach(el=>{
  const id=el.dataset.id;
  if(IMG[id]){el.src=IMG[id];return}

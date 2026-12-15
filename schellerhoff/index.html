@@ -2,6 +2,8 @@
 <html lang="de">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>Radbude Schellerhoff · Fahrradhandel &amp; Reparatur in Gescher</title>
@@ -496,13 +498,13 @@ form :user-invalid + .ferr{display:block}
      <label for="f-thema">Worum geht es?</label>
      <select id="f-thema" name="thema"><option>Werkstatt-Termin</option><option>E-Bike-Service</option><option>Beratung Fahrrad / E-Bike</option><option>Zubehör / Ersatzteil</option><option>Sonstiges</option></select>
      <div class="row">
-      <div><label for="f-name">Name</label><input id="f-name" name="name" required autocomplete="name"><span class="ferr">Bitte Ihren Namen angeben.</span></div>
-      <div><label for="f-tel">Telefon</label><input id="f-tel" name="tel" type="tel" autocomplete="tel"></div>
+      <div><label for="f-name">Name</label><input id="f-name" name="name" required autocomplete="name" maxlength="120"><span class="ferr">Bitte Ihren Namen angeben.</span></div>
+      <div><label for="f-tel">Telefon</label><input id="f-tel" name="tel" type="tel" autocomplete="tel" maxlength="120"></div>
      </div>
      <label for="f-rad">Ihr Rad (Marke, Modell, falls bekannt)</label>
-     <input id="f-rad" name="rad">
+     <input id="f-rad" name="rad" maxlength="120">
      <label for="f-text">Nachricht</label>
-     <textarea id="f-text" name="text" required></textarea><span class="ferr">Bitte kurz schreiben, worum es geht.</span>
+     <textarea id="f-text" name="text" required maxlength="2000"></textarea><span class="ferr">Bitte kurz schreiben, worum es geht.</span>
      <div class="btns"><button class="btn y" type="submit">Anfrage senden</button></div>
      <p class="hint">Ihr E-Mail-Programm öffnet sich mit der fertigen Nachricht. Es werden keine Daten auf dieser Website gespeichert.</p>
     </form>
@@ -563,7 +565,7 @@ form :user-invalid + .ferr{display:block}
 {
 /* Fotos: lokal aus img/, sonst direkt von Unsplash */
 document.querySelectorAll('img[data-id]').forEach(im=>{
- im.addEventListener('error',()=>{if(!im.dataset.f){im.dataset.f=1;im.src='https://images.unsplash.com/photo-'+im.dataset.id+'?w=1600&q=72&fm=jpg'}},{once:true});
+ im.addEventListener('error',()=>{if(!im.dataset.f){im.dataset.f=1}},{once:true});
 });
 
 const now=new Date();

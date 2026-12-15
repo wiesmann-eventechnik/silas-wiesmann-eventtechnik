@@ -2,14 +2,17 @@
 <html lang="de">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>Brocks Sport Coesfeld-Lette</title>
 <meta name="claude:search" content="Entwurf einer neuen Website für ein Sportgeschäft für Ski, Tennis und Teamsport. Mit großen Sportfotos, Öffnungszeiten mit Live-Status, Skiverleih- und Werkstattpreisen, Bootfitting, Team und Kontakt. Klarer Händler-Look in Weiß, Anthrazit und Rot.">
 <meta name="description" content="Brocks Ski Tennis Teamsport in Coesfeld-Lette: Skiverleih, Ski- und Snowboard-Service, Bootfitting, Tennis und Teamsport. Der Sportladen mit den echten Menschen.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+<style>
+@font-face { font-family: 'Archivo'; font-style: normal; font-weight: 400 900; font-stretch: 62% 125%; font-display: swap; src: url(fonts/archivo-latin-ext-c422bf.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: 'Archivo'; font-style: normal; font-weight: 400 900; font-stretch: 62% 125%; font-display: swap; src: url(fonts/archivo-latin-b92029.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+</style>
 <style>
 /* VOICE  echter Fachhändler aus dem Münsterland: direkt, herzlich, kompetent
    IDEA   Schaufenster eines Sportgeschäfts: viele echte Fotos, klare Preise, kurze Wege
@@ -576,7 +579,7 @@ footer .flogo b{font:900 34px/0.9 Archivo,sans-serif;font-stretch:75%;color:#fff
 /* Bilder: zuerst eingebettet (Vorschau), sonst img/<id>.jpg auf dem Server, sonst direkt von Unsplash */
 const EMB=window.IMGDATA||{};
 document.querySelectorAll('[data-img]').forEach(el=>{const id=el.dataset.img;
-  el.style.backgroundImage=EMB[id]?`url("${EMB[id]}")`:`url("img/${id}.jpg"),url("https://images.unsplash.com/${id}?auto=format&fit=crop&w=1600&q=72")`;});
+  el.style.backgroundImage=EMB[id]?`url("${EMB[id]}")`:`url("img/${id}.jpg")`;});
 document.getElementById('credits').textContent='Designvorschlag. Inhalte von brocks-sport.de. Fotos: Unsplash (Unsplash-Lizenz), u. a. Maarten Duineveld, Darien Attridge, Alex Lange, Simone Viani, Aaron Doucett, Declan Sun, Zhen Yao, Banff Sunshine Village.';
 
 /* Kategorien (Startseite und "Mehr bei Brocks") */
@@ -587,7 +590,7 @@ const cats=[["skiverleih","Skiverleih","Rund 500 Paar Ski und 60 Snowboards","ph
 ["tennis","Teamsport","Trikots und Beflockung für Vereine","photo-1517466787929-bc90951d0974"],
 ["team","Über uns","30 Jahre Sport Brocks, 12 Leute","photo-1605540436563-5bca919ae766"]];
 const catHTML=c=>`<a class="cat" href="#${c[0]}"><span class="ph" data-img="${c[3]}"></span><h3>${c[1]}</h3><p>${c[2]}</p><span class="go">Ansehen</span></a>`;
-const setImg=root=>root.querySelectorAll('[data-img]').forEach(el=>{const id=el.dataset.img;el.style.backgroundImage=EMB[id]?`url("${EMB[id]}")`:`url("img/${id}.jpg"),url("https://images.unsplash.com/${id}?auto=format&fit=crop&w=1100&q=72")`;});
+const setImg=root=>root.querySelectorAll('[data-img]').forEach(el=>{const id=el.dataset.img;el.style.backgroundImage=EMB[id]?`url("${EMB[id]}")`:`url("img/${id}.jpg")`;});
 const hc=document.getElementById('homecats');hc.innerHTML=cats.map(catHTML).join('');setImg(hc);
 
 const days=[["Montag",1,["09:30","12:30"],["14:30","19:00"]],["Dienstag",2,["09:30","12:30"],["14:30","19:00"]],["Mittwoch",3],["Donnerstag",4,["09:30","12:30"],["14:30","19:00"]],["Freitag",5,["09:30","12:30"],["14:30","19:00"]],["Samstag",6,["09:30","14:00"]],["Sonntag",0]];
